@@ -1,0 +1,476 @@
+2026-12-01T00:17:02.174636+02:00 workstation CRON[34034]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-12-01T08:48:32.011120+02:00 workstation sshd[33974]: Accepted publickey for sam from 100.101.7.9 port 1612 ssh2: ED25519 SHA256:vkQXgODD9Hg/rl+PbESBcRept5I/6B8U9AInj6VCIbY
+2026-12-01T08:48:32.051834+02:00 workstation sshd[33974]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-01T08:48:32.101317+02:00 workstation systemd-logind[712]: New session 875 of user sam.
+2026-12-01T10:05:32.011475+02:00 workstation sshd[33974]: Received disconnect from 100.101.7.9 port 1612:11: disconnected by user
+2026-12-01T10:05:32.012438+02:00 workstation sshd[33974]: Disconnected from user sam 100.101.7.9 port 1612
+2026-12-01T10:05:32.013414+02:00 workstation sshd[33974]: pam_unix(sshd:session): session closed for user sam
+2026-12-01T15:28:00.208316+02:00 workstation sshd[33939]: Accepted publickey for sam from 192.168.0.12 port 48719 ssh2: ED25519 SHA256:zBNgHPtyEtIj23O63W0juiYJ+cxPK06mBvJy+Nlt2Fi
+2026-12-01T15:28:00.248714+02:00 workstation sshd[33939]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-01T15:28:00.298786+02:00 workstation systemd-logind[712]: New session 306 of user sam.
+2026-12-01T15:37:19.208526+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/docker compose pull
+2026-12-01T15:52:00.208717+02:00 workstation sshd[33939]: Received disconnect from 192.168.0.12 port 48719:11: disconnected by user
+2026-12-01T15:52:00.209643+02:00 workstation sshd[33939]: Disconnected from user sam 192.168.0.12 port 48719
+2026-12-01T15:52:00.210887+02:00 workstation sshd[33939]: pam_unix(sshd:session): session closed for user sam
+2026-12-01T21:25:26.114837+02:00 workstation sshd[34004]: Accepted publickey for sam from 100.101.7.9 port 12952 ssh2: ED25519 SHA256:vhcAe46miRr52fv43w5MK5h70ISnFMPhoRdSkPBtfma
+2026-12-01T21:25:26.154969+02:00 workstation sshd[34004]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-01T21:25:26.204105+02:00 workstation systemd-logind[712]: New session 256 of user sam.
+2026-12-01T22:25:26.114914+02:00 workstation sshd[34004]: Received disconnect from 100.101.7.9 port 12952:11: disconnected by user
+2026-12-01T22:25:26.115470+02:00 workstation sshd[34004]: Disconnected from user sam 100.101.7.9 port 12952
+2026-12-01T22:25:26.116175+02:00 workstation sshd[34004]: pam_unix(sshd:session): session closed for user sam
+2026-12-02T00:17:00.927762+02:00 workstation CRON[34131]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-12-02T10:52:45.519578+02:00 workstation sshd[34073]: Accepted publickey for sam from 100.101.7.9 port 1839 ssh2: ED25519 SHA256:akxSIpgafkuvr+UNDiFeuo4olj3gOeOHK36hsdvNLLq
+2026-12-02T10:52:45.559973+02:00 workstation sshd[34073]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-02T10:52:45.609008+02:00 workstation systemd-logind[712]: New session 436 of user sam.
+2026-12-02T10:56:25.519022+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/htop
+2026-12-02T12:06:45.519483+02:00 workstation sshd[34073]: Received disconnect from 100.101.7.9 port 1839:11: disconnected by user
+2026-12-02T12:06:45.520103+02:00 workstation sshd[34073]: Disconnected from user sam 100.101.7.9 port 1839
+2026-12-02T12:06:45.521825+02:00 workstation sshd[34073]: pam_unix(sshd:session): session closed for user sam
+2026-12-02T22:06:15.178102+02:00 workstation sshd[34109]: Accepted publickey for sam from 100.101.7.9 port 25674 ssh2: ED25519 SHA256:CNf9E4d5mgfSZ++sfBegUQnkPcGAjRSSCe+vwQww2so
+2026-12-02T22:06:15.218691+02:00 workstation sshd[34109]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-02T22:06:15.268319+02:00 workstation systemd-logind[712]: New session 740 of user sam.
+2026-12-02T23:18:15.178762+02:00 workstation sshd[34109]: Received disconnect from 100.101.7.9 port 25674:11: disconnected by user
+2026-12-02T23:18:15.179085+02:00 workstation sshd[34109]: Disconnected from user sam 100.101.7.9 port 25674
+2026-12-02T23:18:15.180327+02:00 workstation sshd[34109]: pam_unix(sshd:session): session closed for user sam
+2026-12-03T00:17:00.959633+02:00 workstation CRON[34285]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-12-03T13:18:58.879045+02:00 workstation sshd[34203]: Accepted publickey for sam from 100.101.7.9 port 17075 ssh2: ED25519 SHA256:ns+T9tGXY2XacOXlrypC2UOi3Uv7dGx2HgSuGELK/Jj
+2026-12-03T13:18:58.919327+02:00 workstation sshd[34203]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-03T13:18:58.969987+02:00 workstation systemd-logind[712]: New session 891 of user sam.
+2026-12-03T13:20:01.879118+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/apt update
+2026-12-03T14:06:58.879285+02:00 workstation sshd[34203]: Received disconnect from 100.101.7.9 port 17075:11: disconnected by user
+2026-12-03T14:06:58.880764+02:00 workstation sshd[34203]: Disconnected from user sam 100.101.7.9 port 17075
+2026-12-03T14:06:58.881522+02:00 workstation sshd[34203]: pam_unix(sshd:session): session closed for user sam
+2026-12-03T16:47:45.320552+02:00 workstation sshd[34171]: Accepted publickey for sam from 100.101.7.9 port 28929 ssh2: ED25519 SHA256:w/kg0rc/MLzxoadBoJzOXDp6GKl5Qdda0dyIy5J44My
+2026-12-03T16:47:45.360210+02:00 workstation sshd[34171]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-03T16:47:45.410998+02:00 workstation systemd-logind[712]: New session 348 of user sam.
+2026-12-03T16:56:01.320372+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/docker compose pull
+2026-12-03T17:55:45.320863+02:00 workstation sshd[34171]: Received disconnect from 100.101.7.9 port 28929:11: disconnected by user
+2026-12-03T17:55:45.321539+02:00 workstation sshd[34171]: Disconnected from user sam 100.101.7.9 port 28929
+2026-12-03T17:55:45.322641+02:00 workstation sshd[34171]: pam_unix(sshd:session): session closed for user sam
+2026-12-03T18:47:38.546288+02:00 workstation sshd[34218]: Accepted publickey for sam from 100.101.7.9 port 33234 ssh2: ED25519 SHA256:r9zVC1v296P6qN58jovNO62IMPCrhvaCo6eMCueDzGg
+2026-12-03T18:47:38.586857+02:00 workstation sshd[34218]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-03T18:47:38.636554+02:00 workstation systemd-logind[712]: New session 7 of user sam.
+2026-12-03T18:56:17.546708+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/apt update
+2026-12-03T19:20:38.546767+02:00 workstation sshd[34218]: Received disconnect from 100.101.7.9 port 33234:11: disconnected by user
+2026-12-03T19:20:38.547660+02:00 workstation sshd[34218]: Disconnected from user sam 100.101.7.9 port 33234
+2026-12-03T19:20:38.548201+02:00 workstation sshd[34218]: pam_unix(sshd:session): session closed for user sam
+2026-12-03T19:49:15.968422+02:00 workstation sshd[34160]: Accepted publickey for sam from 192.168.0.12 port 14003 ssh2: ED25519 SHA256:GnWPkKg0/7G8tuc1Fm/AF/kr5LoYzAVRom3ldTNHy68
+2026-12-03T19:49:16.008452+02:00 workstation sshd[34160]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-03T19:49:16.058776+02:00 workstation systemd-logind[712]: New session 104 of user sam.
+2026-12-03T19:53:15.968067+02:00 workstation sshd[34160]: Received disconnect from 192.168.0.12 port 14003:11: disconnected by user
+2026-12-03T19:53:15.969979+02:00 workstation sshd[34160]: Disconnected from user sam 192.168.0.12 port 14003
+2026-12-03T19:53:15.970674+02:00 workstation sshd[34160]: pam_unix(sshd:session): session closed for user sam
+2026-12-03T21:27:51.538043+02:00 workstation sshd[34253]: Accepted publickey for sam from 192.168.0.12 port 11829 ssh2: ED25519 SHA256:G+/cAx0txBVP2Qm8jFDAfObVmGJr569eF/iNxjCGexY
+2026-12-03T21:27:51.578317+02:00 workstation sshd[34253]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-03T21:27:51.628594+02:00 workstation systemd-logind[712]: New session 667 of user sam.
+2026-12-03T21:31:54.694036+02:00 workstation sshd[34246]: Accepted publickey for sam from 100.101.7.9 port 6958 ssh2: ED25519 SHA256:BmK5E7R5yfEa1TYz+oV6FWnfjrPXWvDeemBY7Gqd05k
+2026-12-03T21:31:54.734705+02:00 workstation sshd[34246]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-03T21:31:54.784933+02:00 workstation systemd-logind[712]: New session 222 of user sam.
+2026-12-03T21:35:37.538981+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/docker compose pull
+2026-12-03T22:04:54.694675+02:00 workstation sshd[34246]: Received disconnect from 100.101.7.9 port 6958:11: disconnected by user
+2026-12-03T22:04:54.695175+02:00 workstation sshd[34246]: Disconnected from user sam 100.101.7.9 port 6958
+2026-12-03T22:04:54.696517+02:00 workstation sshd[34246]: pam_unix(sshd:session): session closed for user sam
+2026-12-03T22:40:51.538520+02:00 workstation sshd[34253]: Received disconnect from 192.168.0.12 port 11829:11: disconnected by user
+2026-12-03T22:40:51.539336+02:00 workstation sshd[34253]: Disconnected from user sam 192.168.0.12 port 11829
+2026-12-03T22:40:51.540064+02:00 workstation sshd[34253]: pam_unix(sshd:session): session closed for user sam
+2026-12-04T00:17:02.025990+02:00 workstation CRON[34409]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-12-04T10:07:49.046913+02:00 workstation sshd[34388]: Accepted publickey for sam from 192.168.0.12 port 24494 ssh2: ED25519 SHA256:/8JHVhCm2J5E0OIYfpyBUTVfoqB58Z4KHVmKdsii839
+2026-12-04T10:07:49.086435+02:00 workstation sshd[34388]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-04T10:07:49.136053+02:00 workstation systemd-logind[712]: New session 864 of user sam.
+2026-12-04T10:47:49.046472+02:00 workstation sshd[34388]: Received disconnect from 192.168.0.12 port 24494:11: disconnected by user
+2026-12-04T10:47:49.047815+02:00 workstation sshd[34388]: Disconnected from user sam 192.168.0.12 port 24494
+2026-12-04T10:47:49.048941+02:00 workstation sshd[34388]: pam_unix(sshd:session): session closed for user sam
+2026-12-04T13:48:31.452938+02:00 workstation sshd[34318]: Accepted publickey for sam from 100.101.7.9 port 65501 ssh2: ED25519 SHA256:5xdUKSjuK7XoGHHVtFs5Rpg1fq5Np2uCNX7M0HSJqF9
+2026-12-04T13:48:31.492618+02:00 workstation sshd[34318]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-04T13:48:31.542159+02:00 workstation systemd-logind[712]: New session 709 of user sam.
+2026-12-04T14:05:31.452849+02:00 workstation sshd[34318]: Received disconnect from 100.101.7.9 port 65501:11: disconnected by user
+2026-12-04T14:05:31.453940+02:00 workstation sshd[34318]: Disconnected from user sam 100.101.7.9 port 65501
+2026-12-04T14:05:31.454504+02:00 workstation sshd[34318]: pam_unix(sshd:session): session closed for user sam
+2026-12-04T22:36:53.259658+02:00 workstation sshd[34348]: Accepted publickey for sam from 192.168.0.12 port 62643 ssh2: ED25519 SHA256:Y22ND5qDiz6+HpaPiULeJrLQTyi4dUmhVbj7ZYIVrnf
+2026-12-04T22:36:53.299821+02:00 workstation sshd[34348]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-04T22:36:53.349614+02:00 workstation systemd-logind[712]: New session 212 of user sam.
+2026-12-04T22:42:05.353923+02:00 workstation sshd[34342]: Accepted publickey for sam from 192.168.0.12 port 57107 ssh2: ED25519 SHA256:pE+RgGusXgEANi7+zUCW2pLuNKyovxs1dnpzAa6HYrg
+2026-12-04T22:42:05.393680+02:00 workstation sshd[34342]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-04T22:42:05.443522+02:00 workstation systemd-logind[712]: New session 647 of user sam.
+2026-12-04T22:44:07.259988+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/docker compose pull
+2026-12-04T22:50:39.353863+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/journalctl -f
+2026-12-04T22:52:53.259028+02:00 workstation sshd[34348]: Received disconnect from 192.168.0.12 port 62643:11: disconnected by user
+2026-12-04T22:52:53.260575+02:00 workstation sshd[34348]: Disconnected from user sam 192.168.0.12 port 62643
+2026-12-04T22:52:53.261066+02:00 workstation sshd[34348]: pam_unix(sshd:session): session closed for user sam
+2026-12-04T23:41:05.353241+02:00 workstation sshd[34342]: Received disconnect from 192.168.0.12 port 57107:11: disconnected by user
+2026-12-04T23:41:05.354520+02:00 workstation sshd[34342]: Disconnected from user sam 192.168.0.12 port 57107
+2026-12-04T23:41:05.355543+02:00 workstation sshd[34342]: pam_unix(sshd:session): session closed for user sam
+2026-12-05T00:17:00.090769+02:00 workstation CRON[34606]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-12-05T10:47:58.553659+02:00 workstation sshd[34517]: Accepted publickey for sam from 192.168.0.12 port 5686 ssh2: ED25519 SHA256:0l3H2LuL5JlDFmMLIEMCB5z1oKeHcZszQF/0nE3JIZp
+2026-12-05T10:47:58.593439+02:00 workstation sshd[34517]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-05T10:47:58.643955+02:00 workstation systemd-logind[712]: New session 172 of user sam.
+2026-12-05T10:54:22.553090+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/apt update
+2026-12-05T11:09:58.553829+02:00 workstation sshd[34517]: Received disconnect from 192.168.0.12 port 5686:11: disconnected by user
+2026-12-05T11:09:58.554883+02:00 workstation sshd[34517]: Disconnected from user sam 192.168.0.12 port 5686
+2026-12-05T11:09:58.555969+02:00 workstation sshd[34517]: pam_unix(sshd:session): session closed for user sam
+2026-12-05T11:40:21.122033+02:00 workstation sshd[34440]: Accepted publickey for sam from 192.168.0.12 port 42730 ssh2: ED25519 SHA256:n3sRwSCCQCkWuJX/nEfUYebQJMc6wv5QiF4hvYq55Pa
+2026-12-05T11:40:21.162504+02:00 workstation sshd[34440]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-05T11:40:21.212340+02:00 workstation systemd-logind[712]: New session 701 of user sam.
+2026-12-05T12:06:21.122750+02:00 workstation sshd[34440]: Received disconnect from 192.168.0.12 port 42730:11: disconnected by user
+2026-12-05T12:06:21.123179+02:00 workstation sshd[34440]: Disconnected from user sam 192.168.0.12 port 42730
+2026-12-05T12:06:21.124240+02:00 workstation sshd[34440]: pam_unix(sshd:session): session closed for user sam
+2026-12-05T12:57:27.384308+02:00 workstation sshd[34479]: Accepted publickey for sam from 100.101.7.9 port 30297 ssh2: ED25519 SHA256:uw98shOrVMyQUXKXODg2IDWMjibbO2Y1rzjFZBRRpbd
+2026-12-05T12:57:27.424723+02:00 workstation sshd[34479]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-05T12:57:27.474620+02:00 workstation systemd-logind[712]: New session 15 of user sam.
+2026-12-05T13:00:27.384779+02:00 workstation sshd[34479]: Received disconnect from 100.101.7.9 port 30297:11: disconnected by user
+2026-12-05T13:00:27.385830+02:00 workstation sshd[34479]: Disconnected from user sam 100.101.7.9 port 30297
+2026-12-05T13:00:27.386880+02:00 workstation sshd[34479]: pam_unix(sshd:session): session closed for user sam
+2026-12-05T13:02:17.384424+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/docker compose pull
+2026-12-05T13:32:49.240223+02:00 workstation sshd[34576]: Accepted publickey for sam from 192.168.0.12 port 6953 ssh2: ED25519 SHA256:L4AjP8fnV5xhSfLgeErkfNm8RhSpMELVyPZaPIXVfE9
+2026-12-05T13:32:49.280657+02:00 workstation sshd[34576]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-05T13:32:49.330893+02:00 workstation systemd-logind[712]: New session 659 of user sam.
+2026-12-05T13:33:50.240532+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/docker compose pull
+2026-12-05T13:48:49.240366+02:00 workstation sshd[34576]: Received disconnect from 192.168.0.12 port 6953:11: disconnected by user
+2026-12-05T13:48:49.241140+02:00 workstation sshd[34576]: Disconnected from user sam 192.168.0.12 port 6953
+2026-12-05T13:48:49.242850+02:00 workstation sshd[34576]: pam_unix(sshd:session): session closed for user sam
+2026-12-05T18:41:25.662361+02:00 workstation sshd[34548]: Accepted publickey for sam from 100.101.7.9 port 28890 ssh2: ED25519 SHA256:/IVmIoiZLLanBQx5LrmaWON9leL6PWW3Jym7cEzvIvL
+2026-12-05T18:41:25.702086+02:00 workstation sshd[34548]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-05T18:41:25.752929+02:00 workstation systemd-logind[712]: New session 331 of user sam.
+2026-12-05T19:06:16.330723+02:00 workstation sshd[34589]: Accepted publickey for sam from 192.168.0.12 port 40576 ssh2: ED25519 SHA256:hMbvvvrX0b6EZPylyfogxOqyjpN1/scTY7ps6wMMxqT
+2026-12-05T19:06:16.370472+02:00 workstation sshd[34589]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-05T19:06:16.420590+02:00 workstation systemd-logind[712]: New session 593 of user sam.
+2026-12-05T19:31:16.330298+02:00 workstation sshd[34589]: Received disconnect from 192.168.0.12 port 40576:11: disconnected by user
+2026-12-05T19:31:16.331149+02:00 workstation sshd[34589]: Disconnected from user sam 192.168.0.12 port 40576
+2026-12-05T19:31:16.332638+02:00 workstation sshd[34589]: pam_unix(sshd:session): session closed for user sam
+2026-12-05T19:51:25.662965+02:00 workstation sshd[34548]: Received disconnect from 100.101.7.9 port 28890:11: disconnected by user
+2026-12-05T19:51:25.663572+02:00 workstation sshd[34548]: Disconnected from user sam 100.101.7.9 port 28890
+2026-12-05T19:51:25.664670+02:00 workstation sshd[34548]: pam_unix(sshd:session): session closed for user sam
+2026-12-05T21:41:07.906776+02:00 workstation sshd[34604]: Accepted publickey for sam from 192.168.0.12 port 4381 ssh2: ED25519 SHA256:7O4klaYRizWU+Fl2uS6LtZgOgmDscfYCje4qtjNINaS
+2026-12-05T21:41:07.946733+02:00 workstation sshd[34604]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-05T21:41:07.996110+02:00 workstation systemd-logind[712]: New session 604 of user sam.
+2026-12-05T21:43:07.906376+02:00 workstation sshd[34604]: Received disconnect from 192.168.0.12 port 4381:11: disconnected by user
+2026-12-05T21:43:07.907167+02:00 workstation sshd[34604]: Disconnected from user sam 192.168.0.12 port 4381
+2026-12-05T21:43:07.908981+02:00 workstation sshd[34604]: pam_unix(sshd:session): session closed for user sam
+2026-12-05T21:45:20.906432+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/htop
+2026-12-06T00:17:02.117836+02:00 workstation CRON[34742]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-12-06T11:57:05.024092+02:00 workstation sshd[34719]: Accepted publickey for sam from 192.168.0.12 port 41287 ssh2: ED25519 SHA256:52qRrEGHMWC1H5PQ2WSjrnR2LD+J5Olyoa83rj7VSwE
+2026-12-06T11:57:05.064453+02:00 workstation sshd[34719]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-06T11:57:05.114359+02:00 workstation systemd-logind[712]: New session 823 of user sam.
+2026-12-06T12:04:53.024221+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/apt update
+2026-12-06T13:08:05.024094+02:00 workstation sshd[34719]: Received disconnect from 192.168.0.12 port 41287:11: disconnected by user
+2026-12-06T13:08:05.025309+02:00 workstation sshd[34719]: Disconnected from user sam 192.168.0.12 port 41287
+2026-12-06T13:08:05.026335+02:00 workstation sshd[34719]: pam_unix(sshd:session): session closed for user sam
+2026-12-06T13:23:36.322511+02:00 workstation sshd[34673]: Accepted publickey for sam from 100.101.7.9 port 22475 ssh2: ED25519 SHA256:4WrtEt93DaY/6WDFM101ylRAXlW/iLozn38/VC1bZSb
+2026-12-06T13:23:36.362492+02:00 workstation sshd[34673]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-06T13:23:36.412686+02:00 workstation systemd-logind[712]: New session 819 of user sam.
+2026-12-06T13:26:03.322698+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+2026-12-06T14:25:36.322961+02:00 workstation sshd[34673]: Received disconnect from 100.101.7.9 port 22475:11: disconnected by user
+2026-12-06T14:25:36.323571+02:00 workstation sshd[34673]: Disconnected from user sam 100.101.7.9 port 22475
+2026-12-06T14:25:36.324017+02:00 workstation sshd[34673]: pam_unix(sshd:session): session closed for user sam
+2026-12-06T14:59:35.261146+02:00 workstation sshd[34685]: Accepted publickey for sam from 192.168.0.12 port 18663 ssh2: ED25519 SHA256:Uir8y2TLXHKxQE7T++RkltXFjjZDlUY9M1Kpc2rVUvK
+2026-12-06T14:59:35.301379+02:00 workstation sshd[34685]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-06T14:59:35.351928+02:00 workstation systemd-logind[712]: New session 355 of user sam.
+2026-12-06T15:37:35.261477+02:00 workstation sshd[34685]: Received disconnect from 192.168.0.12 port 18663:11: disconnected by user
+2026-12-06T15:37:35.262980+02:00 workstation sshd[34685]: Disconnected from user sam 192.168.0.12 port 18663
+2026-12-06T15:37:35.263386+02:00 workstation sshd[34685]: pam_unix(sshd:session): session closed for user sam
+2026-12-06T20:08:07.755785+02:00 workstation sshd[34684]: Accepted publickey for sam from 100.101.7.9 port 40317 ssh2: ED25519 SHA256:v/SK0fC65O044nrpLqDpaiklHbFsl7ErP94LtAEtwhV
+2026-12-06T20:08:07.795484+02:00 workstation sshd[34684]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-06T20:08:07.845029+02:00 workstation systemd-logind[712]: New session 273 of user sam.
+2026-12-06T20:14:39.755818+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/docker compose pull
+2026-12-06T20:53:07.755831+02:00 workstation sshd[34684]: Received disconnect from 100.101.7.9 port 40317:11: disconnected by user
+2026-12-06T20:53:07.756100+02:00 workstation sshd[34684]: Disconnected from user sam 100.101.7.9 port 40317
+2026-12-06T20:53:07.757974+02:00 workstation sshd[34684]: pam_unix(sshd:session): session closed for user sam
+2026-12-06T23:50:52.478095+02:00 workstation sshd[34639]: Accepted publickey for sam from 192.168.0.12 port 60782 ssh2: ED25519 SHA256:zQJW1JB3qinrEdliJXaKT+W04Xw+VgYrSIiA0Wb7IG2
+2026-12-06T23:50:52.518655+02:00 workstation sshd[34639]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-06T23:50:52.568191+02:00 workstation systemd-logind[712]: New session 405 of user sam.
+2026-12-07T00:12:52.478053+02:00 workstation sshd[34639]: Received disconnect from 192.168.0.12 port 60782:11: disconnected by user
+2026-12-07T00:12:52.479950+02:00 workstation sshd[34639]: Disconnected from user sam 192.168.0.12 port 60782
+2026-12-07T00:12:52.480945+02:00 workstation sshd[34639]: pam_unix(sshd:session): session closed for user sam
+2026-12-07T00:17:01.099335+02:00 workstation CRON[34915]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-12-07T08:05:52.604384+02:00 workstation sshd[34877]: Accepted publickey for sam from 192.168.0.12 port 30127 ssh2: ED25519 SHA256:S0PZHVfJu0LQ1+pn7oj3XVcZZ181UqKDQIlpLTbJdCU
+2026-12-07T08:05:52.644035+02:00 workstation sshd[34877]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-07T08:05:52.694390+02:00 workstation systemd-logind[712]: New session 210 of user sam.
+2026-12-07T08:13:52.604572+02:00 workstation sshd[34877]: Received disconnect from 192.168.0.12 port 30127:11: disconnected by user
+2026-12-07T08:13:52.605050+02:00 workstation sshd[34877]: Disconnected from user sam 192.168.0.12 port 30127
+2026-12-07T08:13:52.606377+02:00 workstation sshd[34877]: pam_unix(sshd:session): session closed for user sam
+2026-12-07T08:56:21.934560+02:00 workstation sshd[34764]: Accepted publickey for sam from 192.168.0.12 port 46423 ssh2: ED25519 SHA256:Jgzgo40f+El7qSQCKo5uq2fxbSxQsCZRysEOe8QvtKe
+2026-12-07T08:56:21.974257+02:00 workstation sshd[34764]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-07T08:56:22.024140+02:00 workstation systemd-logind[712]: New session 318 of user sam.
+2026-12-07T10:15:21.934712+02:00 workstation sshd[34764]: Received disconnect from 192.168.0.12 port 46423:11: disconnected by user
+2026-12-07T10:15:21.935103+02:00 workstation sshd[34764]: Disconnected from user sam 192.168.0.12 port 46423
+2026-12-07T10:15:21.936638+02:00 workstation sshd[34764]: pam_unix(sshd:session): session closed for user sam
+2026-12-07T11:02:29.736042+02:00 workstation sshd[34828]: Accepted publickey for sam from 192.168.0.12 port 64601 ssh2: ED25519 SHA256:YsuAIPYK218HHlpdkh+haPcUGsa0oD3443wgT5LrIdg
+2026-12-07T11:02:29.776996+02:00 workstation sshd[34828]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-07T11:02:29.826250+02:00 workstation systemd-logind[712]: New session 80 of user sam.
+2026-12-07T11:06:16.736717+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/docker compose pull
+2026-12-07T12:11:10.925514+02:00 workstation sshd[34874]: Accepted publickey for sam from 100.101.7.9 port 53272 ssh2: ED25519 SHA256:GecMWM0wFs5w9yWhWLpJFw1XuVAXk4mfBAMf8B/BRxZ
+2026-12-07T12:11:10.965188+02:00 workstation sshd[34874]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-07T12:11:11.015198+02:00 workstation systemd-logind[712]: New session 231 of user sam.
+2026-12-07T12:12:15.925688+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/docker compose pull
+2026-12-07T12:25:10.925281+02:00 workstation sshd[34874]: Received disconnect from 100.101.7.9 port 53272:11: disconnected by user
+2026-12-07T12:25:10.926202+02:00 workstation sshd[34874]: Disconnected from user sam 100.101.7.9 port 53272
+2026-12-07T12:25:10.927602+02:00 workstation sshd[34874]: pam_unix(sshd:session): session closed for user sam
+2026-12-07T12:28:29.736315+02:00 workstation sshd[34828]: Received disconnect from 192.168.0.12 port 64601:11: disconnected by user
+2026-12-07T12:28:29.737848+02:00 workstation sshd[34828]: Disconnected from user sam 192.168.0.12 port 64601
+2026-12-07T12:28:29.738241+02:00 workstation sshd[34828]: pam_unix(sshd:session): session closed for user sam
+2026-12-07T12:36:30.300208+02:00 workstation sshd[34793]: Accepted publickey for sam from 192.168.0.12 port 40654 ssh2: ED25519 SHA256:AYbC/WcNGb7vPCzas3A6AlJWMBXc7UPVwxK6KOWI6S+
+2026-12-07T12:36:30.340841+02:00 workstation sshd[34793]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-07T12:36:30.390208+02:00 workstation systemd-logind[712]: New session 399 of user sam.
+2026-12-07T13:16:32.532645+02:00 workstation sshd[34835]: Accepted publickey for sam from 100.101.7.9 port 19331 ssh2: ED25519 SHA256:9H4Cunaf9yPtx0Tb0my+m2FU43y6vhSXTBmJJWvPRP2
+2026-12-07T13:16:32.572331+02:00 workstation sshd[34835]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-07T13:16:32.622717+02:00 workstation systemd-logind[712]: New session 554 of user sam.
+2026-12-07T13:46:30.300896+02:00 workstation sshd[34793]: Received disconnect from 192.168.0.12 port 40654:11: disconnected by user
+2026-12-07T13:46:30.301086+02:00 workstation sshd[34793]: Disconnected from user sam 192.168.0.12 port 40654
+2026-12-07T13:46:30.302863+02:00 workstation sshd[34793]: pam_unix(sshd:session): session closed for user sam
+2026-12-07T13:51:32.532275+02:00 workstation sshd[34835]: Received disconnect from 100.101.7.9 port 19331:11: disconnected by user
+2026-12-07T13:51:32.533384+02:00 workstation sshd[34835]: Disconnected from user sam 100.101.7.9 port 19331
+2026-12-07T13:51:32.534678+02:00 workstation sshd[34835]: pam_unix(sshd:session): session closed for user sam
+2026-12-07T15:18:54.734167+02:00 workstation sshd[34847]: Accepted publickey for sam from 100.101.7.9 port 31293 ssh2: ED25519 SHA256:KwF5ugTTtO6tkGz0xhbwSYPC8kwW9GfNl8lhcNL7HYX
+2026-12-07T15:18:54.774810+02:00 workstation sshd[34847]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-07T15:18:54.824229+02:00 workstation systemd-logind[712]: New session 827 of user sam.
+2026-12-07T15:25:34.734837+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/htop
+2026-12-07T16:04:54.734487+02:00 workstation sshd[34847]: Received disconnect from 100.101.7.9 port 31293:11: disconnected by user
+2026-12-07T16:04:54.735230+02:00 workstation sshd[34847]: Disconnected from user sam 100.101.7.9 port 31293
+2026-12-07T16:04:54.736926+02:00 workstation sshd[34847]: pam_unix(sshd:session): session closed for user sam
+2026-12-08T00:17:00.195492+02:00 workstation CRON[35102]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-12-08T08:42:06.596781+02:00 workstation sshd[34978]: Accepted publickey for sam from 192.168.0.12 port 16459 ssh2: ED25519 SHA256:ZyZ0vWHSVkpEjWOSGnItMJjKOTAD+3AxXj8xzPNqRsj
+2026-12-08T08:42:06.636324+02:00 workstation sshd[34978]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-08T08:42:06.686909+02:00 workstation systemd-logind[712]: New session 875 of user sam.
+2026-12-08T09:43:06.596336+02:00 workstation sshd[34978]: Received disconnect from 192.168.0.12 port 16459:11: disconnected by user
+2026-12-08T09:43:06.597265+02:00 workstation sshd[34978]: Disconnected from user sam 192.168.0.12 port 16459
+2026-12-08T09:43:06.598989+02:00 workstation sshd[34978]: pam_unix(sshd:session): session closed for user sam
+2026-12-08T10:46:33.660203+02:00 workstation sshd[34943]: Accepted publickey for sam from 100.101.7.9 port 8909 ssh2: ED25519 SHA256:kZnTapQzLU6Cy9ntqJBwXm4WMZJd0N8wV12OmC/kNBP
+2026-12-08T10:46:33.700110+02:00 workstation sshd[34943]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-08T10:46:33.750402+02:00 workstation systemd-logind[712]: New session 469 of user sam.
+2026-12-08T10:53:54.660417+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/journalctl -f
+2026-12-08T11:01:33.660103+02:00 workstation sshd[34943]: Received disconnect from 100.101.7.9 port 8909:11: disconnected by user
+2026-12-08T11:01:33.661484+02:00 workstation sshd[34943]: Disconnected from user sam 100.101.7.9 port 8909
+2026-12-08T11:01:33.662038+02:00 workstation sshd[34943]: pam_unix(sshd:session): session closed for user sam
+2026-12-08T13:57:42.977360+02:00 workstation sshd[35078]: Accepted publickey for sam from 100.101.7.9 port 32474 ssh2: ED25519 SHA256:18vxcjDIoA9a9fTFGgk0H4ZUAeYcyx7OIJkOG2eQlAO
+2026-12-08T13:57:43.017761+02:00 workstation sshd[35078]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-08T13:57:43.067971+02:00 workstation systemd-logind[712]: New session 44 of user sam.
+2026-12-08T14:34:42.977738+02:00 workstation sshd[35078]: Received disconnect from 100.101.7.9 port 32474:11: disconnected by user
+2026-12-08T14:34:42.978802+02:00 workstation sshd[35078]: Disconnected from user sam 100.101.7.9 port 32474
+2026-12-08T14:34:42.979054+02:00 workstation sshd[35078]: pam_unix(sshd:session): session closed for user sam
+2026-12-08T16:45:31.882246+02:00 workstation sshd[35035]: Accepted publickey for sam from 192.168.0.12 port 16855 ssh2: ED25519 SHA256:8c6mGrMi2mBE3wwsUs2iTrSF4ZwzXY9xXn2T/WQ7nel
+2026-12-08T16:45:31.922209+02:00 workstation sshd[35035]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-08T16:45:31.972307+02:00 workstation systemd-logind[712]: New session 533 of user sam.
+2026-12-08T18:00:31.882980+02:00 workstation sshd[35035]: Received disconnect from 192.168.0.12 port 16855:11: disconnected by user
+2026-12-08T18:00:31.883747+02:00 workstation sshd[35035]: Disconnected from user sam 192.168.0.12 port 16855
+2026-12-08T18:00:31.884415+02:00 workstation sshd[35035]: pam_unix(sshd:session): session closed for user sam
+2026-12-08T18:21:54.587841+02:00 workstation sshd[34934]: Accepted publickey for sam from 100.101.7.9 port 10809 ssh2: ED25519 SHA256:tc5RrysO88O1B1HnkHwOI6DAj5Kn36Mexc/cxZVIaC5
+2026-12-08T18:21:54.627350+02:00 workstation sshd[34934]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-08T18:21:54.677690+02:00 workstation systemd-logind[712]: New session 450 of user sam.
+2026-12-08T18:50:54.587416+02:00 workstation sshd[34934]: Received disconnect from 100.101.7.9 port 10809:11: disconnected by user
+2026-12-08T18:50:54.588783+02:00 workstation sshd[34934]: Disconnected from user sam 100.101.7.9 port 10809
+2026-12-08T18:50:54.589611+02:00 workstation sshd[34934]: pam_unix(sshd:session): session closed for user sam
+2026-12-08T20:17:28.640322+02:00 workstation sshd[35043]: Accepted publickey for sam from 100.101.7.9 port 48468 ssh2: ED25519 SHA256:yMpqyILyq3mQC7vSOAMbSezuWvPb1vRGsmrayYc9PqR
+2026-12-08T20:17:28.680525+02:00 workstation sshd[35043]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-08T20:17:28.730675+02:00 workstation systemd-logind[712]: New session 75 of user sam.
+2026-12-08T20:27:01.640669+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/htop
+2026-12-08T21:03:28.640172+02:00 workstation sshd[35043]: Received disconnect from 100.101.7.9 port 48468:11: disconnected by user
+2026-12-08T21:03:28.641500+02:00 workstation sshd[35043]: Disconnected from user sam 100.101.7.9 port 48468
+2026-12-08T21:03:28.642276+02:00 workstation sshd[35043]: pam_unix(sshd:session): session closed for user sam
+2026-12-08T23:04:27.891278+02:00 workstation sshd[35015]: Accepted publickey for sam from 100.101.7.9 port 36302 ssh2: ED25519 SHA256:BPsjY5zN1W8wYKpSPiRinvnlyIFVRL9W0lh0ZFtyWMl
+2026-12-08T23:04:27.931298+02:00 workstation sshd[35015]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-08T23:04:27.981739+02:00 workstation systemd-logind[712]: New session 132 of user sam.
+2026-12-08T23:53:27.891355+02:00 workstation sshd[35015]: Received disconnect from 100.101.7.9 port 36302:11: disconnected by user
+2026-12-08T23:53:27.892726+02:00 workstation sshd[35015]: Disconnected from user sam 100.101.7.9 port 36302
+2026-12-08T23:53:27.893631+02:00 workstation sshd[35015]: pam_unix(sshd:session): session closed for user sam
+2026-12-09T00:17:01.011263+02:00 workstation CRON[35204]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-12-09T17:52:42.701706+02:00 workstation sshd[35138]: Accepted publickey for sam from 192.168.0.12 port 24145 ssh2: ED25519 SHA256:g8/YjhXTNfA7CectgDnoiU3GoStI4cSlJE+AF5uCVfO
+2026-12-09T17:52:42.741916+02:00 workstation sshd[35138]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-09T17:52:42.791691+02:00 workstation systemd-logind[712]: New session 861 of user sam.
+2026-12-09T18:33:42.701426+02:00 workstation sshd[35138]: Received disconnect from 192.168.0.12 port 24145:11: disconnected by user
+2026-12-09T18:33:42.702681+02:00 workstation sshd[35138]: Disconnected from user sam 192.168.0.12 port 24145
+2026-12-09T18:33:42.703682+02:00 workstation sshd[35138]: pam_unix(sshd:session): session closed for user sam
+2026-12-09T18:48:49.433942+02:00 workstation sshd[35179]: Accepted publickey for sam from 100.101.7.9 port 43253 ssh2: ED25519 SHA256:3CokEIK9TSX+2v5YcAnTKttPtU0WTyKBuVFv0GvNybR
+2026-12-09T18:48:49.473202+02:00 workstation sshd[35179]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-09T18:48:49.523025+02:00 workstation systemd-logind[712]: New session 694 of user sam.
+2026-12-09T18:56:13.433037+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/htop
+2026-12-09T19:34:49.433841+02:00 workstation sshd[35179]: Received disconnect from 100.101.7.9 port 43253:11: disconnected by user
+2026-12-09T19:34:49.434438+02:00 workstation sshd[35179]: Disconnected from user sam 100.101.7.9 port 43253
+2026-12-09T19:34:49.435481+02:00 workstation sshd[35179]: pam_unix(sshd:session): session closed for user sam
+2026-12-09T20:14:45.666733+02:00 workstation sshd[35157]: Accepted publickey for sam from 192.168.0.12 port 41411 ssh2: ED25519 SHA256:A00DZQkEakwr2HF4UaRLBkiJ5jKfYjOBijtjebRb6wC
+2026-12-09T20:14:45.706664+02:00 workstation sshd[35157]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-09T20:14:45.756174+02:00 workstation systemd-logind[712]: New session 484 of user sam.
+2026-12-09T21:37:45.666572+02:00 workstation sshd[35157]: Received disconnect from 192.168.0.12 port 41411:11: disconnected by user
+2026-12-09T21:37:45.667000+02:00 workstation sshd[35157]: Disconnected from user sam 192.168.0.12 port 41411
+2026-12-09T21:37:45.668365+02:00 workstation sshd[35157]: pam_unix(sshd:session): session closed for user sam
+2026-12-10T00:17:02.317286+02:00 workstation CRON[35356]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-12-10T11:44:42.505620+02:00 workstation sshd[35272]: Accepted publickey for sam from 100.101.7.9 port 37566 ssh2: ED25519 SHA256:J59Deeyt0Ht0B1Ro9hd3BzNZlQSYmT3wAaUFGKCmXkz
+2026-12-10T11:44:42.545350+02:00 workstation sshd[35272]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-10T11:44:42.595767+02:00 workstation systemd-logind[712]: New session 875 of user sam.
+2026-12-10T11:52:59.505246+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/journalctl -f
+2026-12-10T11:59:42.505503+02:00 workstation sshd[35272]: Received disconnect from 100.101.7.9 port 37566:11: disconnected by user
+2026-12-10T11:59:42.506035+02:00 workstation sshd[35272]: Disconnected from user sam 100.101.7.9 port 37566
+2026-12-10T11:59:42.507318+02:00 workstation sshd[35272]: pam_unix(sshd:session): session closed for user sam
+2026-12-10T13:36:34.409883+02:00 workstation sshd[35301]: Accepted publickey for sam from 192.168.0.12 port 30463 ssh2: ED25519 SHA256:BurIXteajSth+r8m6vEDv/MAIZ4gusYbOGg0EBvW7RB
+2026-12-10T13:36:34.449069+02:00 workstation sshd[35301]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-10T13:36:34.499766+02:00 workstation systemd-logind[712]: New session 623 of user sam.
+2026-12-10T14:32:34.409947+02:00 workstation sshd[35301]: Received disconnect from 192.168.0.12 port 30463:11: disconnected by user
+2026-12-10T14:32:34.410935+02:00 workstation sshd[35301]: Disconnected from user sam 192.168.0.12 port 30463
+2026-12-10T14:32:34.411484+02:00 workstation sshd[35301]: pam_unix(sshd:session): session closed for user sam
+2026-12-10T15:57:25.396221+02:00 workstation sshd[35275]: Accepted publickey for sam from 192.168.0.12 port 42685 ssh2: ED25519 SHA256:EhDNronN2/x8dfvEhDJCZXKnD9sFxbMtVdbpB3zjZTE
+2026-12-10T15:57:25.436663+02:00 workstation sshd[35275]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-10T15:57:25.486196+02:00 workstation systemd-logind[712]: New session 706 of user sam.
+2026-12-10T16:07:23.396104+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+2026-12-10T17:14:25.396011+02:00 workstation sshd[35275]: Received disconnect from 192.168.0.12 port 42685:11: disconnected by user
+2026-12-10T17:14:25.397525+02:00 workstation sshd[35275]: Disconnected from user sam 192.168.0.12 port 42685
+2026-12-10T17:14:25.398730+02:00 workstation sshd[35275]: pam_unix(sshd:session): session closed for user sam
+2026-12-10T18:58:01.932065+02:00 workstation sshd[35331]: Accepted publickey for sam from 192.168.0.12 port 36565 ssh2: ED25519 SHA256:vWWHf+6p16l8y7ttUTj7WcOqWHHOAE8RstYLrU5dDpt
+2026-12-10T18:58:01.972263+02:00 workstation sshd[35331]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-10T18:58:02.022348+02:00 workstation systemd-logind[712]: New session 532 of user sam.
+2026-12-10T19:01:06.932699+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/htop
+2026-12-10T19:28:01.932365+02:00 workstation sshd[35331]: Received disconnect from 192.168.0.12 port 36565:11: disconnected by user
+2026-12-10T19:28:01.933076+02:00 workstation sshd[35331]: Disconnected from user sam 192.168.0.12 port 36565
+2026-12-10T19:28:01.934458+02:00 workstation sshd[35331]: pam_unix(sshd:session): session closed for user sam
+2026-12-10T20:04:43.331724+02:00 workstation sshd[35298]: Accepted publickey for sam from 192.168.0.12 port 30588 ssh2: ED25519 SHA256:X87JZT2Q52+inkDmht7H+TC9nadIgXW8SBI6c97TKKv
+2026-12-10T20:04:43.371813+02:00 workstation sshd[35298]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-10T20:04:43.421371+02:00 workstation systemd-logind[712]: New session 572 of user sam.
+2026-12-10T21:18:43.331292+02:00 workstation sshd[35298]: Received disconnect from 192.168.0.12 port 30588:11: disconnected by user
+2026-12-10T21:18:43.332037+02:00 workstation sshd[35298]: Disconnected from user sam 192.168.0.12 port 30588
+2026-12-10T21:18:43.333465+02:00 workstation sshd[35298]: pam_unix(sshd:session): session closed for user sam
+2026-12-10T22:47:55.127526+02:00 workstation sshd[35244]: Accepted publickey for sam from 100.101.7.9 port 18260 ssh2: ED25519 SHA256:VTe8h951jhBu2MNFk2z6k3OvtH0alNLyaH5foTo0AT7
+2026-12-10T22:47:55.167728+02:00 workstation sshd[35244]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-10T22:47:55.217882+02:00 workstation systemd-logind[712]: New session 835 of user sam.
+2026-12-10T22:48:37.127439+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/journalctl -f
+2026-12-10T23:58:55.127260+02:00 workstation sshd[35244]: Received disconnect from 100.101.7.9 port 18260:11: disconnected by user
+2026-12-10T23:58:55.128484+02:00 workstation sshd[35244]: Disconnected from user sam 100.101.7.9 port 18260
+2026-12-10T23:58:55.129914+02:00 workstation sshd[35244]: pam_unix(sshd:session): session closed for user sam
+2026-12-11T00:17:02.157440+02:00 workstation CRON[35424]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-12-11T08:28:19.123533+02:00 workstation sshd[35385]: Accepted publickey for sam from 192.168.0.12 port 18502 ssh2: ED25519 SHA256:TE6pGNjz5FASGX6eln1VAQggWqL3oe7rwh2nJBBgmgJ
+2026-12-11T08:28:19.163264+02:00 workstation sshd[35385]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-11T08:28:19.213032+02:00 workstation systemd-logind[712]: New session 78 of user sam.
+2026-12-11T08:34:18.123673+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/apt update
+2026-12-11T09:47:19.123632+02:00 workstation sshd[35385]: Received disconnect from 192.168.0.12 port 18502:11: disconnected by user
+2026-12-11T09:47:19.124882+02:00 workstation sshd[35385]: Disconnected from user sam 192.168.0.12 port 18502
+2026-12-11T09:47:19.125712+02:00 workstation sshd[35385]: pam_unix(sshd:session): session closed for user sam
+2026-12-11T16:33:00.203828+02:00 workstation sshd[35422]: Accepted publickey for sam from 192.168.0.12 port 32280 ssh2: ED25519 SHA256://PeGkJs5l1LxGAW/zEG60tAc1BDAfJPJ1pdcBAsF9U
+2026-12-11T16:33:00.243164+02:00 workstation sshd[35422]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-11T16:33:00.293399+02:00 workstation systemd-logind[712]: New session 860 of user sam.
+2026-12-11T17:36:00.203113+02:00 workstation sshd[35422]: Received disconnect from 192.168.0.12 port 32280:11: disconnected by user
+2026-12-11T17:36:00.204369+02:00 workstation sshd[35422]: Disconnected from user sam 192.168.0.12 port 32280
+2026-12-11T17:36:00.205666+02:00 workstation sshd[35422]: pam_unix(sshd:session): session closed for user sam
+2026-12-11T23:58:51.774746+02:00 workstation sshd[35390]: Accepted publickey for sam from 192.168.0.12 port 46100 ssh2: ED25519 SHA256:e+A0nXyuMcTGf58SCEkCLHoJulv6c6wENCOawOeIQ5U
+2026-12-11T23:58:51.814529+02:00 workstation sshd[35390]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-11T23:58:51.864868+02:00 workstation systemd-logind[712]: New session 122 of user sam.
+2026-12-12T00:17:02.248602+02:00 workstation CRON[35495]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-12-12T01:15:51.774413+02:00 workstation sshd[35390]: Received disconnect from 192.168.0.12 port 46100:11: disconnected by user
+2026-12-12T01:15:51.775376+02:00 workstation sshd[35390]: Disconnected from user sam 192.168.0.12 port 46100
+2026-12-12T01:15:51.776482+02:00 workstation sshd[35390]: pam_unix(sshd:session): session closed for user sam
+2026-12-12T13:50:32.562942+02:00 workstation sshd[35462]: Accepted publickey for sam from 100.101.7.9 port 8797 ssh2: ED25519 SHA256:wqQfy6ZsZzaHztdJt4QWKqnuLSsGTkIKS1py/Vg6Bku
+2026-12-12T13:50:32.602673+02:00 workstation sshd[35462]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-12T13:50:32.652961+02:00 workstation systemd-logind[712]: New session 677 of user sam.
+2026-12-12T13:53:10.562813+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/journalctl -f
+2026-12-12T14:35:32.562491+02:00 workstation sshd[35462]: Received disconnect from 100.101.7.9 port 8797:11: disconnected by user
+2026-12-12T14:35:32.563037+02:00 workstation sshd[35462]: Disconnected from user sam 100.101.7.9 port 8797
+2026-12-12T14:35:32.564038+02:00 workstation sshd[35462]: pam_unix(sshd:session): session closed for user sam
+2026-12-12T21:51:36.893380+02:00 workstation sshd[35468]: Accepted publickey for sam from 192.168.0.12 port 2392 ssh2: ED25519 SHA256:w9N2kjifTpTqTN0v7L7tgXsjY/mR+JjFIPfwhUvpAcB
+2026-12-12T21:51:36.933193+02:00 workstation sshd[35468]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-12T21:51:36.983468+02:00 workstation systemd-logind[712]: New session 796 of user sam.
+2026-12-12T21:54:28.893349+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/apt update
+2026-12-12T21:57:36.893775+02:00 workstation sshd[35468]: Received disconnect from 192.168.0.12 port 2392:11: disconnected by user
+2026-12-12T21:57:36.894513+02:00 workstation sshd[35468]: Disconnected from user sam 192.168.0.12 port 2392
+2026-12-12T21:57:36.895412+02:00 workstation sshd[35468]: pam_unix(sshd:session): session closed for user sam
+2026-12-12T23:19:30.495907+02:00 workstation sshd[35491]: Accepted publickey for sam from 100.101.7.9 port 17608 ssh2: ED25519 SHA256:UB13JM9lWqLCg5xoRDNwBpZfZ3JxdAywDIQdt6MnS5f
+2026-12-12T23:19:30.535929+02:00 workstation sshd[35491]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-12T23:19:30.585678+02:00 workstation systemd-logind[712]: New session 384 of user sam.
+2026-12-12T23:50:30.495263+02:00 workstation sshd[35491]: Received disconnect from 100.101.7.9 port 17608:11: disconnected by user
+2026-12-12T23:50:30.496291+02:00 workstation sshd[35491]: Disconnected from user sam 100.101.7.9 port 17608
+2026-12-12T23:50:30.497351+02:00 workstation sshd[35491]: pam_unix(sshd:session): session closed for user sam
+2026-12-13T00:17:00.445238+02:00 workstation CRON[35556]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-12-13T09:11:10.089933+02:00 workstation sshd[35545]: Accepted publickey for sam from 192.168.0.12 port 60567 ssh2: ED25519 SHA256:jwEW0VbIzGe03YEH7FU7eLoLiyC68daqtWg45usIJdS
+2026-12-13T09:11:10.129621+02:00 workstation sshd[35545]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-13T09:11:10.179200+02:00 workstation systemd-logind[712]: New session 131 of user sam.
+2026-12-13T10:02:10.089881+02:00 workstation sshd[35545]: Received disconnect from 192.168.0.12 port 60567:11: disconnected by user
+2026-12-13T10:02:10.090081+02:00 workstation sshd[35545]: Disconnected from user sam 192.168.0.12 port 60567
+2026-12-13T10:02:10.091280+02:00 workstation sshd[35545]: pam_unix(sshd:session): session closed for user sam
+2026-12-13T14:14:08.971576+02:00 workstation sshd[35522]: Accepted publickey for sam from 100.101.7.9 port 62517 ssh2: ED25519 SHA256:UMRXYpSIkdJaKO1COxFSnft1XqFf9kaoSlBj7/guAnP
+2026-12-13T14:14:09.011222+02:00 workstation sshd[35522]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-13T14:14:09.061134+02:00 workstation systemd-logind[712]: New session 105 of user sam.
+2026-12-13T15:33:08.971847+02:00 workstation sshd[35522]: Received disconnect from 100.101.7.9 port 62517:11: disconnected by user
+2026-12-13T15:33:08.972432+02:00 workstation sshd[35522]: Disconnected from user sam 100.101.7.9 port 62517
+2026-12-13T15:33:08.973058+02:00 workstation sshd[35522]: pam_unix(sshd:session): session closed for user sam
+2026-12-13T16:42:54.976479+02:00 workstation sshd[35541]: Accepted publickey for sam from 100.101.7.9 port 14008 ssh2: ED25519 SHA256:Y9ByhaFt6t0N3lD3vC9rrIINmgGuWwPcXYCcT/iaubU
+2026-12-13T16:42:55.016856+02:00 workstation sshd[35541]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-13T16:42:55.066497+02:00 workstation systemd-logind[712]: New session 262 of user sam.
+2026-12-13T18:01:54.976833+02:00 workstation sshd[35541]: Received disconnect from 100.101.7.9 port 14008:11: disconnected by user
+2026-12-13T18:01:54.977422+02:00 workstation sshd[35541]: Disconnected from user sam 100.101.7.9 port 14008
+2026-12-13T18:01:54.978967+02:00 workstation sshd[35541]: pam_unix(sshd:session): session closed for user sam
+2026-12-14T00:17:02.504836+02:00 workstation CRON[35647]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-12-14T12:27:51.309163+02:00 workstation sshd[35634]: Accepted publickey for sam from 100.101.7.9 port 28838 ssh2: ED25519 SHA256:ArNmzMa0qtcG5PW0TbvLybpThRqauFgsfWjx2eRvhL2
+2026-12-14T12:27:51.349921+02:00 workstation sshd[35634]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-14T12:27:51.399848+02:00 workstation systemd-logind[712]: New session 675 of user sam.
+2026-12-14T12:31:12.309772+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+2026-12-14T12:34:13.960845+02:00 workstation sshd[35615]: Accepted publickey for sam from 100.101.7.9 port 28560 ssh2: ED25519 SHA256:8+GxMbCs0dXKSqaITos42dAhcCIDQWgA8oUIfSA2mDY
+2026-12-14T12:34:14.000959+02:00 workstation sshd[35615]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-14T12:34:14.050617+02:00 workstation systemd-logind[712]: New session 791 of user sam.
+2026-12-14T12:40:46.960784+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+2026-12-14T13:06:13.960480+02:00 workstation sshd[35615]: Received disconnect from 100.101.7.9 port 28560:11: disconnected by user
+2026-12-14T13:06:13.961749+02:00 workstation sshd[35615]: Disconnected from user sam 100.101.7.9 port 28560
+2026-12-14T13:06:13.962312+02:00 workstation sshd[35615]: pam_unix(sshd:session): session closed for user sam
+2026-12-14T13:52:51.309897+02:00 workstation sshd[35634]: Received disconnect from 100.101.7.9 port 28838:11: disconnected by user
+2026-12-14T13:52:51.310721+02:00 workstation sshd[35634]: Disconnected from user sam 100.101.7.9 port 28838
+2026-12-14T13:52:51.311631+02:00 workstation sshd[35634]: pam_unix(sshd:session): session closed for user sam
+2026-12-14T18:06:36.210223+02:00 workstation sshd[35607]: Accepted publickey for sam from 100.101.7.9 port 14002 ssh2: ED25519 SHA256:80cjV0RFlOhvms8lw/4z7yDJ5goE9RXP/1tlGguqxo9
+2026-12-14T18:06:36.250579+02:00 workstation sshd[35607]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-14T18:06:36.300270+02:00 workstation systemd-logind[712]: New session 597 of user sam.
+2026-12-14T18:15:01.210899+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/apt update
+2026-12-14T19:04:36.210640+02:00 workstation sshd[35607]: Received disconnect from 100.101.7.9 port 14002:11: disconnected by user
+2026-12-14T19:04:36.211605+02:00 workstation sshd[35607]: Disconnected from user sam 100.101.7.9 port 14002
+2026-12-14T19:04:36.212432+02:00 workstation sshd[35607]: pam_unix(sshd:session): session closed for user sam
+2026-12-14T23:59:07.793822+02:00 workstation sshd[35590]: Accepted publickey for sam from 192.168.0.12 port 3258 ssh2: ED25519 SHA256:GGMlYC/UXdx7IFdMrlQx9VkOISSRlnFTLY07Zof9hWq
+2026-12-14T23:59:07.833653+02:00 workstation sshd[35590]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-14T23:59:07.883663+02:00 workstation systemd-logind[712]: New session 631 of user sam.
+2026-12-15T00:07:42.793335+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+2026-12-15T00:09:07.793241+02:00 workstation sshd[35590]: Received disconnect from 192.168.0.12 port 3258:11: disconnected by user
+2026-12-15T00:09:07.794720+02:00 workstation sshd[35590]: Disconnected from user sam 192.168.0.12 port 3258
+2026-12-15T00:09:07.795882+02:00 workstation sshd[35590]: pam_unix(sshd:session): session closed for user sam
+2026-12-15T00:17:01.087532+02:00 workstation CRON[35825]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-12-15T10:38:07.725119+02:00 workstation sshd[35768]: Accepted publickey for sam from 100.101.7.9 port 5552 ssh2: ED25519 SHA256:XcpMw8pF9A9aFw+NJJT7TL/3uNOrJEhSoF0IRg6bXr3
+2026-12-15T10:38:07.765518+02:00 workstation sshd[35768]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-15T10:38:07.815642+02:00 workstation systemd-logind[712]: New session 421 of user sam.
+2026-12-15T10:41:23.725648+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/apt update
+2026-12-15T11:41:56.006525+02:00 workstation sshd[35669]: Accepted publickey for sam from 192.168.0.12 port 29242 ssh2: ED25519 SHA256:oKI3fXrDitf0hZLw9q2v4tWcZY5pDTJ/HzD6Xy1y1DC
+2026-12-15T11:41:56.046810+02:00 workstation sshd[35669]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-15T11:41:56.096781+02:00 workstation systemd-logind[712]: New session 467 of user sam.
+2026-12-15T11:58:07.725901+02:00 workstation sshd[35768]: Received disconnect from 100.101.7.9 port 5552:11: disconnected by user
+2026-12-15T11:58:07.726097+02:00 workstation sshd[35768]: Disconnected from user sam 100.101.7.9 port 5552
+2026-12-15T11:58:07.727455+02:00 workstation sshd[35768]: pam_unix(sshd:session): session closed for user sam
+2026-12-15T12:19:56.006459+02:00 workstation sshd[35669]: Received disconnect from 192.168.0.12 port 29242:11: disconnected by user
+2026-12-15T12:19:56.007009+02:00 workstation sshd[35669]: Disconnected from user sam 192.168.0.12 port 29242
+2026-12-15T12:19:56.008154+02:00 workstation sshd[35669]: pam_unix(sshd:session): session closed for user sam
+2026-12-15T14:37:35.953240+02:00 workstation sshd[35720]: Accepted publickey for sam from 100.101.7.9 port 61316 ssh2: ED25519 SHA256:PqAUpYrW55TSlQepBBEarcNe/QsIdronaYT+46oi88h
+2026-12-15T14:37:35.993037+02:00 workstation sshd[35720]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-15T14:37:36.043650+02:00 workstation systemd-logind[712]: New session 222 of user sam.
+2026-12-15T15:23:35.953254+02:00 workstation sshd[35720]: Received disconnect from 100.101.7.9 port 61316:11: disconnected by user
+2026-12-15T15:23:35.954881+02:00 workstation sshd[35720]: Disconnected from user sam 100.101.7.9 port 61316
+2026-12-15T15:23:35.955537+02:00 workstation sshd[35720]: pam_unix(sshd:session): session closed for user sam
+2026-12-15T15:29:24.254929+02:00 workstation sshd[35700]: Accepted publickey for sam from 192.168.0.12 port 47708 ssh2: ED25519 SHA256:SCcFwOeHT6kfkyOL97ow43UuGVjtsoPYJMBu5DGttn4
+2026-12-15T15:29:24.294846+02:00 workstation sshd[35700]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-15T15:29:24.344653+02:00 workstation systemd-logind[712]: New session 396 of user sam.
+2026-12-15T16:53:24.254163+02:00 workstation sshd[35700]: Received disconnect from 192.168.0.12 port 47708:11: disconnected by user
+2026-12-15T16:53:24.255323+02:00 workstation sshd[35700]: Disconnected from user sam 192.168.0.12 port 47708
+2026-12-15T16:53:24.256507+02:00 workstation sshd[35700]: pam_unix(sshd:session): session closed for user sam
+2026-12-15T21:19:54.506490+02:00 workstation sshd[35731]: Accepted publickey for sam from 192.168.0.12 port 50475 ssh2: ED25519 SHA256:Xt9x6ifu04mMey0nNZltWy7a1sdNeefan+HNxQMVfAh
+2026-12-15T21:19:54.546345+02:00 workstation sshd[35731]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-15T21:19:54.596524+02:00 workstation systemd-logind[712]: New session 124 of user sam.
+2026-12-15T22:43:54.506086+02:00 workstation sshd[35731]: Received disconnect from 192.168.0.12 port 50475:11: disconnected by user
+2026-12-15T22:43:54.507991+02:00 workstation sshd[35731]: Disconnected from user sam 192.168.0.12 port 50475
+2026-12-15T22:43:54.508895+02:00 workstation sshd[35731]: pam_unix(sshd:session): session closed for user sam
+2026-12-15T22:55:10.391812+02:00 workstation sshd[35789]: Accepted publickey for sam from 100.101.7.9 port 34600 ssh2: ED25519 SHA256:hWuyFX7G2VYWFV6BAR0AZHv+bq/3BBTO/eZKqi49V/L
+2026-12-15T22:55:10.431448+02:00 workstation sshd[35789]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-15T22:55:10.481161+02:00 workstation systemd-logind[712]: New session 433 of user sam.
+2026-12-15T22:57:55.391760+02:00 workstation sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/docker compose pull
+2026-12-15T23:00:10.391416+02:00 workstation sshd[35789]: Received disconnect from 100.101.7.9 port 34600:11: disconnected by user
+2026-12-15T23:00:10.392905+02:00 workstation sshd[35789]: Disconnected from user sam 100.101.7.9 port 34600
+2026-12-15T23:00:10.393247+02:00 workstation sshd[35789]: pam_unix(sshd:session): session closed for user sam
+2026-12-16T00:17:01.936304+02:00 workstation CRON[35885]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-12-16T09:08:16.903137+02:00 workstation sshd[35863]: Accepted publickey for sam from 100.101.7.9 port 34959 ssh2: ED25519 SHA256:pqA90sesQpAte+Zh7rgsDpb+ZVGT7oqgL4xMTLybSwV
+2026-12-16T09:08:16.943259+02:00 workstation sshd[35863]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-16T09:08:16.993811+02:00 workstation systemd-logind[712]: New session 545 of user sam.
+2026-12-16T10:08:16.903304+02:00 workstation sshd[35863]: Received disconnect from 100.101.7.9 port 34959:11: disconnected by user
+2026-12-16T10:08:16.904104+02:00 workstation sshd[35863]: Disconnected from user sam 100.101.7.9 port 34959
+2026-12-16T10:08:16.905326+02:00 workstation sshd[35863]: pam_unix(sshd:session): session closed for user sam
+2026-12-16T11:14:48.854620+02:00 workstation sshd[35855]: Accepted publickey for sam from 100.101.7.9 port 37904 ssh2: ED25519 SHA256:R0qMuGJZMh3fTVwV/zDVxv7P4WXWDx8zjzK4gA9Gceg
+2026-12-16T11:14:48.894809+02:00 workstation sshd[35855]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+2026-12-16T11:14:48.944661+02:00 workstation systemd-logind[712]: New session 706 of user sam.
+2026-12-16T12:04:48.854579+02:00 workstation sshd[35855]: Received disconnect from 100.101.7.9 port 37904:11: disconnected by user
+2026-12-16T12:04:48.855429+02:00 workstation sshd[35855]: Disconnected from user sam 100.101.7.9 port 37904
+2026-12-16T12:04:48.856453+02:00 workstation sshd[35855]: pam_unix(sshd:session): session closed for user sam

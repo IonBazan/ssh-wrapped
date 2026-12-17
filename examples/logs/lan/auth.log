@@ -1,0 +1,690 @@
+2026-12-13T00:01:01.971271+01:00 pihole sshd[160926]: Invalid user guest from 192.168.1.145 port 30971
+2026-12-13T00:01:03.304078+01:00 pihole sshd[160926]: Failed password for invalid user guest from 192.168.1.145 port 30971 ssh2
+2026-12-13T00:01:05.186345+01:00 pihole sshd[160926]: Failed password for invalid user guest from 192.168.1.145 port 30971 ssh2
+2026-12-13T00:01:07.406265+01:00 pihole sshd[160926]: Failed password for invalid user guest from 192.168.1.145 port 30971 ssh2
+2026-12-13T00:01:07.994214+01:00 pihole sshd[160926]: Received disconnect from 192.168.1.145 port 30971:11: Bye Bye [preauth]
+2026-12-13T00:01:07.995475+01:00 pihole sshd[160926]: Disconnected from invalid user guest 192.168.1.145 port 30971 [preauth]
+2026-12-13T00:17:00.088011+01:00 pihole CRON[161577]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-12-13T00:34:19.446847+01:00 pihole sshd[160976]: Invalid user admin from 192.168.1.145 port 44621
+2026-12-13T00:34:22.141544+01:00 pihole sshd[160976]: Failed password for invalid user admin from 192.168.1.145 port 44621 ssh2
+2026-12-13T00:34:22.317658+01:00 pihole sshd[160976]: Received disconnect from 192.168.1.145 port 44621:11: Bye Bye [preauth]
+2026-12-13T00:34:22.318218+01:00 pihole sshd[160976]: Disconnected from invalid user admin 192.168.1.145 port 44621 [preauth]
+2026-12-13T00:43:02.864250+01:00 pihole sshd[161316]: Invalid user ubuntu from 10.8.0.15 port 30996
+2026-12-13T00:43:06.033378+01:00 pihole sshd[161316]: Failed password for invalid user ubuntu from 10.8.0.15 port 30996 ssh2
+2026-12-13T00:43:06.152404+01:00 pihole sshd[161316]: Connection closed by invalid user ubuntu 10.8.0.15 port 30996 [preauth]
+2026-12-13T00:55:40.519050+01:00 pihole sshd[160955]: Invalid user admin from 192.168.1.145 port 61879
+2026-12-13T00:55:41.800918+01:00 pihole sshd[160955]: Failed password for invalid user admin from 192.168.1.145 port 61879 ssh2
+2026-12-13T00:55:43.954626+01:00 pihole sshd[160955]: Failed password for invalid user admin from 192.168.1.145 port 61879 ssh2
+2026-12-13T00:55:44.375456+01:00 pihole sshd[160955]: Connection closed by invalid user admin 192.168.1.145 port 61879 [preauth]
+2026-12-13T01:32:00.811105+01:00 pihole sshd[160505]: Invalid user admin from 192.168.1.145 port 63599
+2026-12-13T01:32:04.131045+01:00 pihole sshd[160505]: Failed password for invalid user admin from 192.168.1.145 port 63599 ssh2
+2026-12-13T01:32:06.306224+01:00 pihole sshd[160505]: Failed password for invalid user admin from 192.168.1.145 port 63599 ssh2
+2026-12-13T01:32:08.249243+01:00 pihole sshd[160505]: Failed password for invalid user admin from 192.168.1.145 port 63599 ssh2
+2026-12-13T01:32:08.596386+01:00 pihole sshd[160505]: Connection closed by invalid user admin 192.168.1.145 port 63599 [preauth]
+2026-12-13T01:46:24.084393+01:00 pihole sshd[160969]: Connection closed by authenticating user root 192.168.1.145 port 13206 [preauth]
+2026-12-13T02:46:55.196820+01:00 pihole sshd[161357]: Invalid user deploy from 10.8.0.15 port 17741
+2026-12-13T02:46:57.039525+01:00 pihole sshd[161357]: Failed password for invalid user deploy from 10.8.0.15 port 17741 ssh2
+2026-12-13T02:46:57.686565+01:00 pihole sshd[161357]: Received disconnect from 10.8.0.15 port 17741:11: Bye Bye [preauth]
+2026-12-13T02:46:57.687878+01:00 pihole sshd[161357]: Disconnected from invalid user deploy 10.8.0.15 port 17741 [preauth]
+2026-12-13T02:56:37.364466+01:00 pihole sshd[161276]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.18  user=root
+2026-12-13T02:56:40.199966+01:00 pihole sshd[161276]: Failed password for root from 172.17.0.18 port 59258 ssh2
+2026-12-13T02:56:40.770965+01:00 pihole sshd[161276]: Received disconnect from 172.17.0.18 port 59258:11: Bye Bye [preauth]
+2026-12-13T02:56:40.771253+01:00 pihole sshd[161276]: Disconnected from authenticating user root 172.17.0.18 port 59258 [preauth]
+2026-12-13T03:00:07.517905+01:00 pihole sshd[160800]: Invalid user ubnt from 192.168.1.145 port 38054
+2026-12-13T03:00:09.640277+01:00 pihole sshd[160800]: Failed password for invalid user ubnt from 192.168.1.145 port 38054 ssh2
+2026-12-13T03:00:10.077278+01:00 pihole sshd[160800]: Received disconnect from 192.168.1.145 port 38054:11: Bye Bye [preauth]
+2026-12-13T03:00:10.078676+01:00 pihole sshd[160800]: Disconnected from invalid user ubnt 192.168.1.145 port 38054 [preauth]
+2026-12-13T03:00:41.580728+01:00 pihole sshd[160910]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=root
+2026-12-13T03:00:44.210723+01:00 pihole sshd[160910]: Failed password for root from 192.168.1.145 port 39326 ssh2
+2026-12-13T03:00:47.530245+01:00 pihole sshd[160910]: Failed password for root from 192.168.1.145 port 39326 ssh2
+2026-12-13T03:00:49.176329+01:00 pihole sshd[160910]: Failed password for root from 192.168.1.145 port 39326 ssh2
+2026-12-13T03:00:49.709642+01:00 pihole sshd[160910]: Connection closed by authenticating user root 192.168.1.145 port 39326 [preauth]
+2026-12-13T03:29:26.748811+01:00 pihole sshd[160659]: Invalid user ubnt from 192.168.1.145 port 32625
+2026-12-13T03:29:29.049370+01:00 pihole sshd[160659]: Failed password for invalid user ubnt from 192.168.1.145 port 32625 ssh2
+2026-12-13T03:29:30.548281+01:00 pihole sshd[160659]: Failed password for invalid user ubnt from 192.168.1.145 port 32625 ssh2
+2026-12-13T03:29:33.100271+01:00 pihole sshd[160659]: Failed password for invalid user ubnt from 192.168.1.145 port 32625 ssh2
+2026-12-13T03:29:33.287950+01:00 pihole sshd[160659]: Received disconnect from 192.168.1.145 port 32625:11: Bye Bye [preauth]
+2026-12-13T03:29:33.288136+01:00 pihole sshd[160659]: Disconnected from invalid user ubnt 192.168.1.145 port 32625 [preauth]
+2026-12-13T03:32:41.916585+01:00 pihole sshd[160516]: Invalid user admin from 192.168.1.145 port 26750
+2026-12-13T03:32:45.357644+01:00 pihole sshd[160516]: Failed password for invalid user admin from 192.168.1.145 port 26750 ssh2
+2026-12-13T03:32:45.816031+01:00 pihole sshd[160516]: Received disconnect from 192.168.1.145 port 26750:11: Bye Bye [preauth]
+2026-12-13T03:32:45.817047+01:00 pihole sshd[160516]: Disconnected from invalid user admin 192.168.1.145 port 26750 [preauth]
+2026-12-13T03:51:24.067472+01:00 pihole sshd[160500]: Invalid user admin from 192.168.1.145 port 62094
+2026-12-13T03:51:25.604932+01:00 pihole sshd[160500]: Failed password for invalid user admin from 192.168.1.145 port 62094 ssh2
+2026-12-13T03:51:25.948255+01:00 pihole sshd[160500]: Received disconnect from 192.168.1.145 port 62094:11: Bye Bye [preauth]
+2026-12-13T03:51:25.949539+01:00 pihole sshd[160500]: Disconnected from invalid user admin 192.168.1.145 port 62094 [preauth]
+2026-12-13T03:52:54.233106+01:00 pihole sshd[160534]: Invalid user admin from 192.168.1.145 port 31475
+2026-12-13T03:52:55.634433+01:00 pihole sshd[160534]: Failed password for invalid user admin from 192.168.1.145 port 31475 ssh2
+2026-12-13T03:52:55.790425+01:00 pihole sshd[160534]: Received disconnect from 192.168.1.145 port 31475:11: Bye Bye [preauth]
+2026-12-13T03:52:55.791206+01:00 pihole sshd[160534]: Disconnected from invalid user admin 192.168.1.145 port 31475 [preauth]
+2026-12-13T04:23:00.746334+01:00 pihole sshd[160714]: Invalid user admin from 192.168.1.145 port 43294
+2026-12-13T04:23:02.460819+01:00 pihole sshd[160714]: Failed password for invalid user admin from 192.168.1.145 port 43294 ssh2
+2026-12-13T04:23:04.137604+01:00 pihole sshd[160714]: Failed password for invalid user admin from 192.168.1.145 port 43294 ssh2
+2026-12-13T04:23:06.468981+01:00 pihole sshd[160714]: Failed password for invalid user admin from 192.168.1.145 port 43294 ssh2
+2026-12-13T04:23:07.017171+01:00 pihole sshd[160714]: Connection closed by invalid user admin 192.168.1.145 port 43294 [preauth]
+2026-12-13T04:26:14.980348+01:00 pihole sshd[160761]: Invalid user guest from 192.168.1.145 port 47184
+2026-12-13T04:26:18.187017+01:00 pihole sshd[160761]: Failed password for invalid user guest from 192.168.1.145 port 47184 ssh2
+2026-12-13T04:26:18.496594+01:00 pihole sshd[160761]: Received disconnect from 192.168.1.145 port 47184:11: Bye Bye [preauth]
+2026-12-13T04:26:18.497517+01:00 pihole sshd[160761]: Disconnected from invalid user guest 192.168.1.145 port 47184 [preauth]
+2026-12-13T04:52:21.293533+01:00 pihole sshd[160696]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=pi
+2026-12-13T04:52:23.982735+01:00 pihole sshd[160696]: Failed password for pi from 192.168.1.145 port 53036 ssh2
+2026-12-13T04:52:25.603870+01:00 pihole sshd[160696]: Failed password for pi from 192.168.1.145 port 53036 ssh2
+2026-12-13T04:52:26.072614+01:00 pihole sshd[160696]: Connection closed by authenticating user pi 192.168.1.145 port 53036 [preauth]
+2026-12-13T05:27:33.604561+01:00 pihole sshd[161531]: Did not receive identification string from 100.101.154.254 port 2405
+2026-12-13T05:50:41.153235+01:00 pihole sshd[160856]: Invalid user admin from 192.168.1.145 port 9663
+2026-12-13T05:50:44.457169+01:00 pihole sshd[160856]: Failed password for invalid user admin from 192.168.1.145 port 9663 ssh2
+2026-12-13T05:50:45.015147+01:00 pihole sshd[160856]: Received disconnect from 192.168.1.145 port 9663:11: Bye Bye [preauth]
+2026-12-13T05:50:45.016812+01:00 pihole sshd[160856]: Disconnected from invalid user admin 192.168.1.145 port 9663 [preauth]
+2026-12-13T07:43:41.306734+01:00 pihole sshd[161200]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.18  user=root
+2026-12-13T07:43:42.578685+01:00 pihole sshd[161200]: Failed password for root from 172.17.0.18 port 38641 ssh2
+2026-12-13T07:43:43.781527+01:00 pihole sshd[161200]: Failed password for root from 172.17.0.18 port 38641 ssh2
+2026-12-13T07:43:44.407924+01:00 pihole sshd[161200]: Received disconnect from 172.17.0.18 port 38641:11: Bye Bye [preauth]
+2026-12-13T07:43:44.408171+01:00 pihole sshd[161200]: Disconnected from authenticating user root 172.17.0.18 port 38641 [preauth]
+2026-12-13T07:46:24.500372+01:00 pihole sshd[160635]: Invalid user guest from 192.168.1.145 port 60257
+2026-12-13T07:46:27.053187+01:00 pihole sshd[160635]: Failed password for invalid user guest from 192.168.1.145 port 60257 ssh2
+2026-12-13T07:46:27.437437+01:00 pihole sshd[160635]: Received disconnect from 192.168.1.145 port 60257:11: Bye Bye [preauth]
+2026-12-13T07:46:27.438391+01:00 pihole sshd[160635]: Disconnected from invalid user guest 192.168.1.145 port 60257 [preauth]
+2026-12-13T07:56:38.524169+01:00 pihole sshd[161039]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.18  user=root
+2026-12-13T07:56:41.672921+01:00 pihole sshd[161039]: Failed password for root from 172.17.0.18 port 25545 ssh2
+2026-12-13T07:56:44.175626+01:00 pihole sshd[161039]: Failed password for root from 172.17.0.18 port 25545 ssh2
+2026-12-13T07:56:46.003521+01:00 pihole sshd[161039]: Failed password for root from 172.17.0.18 port 25545 ssh2
+2026-12-13T07:56:48.508137+01:00 pihole sshd[161039]: Failed password for root from 172.17.0.18 port 25545 ssh2
+2026-12-13T07:56:49.817866+01:00 pihole sshd[161039]: Failed password for root from 172.17.0.18 port 25545 ssh2
+2026-12-13T07:56:51.699798+01:00 pihole sshd[161039]: Failed password for root from 172.17.0.18 port 25545 ssh2
+2026-12-13T07:56:51.841032+01:00 pihole sshd[161039]: Received disconnect from 172.17.0.18 port 25545:11: Bye Bye [preauth]
+2026-12-13T07:56:51.842612+01:00 pihole sshd[161039]: Disconnected from authenticating user root 172.17.0.18 port 25545 [preauth]
+2026-12-13T09:14:29.684540+01:00 pihole sshd[161122]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.20  user=root
+2026-12-13T09:14:32.141810+01:00 pihole sshd[161122]: Failed password for root from 172.17.0.20 port 22039 ssh2
+2026-12-13T09:14:34.574100+01:00 pihole sshd[161122]: Failed password for root from 172.17.0.20 port 22039 ssh2
+2026-12-13T09:14:34.770522+01:00 pihole sshd[161122]: Received disconnect from 172.17.0.20 port 22039:11: Bye Bye [preauth]
+2026-12-13T09:14:34.771772+01:00 pihole sshd[161122]: Disconnected from authenticating user root 172.17.0.20 port 22039 [preauth]
+2026-12-13T09:28:46.162195+01:00 pihole sshd[161411]: Invalid user test from 10.8.0.1 port 15900
+2026-12-13T09:28:49.117047+01:00 pihole sshd[161411]: Failed password for invalid user test from 10.8.0.1 port 15900 ssh2
+2026-12-13T09:28:51.138706+01:00 pihole sshd[161411]: Failed password for invalid user test from 10.8.0.1 port 15900 ssh2
+2026-12-13T09:28:51.295733+01:00 pihole sshd[161411]: Received disconnect from 10.8.0.1 port 15900:11: Bye Bye [preauth]
+2026-12-13T09:28:51.296116+01:00 pihole sshd[161411]: Disconnected from invalid user test 10.8.0.1 port 15900 [preauth]
+2026-12-13T09:38:55.541735+01:00 pihole sshd[161444]: error: kex_exchange_identification: Connection closed by remote host
+2026-12-13T09:38:55.542789+01:00 pihole sshd[161444]: Connection closed by 192.168.1.232 port 24234
+2026-12-13T10:19:34.804038+01:00 pihole sshd[160765]: Invalid user admin from 192.168.1.145 port 15347
+2026-12-13T10:19:37.401801+01:00 pihole sshd[160765]: Failed password for invalid user admin from 192.168.1.145 port 15347 ssh2
+2026-12-13T10:19:37.551019+01:00 pihole sshd[160765]: Received disconnect from 192.168.1.145 port 15347:11: Bye Bye [preauth]
+2026-12-13T10:19:37.552157+01:00 pihole sshd[160765]: Disconnected from invalid user admin 192.168.1.145 port 15347 [preauth]
+2026-12-13T10:32:25.168378+01:00 pihole sshd[160463]: Invalid user default from 192.168.1.145 port 60687
+2026-12-13T10:32:26.536608+01:00 pihole sshd[160463]: Failed password for invalid user default from 192.168.1.145 port 60687 ssh2
+2026-12-13T10:32:27.086175+01:00 pihole sshd[160463]: Received disconnect from 192.168.1.145 port 60687:11: Bye Bye [preauth]
+2026-12-13T10:32:27.087320+01:00 pihole sshd[160463]: Disconnected from invalid user default 192.168.1.145 port 60687 [preauth]
+2026-12-13T11:05:21.000047+01:00 pihole sshd[161385]: Invalid user admin from 10.8.0.1 port 23896
+2026-12-13T11:05:22.252598+01:00 pihole sshd[161385]: Failed password for invalid user admin from 10.8.0.1 port 23896 ssh2
+2026-12-13T11:05:22.447271+01:00 pihole sshd[161385]: Received disconnect from 10.8.0.1 port 23896:11: Bye Bye [preauth]
+2026-12-13T11:05:22.448598+01:00 pihole sshd[161385]: Disconnected from invalid user admin 10.8.0.1 port 23896 [preauth]
+2026-12-13T11:08:36.924782+01:00 pihole sshd[161492]: error: kex_exchange_identification: Connection closed by remote host
+2026-12-13T11:08:36.925341+01:00 pihole sshd[161492]: Connection closed by 172.17.0.183 port 48242
+2026-12-13T11:23:18.108619+01:00 pihole sshd[160636]: Invalid user guest from 192.168.1.145 port 29469
+2026-12-13T11:23:20.376856+01:00 pihole sshd[160636]: Failed password for invalid user guest from 192.168.1.145 port 29469 ssh2
+2026-12-13T11:23:21.021088+01:00 pihole sshd[160636]: Connection closed by invalid user guest 192.168.1.145 port 29469 [preauth]
+2026-12-13T12:55:20.503889+01:00 pihole sshd[161067]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.20  user=root
+2026-12-13T12:55:22.645706+01:00 pihole sshd[161067]: Failed password for root from 172.17.0.20 port 23993 ssh2
+2026-12-13T12:55:23.150883+01:00 pihole sshd[161067]: Received disconnect from 172.17.0.20 port 23993:11: Bye Bye [preauth]
+2026-12-13T12:55:23.151781+01:00 pihole sshd[161067]: Disconnected from authenticating user root 172.17.0.20 port 23993 [preauth]
+2026-12-13T13:15:15.066194+01:00 pihole sshd[161251]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.18  user=root
+2026-12-13T13:15:18.029585+01:00 pihole sshd[161251]: Failed password for root from 172.17.0.18 port 45811 ssh2
+2026-12-13T13:15:18.592338+01:00 pihole sshd[161251]: Received disconnect from 172.17.0.18 port 45811:11: Bye Bye [preauth]
+2026-12-13T13:15:18.593482+01:00 pihole sshd[161251]: Disconnected from authenticating user root 172.17.0.18 port 45811 [preauth]
+2026-12-13T14:22:02.849784+01:00 pihole sshd[161007]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.18  user=root
+2026-12-13T14:22:03.940726+01:00 pihole sshd[161007]: Failed password for root from 172.17.0.18 port 21567 ssh2
+2026-12-13T14:22:07.265030+01:00 pihole sshd[161007]: Failed password for root from 172.17.0.18 port 21567 ssh2
+2026-12-13T14:22:07.676647+01:00 pihole sshd[161007]: Received disconnect from 172.17.0.18 port 21567:11: Bye Bye [preauth]
+2026-12-13T14:22:07.677721+01:00 pihole sshd[161007]: Disconnected from authenticating user root 172.17.0.18 port 21567 [preauth]
+2026-12-13T14:23:07.839240+01:00 pihole sshd[161220]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.18  user=root
+2026-12-13T14:23:10.221437+01:00 pihole sshd[161220]: Failed password for root from 172.17.0.18 port 10216 ssh2
+2026-12-13T14:23:10.816394+01:00 pihole sshd[161220]: Received disconnect from 172.17.0.18 port 10216:11: Bye Bye [preauth]
+2026-12-13T14:23:10.817020+01:00 pihole sshd[161220]: Disconnected from authenticating user root 172.17.0.18 port 10216 [preauth]
+2026-12-13T14:44:05.388678+01:00 pihole sshd[160561]: Invalid user admin from 192.168.1.145 port 46460
+2026-12-13T14:44:08.296315+01:00 pihole sshd[160561]: Failed password for invalid user admin from 192.168.1.145 port 46460 ssh2
+2026-12-13T14:44:08.414738+01:00 pihole sshd[160561]: Received disconnect from 192.168.1.145 port 46460:11: Bye Bye [preauth]
+2026-12-13T14:44:08.415610+01:00 pihole sshd[160561]: Disconnected from invalid user admin 192.168.1.145 port 46460 [preauth]
+2026-12-13T15:33:15.682285+01:00 pihole sshd[160829]: Invalid user admin from 192.168.1.145 port 61938
+2026-12-13T15:33:18.675023+01:00 pihole sshd[160829]: Failed password for invalid user admin from 192.168.1.145 port 61938 ssh2
+2026-12-13T15:33:21.336782+01:00 pihole sshd[160829]: Failed password for invalid user admin from 192.168.1.145 port 61938 ssh2
+2026-12-13T15:33:21.884905+01:00 pihole sshd[160829]: Received disconnect from 192.168.1.145 port 61938:11: Bye Bye [preauth]
+2026-12-13T15:33:21.885410+01:00 pihole sshd[160829]: Disconnected from invalid user admin 192.168.1.145 port 61938 [preauth]
+2026-12-13T16:30:40.664028+01:00 pihole sshd[161414]: Unable to negotiate with 10.8.0.222 port 18573: no matching key exchange method found. Their offer: diffie-hellman-group14-sha1,diffie-hellman-group-exchange-sha1,diffie-hellman-group1-sha1 [preauth]
+2026-12-13T16:43:57.385514+01:00 pihole sshd[160854]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=pi
+2026-12-13T16:44:00.136363+01:00 pihole sshd[160854]: Failed password for pi from 192.168.1.145 port 15954 ssh2
+2026-12-13T16:44:00.481694+01:00 pihole sshd[160854]: Received disconnect from 192.168.1.145 port 15954:11: Bye Bye [preauth]
+2026-12-13T16:44:00.482752+01:00 pihole sshd[160854]: Disconnected from authenticating user pi 192.168.1.145 port 15954 [preauth]
+2026-12-13T17:12:18.607508+01:00 pihole sshd[160448]: Connection closed by authenticating user pi 192.168.1.145 port 14237 [preauth]
+2026-12-13T18:40:45.867239+01:00 pihole sshd[160731]: Invalid user admin from 192.168.1.145 port 65123
+2026-12-13T18:40:48.967555+01:00 pihole sshd[160731]: Failed password for invalid user admin from 192.168.1.145 port 65123 ssh2
+2026-12-13T18:40:49.116084+01:00 pihole sshd[160731]: Connection closed by invalid user admin 192.168.1.145 port 65123 [preauth]
+2026-12-13T18:44:15.448889+01:00 pihole sshd[160669]: Invalid user admin from 192.168.1.145 port 17703
+2026-12-13T18:44:17.994959+01:00 pihole sshd[160669]: Failed password for invalid user admin from 192.168.1.145 port 17703 ssh2
+2026-12-13T18:44:18.293093+01:00 pihole sshd[160669]: Received disconnect from 192.168.1.145 port 17703:11: Bye Bye [preauth]
+2026-12-13T18:44:18.294218+01:00 pihole sshd[160669]: Disconnected from invalid user admin 192.168.1.145 port 17703 [preauth]
+2026-12-13T18:46:21.031907+01:00 pihole sshd[161166]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.18  user=root
+2026-12-13T18:46:23.402966+01:00 pihole sshd[161166]: Failed password for root from 172.17.0.18 port 13120 ssh2
+2026-12-13T18:46:23.535540+01:00 pihole sshd[161166]: Received disconnect from 172.17.0.18 port 13120:11: Bye Bye [preauth]
+2026-12-13T18:46:23.536787+01:00 pihole sshd[161166]: Disconnected from authenticating user root 172.17.0.18 port 13120 [preauth]
+2026-12-13T20:03:05.375863+01:00 pihole sshd[161055]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.20  user=root
+2026-12-13T20:03:07.368801+01:00 pihole sshd[161055]: Failed password for root from 172.17.0.20 port 59127 ssh2
+2026-12-13T20:03:10.440606+01:00 pihole sshd[161055]: Failed password for root from 172.17.0.20 port 59127 ssh2
+2026-12-13T20:03:11.026740+01:00 pihole sshd[161055]: Received disconnect from 172.17.0.20 port 59127:11: Bye Bye [preauth]
+2026-12-13T20:03:11.027153+01:00 pihole sshd[161055]: Disconnected from authenticating user root 172.17.0.20 port 59127 [preauth]
+2026-12-13T20:20:58.723346+01:00 pihole sshd[160892]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=pi
+2026-12-13T20:21:00.056134+01:00 pihole sshd[160892]: Failed password for pi from 192.168.1.145 port 52683 ssh2
+2026-12-13T20:21:00.641492+01:00 pihole sshd[160892]: Received disconnect from 192.168.1.145 port 52683:11: Bye Bye [preauth]
+2026-12-13T20:21:00.642926+01:00 pihole sshd[160892]: Disconnected from authenticating user pi 192.168.1.145 port 52683 [preauth]
+2026-12-13T20:21:53.917171+01:00 pihole sshd[160673]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=pi
+2026-12-13T20:21:55.380671+01:00 pihole sshd[160673]: Failed password for pi from 192.168.1.145 port 35944 ssh2
+2026-12-13T20:21:55.793616+01:00 pihole sshd[160673]: Received disconnect from 192.168.1.145 port 35944:11: Bye Bye [preauth]
+2026-12-13T20:21:55.794356+01:00 pihole sshd[160673]: Disconnected from authenticating user pi 192.168.1.145 port 35944 [preauth]
+2026-12-13T20:32:31.674782+01:00 pihole sshd[161113]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.18  user=root
+2026-12-13T20:32:34.497595+01:00 pihole sshd[161113]: Failed password for root from 172.17.0.18 port 16274 ssh2
+2026-12-13T20:32:37.631640+01:00 pihole sshd[161113]: Failed password for root from 172.17.0.18 port 16274 ssh2
+2026-12-13T20:32:38.022704+01:00 pihole sshd[161113]: Received disconnect from 172.17.0.18 port 16274:11: Bye Bye [preauth]
+2026-12-13T20:32:38.023233+01:00 pihole sshd[161113]: Disconnected from authenticating user root 172.17.0.18 port 16274 [preauth]
+2026-12-13T21:41:21.980961+01:00 pihole sshd[161161]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.18  user=root
+2026-12-13T21:41:24.264654+01:00 pihole sshd[161161]: Failed password for root from 172.17.0.18 port 65187 ssh2
+2026-12-13T21:41:24.829419+01:00 pihole sshd[161161]: Received disconnect from 172.17.0.18 port 65187:11: Bye Bye [preauth]
+2026-12-13T21:41:24.830595+01:00 pihole sshd[161161]: Disconnected from authenticating user root 172.17.0.18 port 65187 [preauth]
+2026-12-13T21:42:34.961439+01:00 pihole sshd[160596]: Connection closed by authenticating user pi 192.168.1.145 port 17499 [preauth]
+2026-12-13T22:06:54.174858+01:00 pihole sshd[161091]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.18  user=root
+2026-12-13T22:06:56.285664+01:00 pihole sshd[161091]: Failed password for root from 172.17.0.18 port 62413 ssh2
+2026-12-13T22:06:56.685509+01:00 pihole sshd[161091]: Received disconnect from 172.17.0.18 port 62413:11: Bye Bye [preauth]
+2026-12-13T22:06:56.686392+01:00 pihole sshd[161091]: Disconnected from authenticating user root 172.17.0.18 port 62413 [preauth]
+2026-12-13T22:20:19.621836+01:00 pihole sshd[161329]: Invalid user admin from 10.8.0.15 port 23843
+2026-12-13T22:20:22.248186+01:00 pihole sshd[161329]: Failed password for invalid user admin from 10.8.0.15 port 23843 ssh2
+2026-12-13T22:20:23.588349+01:00 pihole sshd[161329]: Failed password for invalid user admin from 10.8.0.15 port 23843 ssh2
+2026-12-13T22:20:26.693678+01:00 pihole sshd[161329]: Failed password for invalid user admin from 10.8.0.15 port 23843 ssh2
+2026-12-13T22:20:26.799479+01:00 pihole sshd[161329]: Received disconnect from 10.8.0.15 port 23843:11: Bye Bye [preauth]
+2026-12-13T22:20:26.800194+01:00 pihole sshd[161329]: Disconnected from invalid user admin 10.8.0.15 port 23843 [preauth]
+2026-12-13T23:11:03.887719+01:00 pihole sshd[161552]: Did not receive identification string from 10.8.0.14 port 50677
+2026-12-13T23:31:21.459419+01:00 pihole sshd[161240]: Connection closed by authenticating user root 172.17.0.18 port 55312 [preauth]
+2026-12-13T23:38:20.412029+01:00 pihole sshd[161454]: Unable to negotiate with 100.101.179.229 port 21051: no matching key exchange method found. Their offer: diffie-hellman-group14-sha1,diffie-hellman-group-exchange-sha1,diffie-hellman-group1-sha1 [preauth]
+2026-12-14T00:17:02.878473+01:00 pihole CRON[162435]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-12-14T00:23:19.249605+01:00 pihole sshd[161796]: Invalid user admin from 192.168.1.145 port 50922
+2026-12-14T00:23:21.187333+01:00 pihole sshd[161796]: Failed password for invalid user admin from 192.168.1.145 port 50922 ssh2
+2026-12-14T00:23:23.794954+01:00 pihole sshd[161796]: Failed password for invalid user admin from 192.168.1.145 port 50922 ssh2
+2026-12-14T00:23:26.200559+01:00 pihole sshd[161796]: Failed password for invalid user admin from 192.168.1.145 port 50922 ssh2
+2026-12-14T00:23:26.404776+01:00 pihole sshd[161796]: Connection closed by invalid user admin 192.168.1.145 port 50922 [preauth]
+2026-12-14T00:30:23.295290+01:00 pihole sshd[161874]: Invalid user support from 192.168.1.145 port 52740
+2026-12-14T00:30:24.651265+01:00 pihole sshd[161874]: Failed password for invalid user support from 192.168.1.145 port 52740 ssh2
+2026-12-14T00:30:24.877810+01:00 pihole sshd[161874]: Received disconnect from 192.168.1.145 port 52740:11: Bye Bye [preauth]
+2026-12-14T00:30:24.878002+01:00 pihole sshd[161874]: Disconnected from invalid user support 192.168.1.145 port 52740 [preauth]
+2026-12-14T00:45:00.013676+01:00 pihole sshd[162431]: banner exchange: Connection from 100.101.130.41 port 60047: invalid format
+2026-12-14T01:05:53.199860+01:00 pihole sshd[162115]: Invalid user default from 192.168.1.145 port 27786
+2026-12-14T01:05:55.848539+01:00 pihole sshd[162115]: Failed password for invalid user default from 192.168.1.145 port 27786 ssh2
+2026-12-14T01:05:58.252380+01:00 pihole sshd[162115]: Failed password for invalid user default from 192.168.1.145 port 27786 ssh2
+2026-12-14T01:05:58.821987+01:00 pihole sshd[162115]: Received disconnect from 192.168.1.145 port 27786:11: Bye Bye [preauth]
+2026-12-14T01:05:58.822565+01:00 pihole sshd[162115]: Disconnected from invalid user default 192.168.1.145 port 27786 [preauth]
+2026-12-14T01:11:52.030277+01:00 pihole sshd[161617]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=pi
+2026-12-14T01:11:53.252734+01:00 pihole sshd[161617]: Failed password for pi from 192.168.1.145 port 23525 ssh2
+2026-12-14T01:11:53.936558+01:00 pihole sshd[161617]: Received disconnect from 192.168.1.145 port 23525:11: Bye Bye [preauth]
+2026-12-14T01:11:53.937007+01:00 pihole sshd[161617]: Disconnected from authenticating user pi 192.168.1.145 port 23525 [preauth]
+2026-12-14T01:21:47.000776+01:00 pihole sshd[162405]: Invalid user git from 10.8.0.1 port 46751
+2026-12-14T01:21:49.277330+01:00 pihole sshd[162405]: Failed password for invalid user git from 10.8.0.1 port 46751 ssh2
+2026-12-14T01:21:49.700464+01:00 pihole sshd[162405]: Connection closed by invalid user git 10.8.0.1 port 46751 [preauth]
+2026-12-14T01:24:55.525565+01:00 pihole sshd[161680]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=root
+2026-12-14T01:24:58.146018+01:00 pihole sshd[161680]: Failed password for root from 192.168.1.145 port 43707 ssh2
+2026-12-14T01:25:01.466981+01:00 pihole sshd[161680]: Failed password for root from 192.168.1.145 port 43707 ssh2
+2026-12-14T01:25:01.621848+01:00 pihole sshd[161680]: Connection closed by authenticating user root 192.168.1.145 port 43707 [preauth]
+2026-12-14T02:08:12.055154+01:00 pihole sshd[161728]: Invalid user admin from 192.168.1.145 port 21781
+2026-12-14T02:08:13.688927+01:00 pihole sshd[161728]: Failed password for invalid user admin from 192.168.1.145 port 21781 ssh2
+2026-12-14T02:08:13.793326+01:00 pihole sshd[161728]: Connection closed by invalid user admin 192.168.1.145 port 21781 [preauth]
+2026-12-14T02:55:33.066493+01:00 pihole sshd[162008]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=pi
+2026-12-14T02:55:35.380644+01:00 pihole sshd[162008]: Failed password for pi from 192.168.1.145 port 52787 ssh2
+2026-12-14T02:55:36.031580+01:00 pihole sshd[162008]: Connection closed by authenticating user pi 192.168.1.145 port 52787 [preauth]
+2026-12-14T03:11:47.189776+01:00 pihole sshd[161814]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=root
+2026-12-14T03:11:49.475992+01:00 pihole sshd[161814]: Failed password for root from 192.168.1.145 port 31327 ssh2
+2026-12-14T03:11:50.042979+01:00 pihole sshd[161814]: Received disconnect from 192.168.1.145 port 31327:11: Bye Bye [preauth]
+2026-12-14T03:11:50.043665+01:00 pihole sshd[161814]: Disconnected from authenticating user root 192.168.1.145 port 31327 [preauth]
+2026-12-14T04:01:23.952737+01:00 pihole sshd[161707]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=pi
+2026-12-14T04:01:26.912528+01:00 pihole sshd[161707]: Failed password for pi from 192.168.1.145 port 26837 ssh2
+2026-12-14T04:01:27.352503+01:00 pihole sshd[161707]: Received disconnect from 192.168.1.145 port 26837:11: Bye Bye [preauth]
+2026-12-14T04:01:27.353261+01:00 pihole sshd[161707]: Disconnected from authenticating user pi 192.168.1.145 port 26837 [preauth]
+2026-12-14T04:18:16.766057+01:00 pihole sshd[162078]: Invalid user guest from 192.168.1.145 port 43860
+2026-12-14T04:18:19.650709+01:00 pihole sshd[162078]: Failed password for invalid user guest from 192.168.1.145 port 43860 ssh2
+2026-12-14T04:18:21.355725+01:00 pihole sshd[162078]: Failed password for invalid user guest from 192.168.1.145 port 43860 ssh2
+2026-12-14T04:18:24.686982+01:00 pihole sshd[162078]: Failed password for invalid user guest from 192.168.1.145 port 43860 ssh2
+2026-12-14T04:18:25.174811+01:00 pihole sshd[162078]: Received disconnect from 192.168.1.145 port 43860:11: Bye Bye [preauth]
+2026-12-14T04:18:25.175238+01:00 pihole sshd[162078]: Disconnected from invalid user guest 192.168.1.145 port 43860 [preauth]
+2026-12-14T04:41:09.009842+01:00 pihole sshd[162005]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=root
+2026-12-14T04:41:12.061128+01:00 pihole sshd[162005]: Failed password for root from 192.168.1.145 port 37190 ssh2
+2026-12-14T04:41:15.043572+01:00 pihole sshd[162005]: Failed password for root from 192.168.1.145 port 37190 ssh2
+2026-12-14T04:41:17.104443+01:00 pihole sshd[162005]: Failed password for root from 192.168.1.145 port 37190 ssh2
+2026-12-14T04:41:19.307131+01:00 pihole sshd[162005]: Failed password for root from 192.168.1.145 port 37190 ssh2
+2026-12-14T04:41:22.434162+01:00 pihole sshd[162005]: Failed password for root from 192.168.1.145 port 37190 ssh2
+2026-12-14T04:41:24.973913+01:00 pihole sshd[162005]: Failed password for root from 192.168.1.145 port 37190 ssh2
+2026-12-14T04:41:25.419789+01:00 pihole sshd[162005]: Received disconnect from 192.168.1.145 port 37190:11: Bye Bye [preauth]
+2026-12-14T04:41:25.420732+01:00 pihole sshd[162005]: Disconnected from authenticating user root 192.168.1.145 port 37190 [preauth]
+2026-12-14T05:04:27.469826+01:00 pihole sshd[161965]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=root
+2026-12-14T05:04:29.563957+01:00 pihole sshd[161965]: Failed password for root from 192.168.1.145 port 8203 ssh2
+2026-12-14T05:04:32.291265+01:00 pihole sshd[161965]: Failed password for root from 192.168.1.145 port 8203 ssh2
+2026-12-14T05:04:34.511731+01:00 pihole sshd[161965]: Failed password for root from 192.168.1.145 port 8203 ssh2
+2026-12-14T05:04:34.823918+01:00 pihole sshd[161965]: Received disconnect from 192.168.1.145 port 8203:11: Bye Bye [preauth]
+2026-12-14T05:04:34.824975+01:00 pihole sshd[161965]: Disconnected from authenticating user root 192.168.1.145 port 8203 [preauth]
+2026-12-14T05:19:30.353345+01:00 pihole sshd[161938]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=root
+2026-12-14T05:19:32.906389+01:00 pihole sshd[161938]: Failed password for root from 192.168.1.145 port 14066 ssh2
+2026-12-14T05:19:35.376548+01:00 pihole sshd[161938]: Failed password for root from 192.168.1.145 port 14066 ssh2
+2026-12-14T05:19:35.856056+01:00 pihole sshd[161938]: Received disconnect from 192.168.1.145 port 14066:11: Bye Bye [preauth]
+2026-12-14T05:19:35.857777+01:00 pihole sshd[161938]: Disconnected from authenticating user root 192.168.1.145 port 14066 [preauth]
+2026-12-14T05:30:38.569291+01:00 pihole sshd[161792]: Connection closed by authenticating user root 192.168.1.145 port 55920 [preauth]
+2026-12-14T06:21:21.678551+01:00 pihole sshd[162383]: Invalid user ubuntu from 10.8.0.15 port 59683
+2026-12-14T06:21:25.019088+01:00 pihole sshd[162383]: Failed password for invalid user ubuntu from 10.8.0.15 port 59683 ssh2
+2026-12-14T06:21:25.462319+01:00 pihole sshd[162383]: Received disconnect from 10.8.0.15 port 59683:11: Bye Bye [preauth]
+2026-12-14T06:21:25.463613+01:00 pihole sshd[162383]: Disconnected from invalid user ubuntu 10.8.0.15 port 59683 [preauth]
+2026-12-14T06:33:38.987044+01:00 pihole sshd[161623]: Invalid user admin from 192.168.1.145 port 8467
+2026-12-14T06:33:41.872047+01:00 pihole sshd[161623]: Failed password for invalid user admin from 192.168.1.145 port 8467 ssh2
+2026-12-14T06:33:42.116766+01:00 pihole sshd[161623]: Received disconnect from 192.168.1.145 port 8467:11: Bye Bye [preauth]
+2026-12-14T06:33:42.117780+01:00 pihole sshd[161623]: Disconnected from invalid user admin 192.168.1.145 port 8467 [preauth]
+2026-12-14T06:55:19.334843+01:00 pihole sshd[162075]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=pi
+2026-12-14T06:55:22.443383+01:00 pihole sshd[162075]: Failed password for pi from 192.168.1.145 port 57237 ssh2
+2026-12-14T06:55:22.916740+01:00 pihole sshd[162075]: Connection closed by authenticating user pi 192.168.1.145 port 57237 [preauth]
+2026-12-14T08:07:12.497763+01:00 pihole sshd[161644]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=root
+2026-12-14T08:07:14.701139+01:00 pihole sshd[161644]: Failed password for root from 192.168.1.145 port 17204 ssh2
+2026-12-14T08:07:15.043765+01:00 pihole sshd[161644]: Received disconnect from 192.168.1.145 port 17204:11: Bye Bye [preauth]
+2026-12-14T08:07:15.044757+01:00 pihole sshd[161644]: Disconnected from authenticating user root 192.168.1.145 port 17204 [preauth]
+2026-12-14T09:37:21.384875+01:00 pihole sshd[161835]: Invalid user default from 192.168.1.145 port 40997
+2026-12-14T09:37:23.000168+01:00 pihole sshd[161835]: Failed password for invalid user default from 192.168.1.145 port 40997 ssh2
+2026-12-14T09:37:23.489158+01:00 pihole sshd[161835]: Received disconnect from 192.168.1.145 port 40997:11: Bye Bye [preauth]
+2026-12-14T09:37:23.490818+01:00 pihole sshd[161835]: Disconnected from invalid user default 192.168.1.145 port 40997 [preauth]
+2026-12-14T10:53:35.333634+01:00 pihole sshd[161901]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=root
+2026-12-14T10:53:38.018052+01:00 pihole sshd[161901]: Failed password for root from 192.168.1.145 port 57856 ssh2
+2026-12-14T10:53:41.147356+01:00 pihole sshd[161901]: Failed password for root from 192.168.1.145 port 57856 ssh2
+2026-12-14T10:53:41.395619+01:00 pihole sshd[161901]: Connection closed by authenticating user root 192.168.1.145 port 57856 [preauth]
+2026-12-14T11:08:57.594984+01:00 pihole sshd[162331]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.18  user=root
+2026-12-14T11:09:00.634621+01:00 pihole sshd[162331]: Failed password for root from 172.17.0.18 port 30169 ssh2
+2026-12-14T11:09:00.852763+01:00 pihole sshd[162331]: Received disconnect from 172.17.0.18 port 30169:11: Bye Bye [preauth]
+2026-12-14T11:09:00.853562+01:00 pihole sshd[162331]: Disconnected from authenticating user root 172.17.0.18 port 30169 [preauth]
+2026-12-14T11:29:18.133018+01:00 pihole sshd[161629]: Invalid user guest from 192.168.1.145 port 17661
+2026-12-14T11:29:21.391081+01:00 pihole sshd[161629]: Failed password for invalid user guest from 192.168.1.145 port 17661 ssh2
+2026-12-14T11:29:21.968492+01:00 pihole sshd[161629]: Connection closed by invalid user guest 192.168.1.145 port 17661 [preauth]
+2026-12-14T11:43:27.706273+01:00 pihole sshd[162049]: Invalid user ubnt from 192.168.1.145 port 7492
+2026-12-14T11:43:30.156357+01:00 pihole sshd[162049]: Failed password for invalid user ubnt from 192.168.1.145 port 7492 ssh2
+2026-12-14T11:43:30.692980+01:00 pihole sshd[162049]: Connection closed by invalid user ubnt 192.168.1.145 port 7492 [preauth]
+2026-12-14T12:42:13.652802+01:00 pihole sshd[162294]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.20  user=root
+2026-12-14T12:42:15.656557+01:00 pihole sshd[162294]: Failed password for root from 172.17.0.20 port 15204 ssh2
+2026-12-14T12:42:15.901528+01:00 pihole sshd[162294]: Connection closed by authenticating user root 172.17.0.20 port 15204 [preauth]
+2026-12-14T13:14:59.770598+01:00 pihole sshd[162225]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.18  user=root
+2026-12-14T13:15:02.089857+01:00 pihole sshd[162225]: Failed password for root from 172.17.0.18 port 9894 ssh2
+2026-12-14T13:15:03.627753+01:00 pihole sshd[162225]: Failed password for root from 172.17.0.18 port 9894 ssh2
+2026-12-14T13:15:06.647655+01:00 pihole sshd[162225]: Failed password for root from 172.17.0.18 port 9894 ssh2
+2026-12-14T13:15:09.345216+01:00 pihole sshd[162225]: Failed password for root from 172.17.0.18 port 9894 ssh2
+2026-12-14T13:15:11.447464+01:00 pihole sshd[162225]: Failed password for root from 172.17.0.18 port 9894 ssh2
+2026-12-14T13:15:13.206751+01:00 pihole sshd[162225]: Failed password for root from 172.17.0.18 port 9894 ssh2
+2026-12-14T13:15:13.622963+01:00 pihole sshd[162225]: Received disconnect from 172.17.0.18 port 9894:11: Bye Bye [preauth]
+2026-12-14T13:15:13.623773+01:00 pihole sshd[162225]: Disconnected from authenticating user root 172.17.0.18 port 9894 [preauth]
+2026-12-14T13:30:48.790604+01:00 pihole sshd[162298]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.20  user=root
+2026-12-14T13:30:51.598632+01:00 pihole sshd[162298]: Failed password for root from 172.17.0.20 port 43832 ssh2
+2026-12-14T13:30:53.647393+01:00 pihole sshd[162298]: Failed password for root from 172.17.0.20 port 43832 ssh2
+2026-12-14T13:30:56.625603+01:00 pihole sshd[162298]: Failed password for root from 172.17.0.20 port 43832 ssh2
+2026-12-14T13:30:58.818094+01:00 pihole sshd[162298]: Failed password for root from 172.17.0.20 port 43832 ssh2
+2026-12-14T13:31:00.536067+01:00 pihole sshd[162298]: Failed password for root from 172.17.0.20 port 43832 ssh2
+2026-12-14T13:31:02.321311+01:00 pihole sshd[162298]: Failed password for root from 172.17.0.20 port 43832 ssh2
+2026-12-14T13:31:02.840170+01:00 pihole sshd[162298]: Received disconnect from 172.17.0.20 port 43832:11: Bye Bye [preauth]
+2026-12-14T13:31:02.841437+01:00 pihole sshd[162298]: Disconnected from authenticating user root 172.17.0.20 port 43832 [preauth]
+2026-12-14T13:39:11.094803+01:00 pihole sshd[162257]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.18  user=root
+2026-12-14T13:39:13.427448+01:00 pihole sshd[162257]: Failed password for root from 172.17.0.18 port 27435 ssh2
+2026-12-14T13:39:16.038129+01:00 pihole sshd[162257]: Failed password for root from 172.17.0.18 port 27435 ssh2
+2026-12-14T13:39:18.744291+01:00 pihole sshd[162257]: Failed password for root from 172.17.0.18 port 27435 ssh2
+2026-12-14T13:39:19.299485+01:00 pihole sshd[162257]: Received disconnect from 172.17.0.18 port 27435:11: Bye Bye [preauth]
+2026-12-14T13:39:19.300471+01:00 pihole sshd[162257]: Disconnected from authenticating user root 172.17.0.18 port 27435 [preauth]
+2026-12-14T14:11:12.456523+01:00 pihole sshd[162332]: Invalid user hadoop from 10.8.0.1 port 8372
+2026-12-14T14:11:14.570739+01:00 pihole sshd[162332]: Failed password for invalid user hadoop from 10.8.0.1 port 8372 ssh2
+2026-12-14T14:11:15.167335+01:00 pihole sshd[162332]: Received disconnect from 10.8.0.1 port 8372:11: Bye Bye [preauth]
+2026-12-14T14:11:15.168356+01:00 pihole sshd[162332]: Disconnected from invalid user hadoop 10.8.0.1 port 8372 [preauth]
+2026-12-14T14:50:40.131666+01:00 pihole sshd[162154]: Invalid user user from 172.17.0.18 port 5261
+2026-12-14T14:50:43.078855+01:00 pihole sshd[162154]: Failed password for invalid user user from 172.17.0.18 port 5261 ssh2
+2026-12-14T14:50:43.467558+01:00 pihole sshd[162154]: Received disconnect from 172.17.0.18 port 5261:11: Bye Bye [preauth]
+2026-12-14T14:50:43.468815+01:00 pihole sshd[162154]: Disconnected from invalid user user 172.17.0.18 port 5261 [preauth]
+2026-12-14T14:54:56.882033+01:00 pihole sshd[161757]: Invalid user default from 192.168.1.145 port 46332
+2026-12-14T14:54:58.389609+01:00 pihole sshd[161757]: Failed password for invalid user default from 192.168.1.145 port 46332 ssh2
+2026-12-14T14:54:58.686896+01:00 pihole sshd[161757]: Connection closed by invalid user default 192.168.1.145 port 46332 [preauth]
+2026-12-14T15:01:45.046683+01:00 pihole sshd[162194]: Invalid user admin from 172.17.0.18 port 12050
+2026-12-14T15:01:47.904323+01:00 pihole sshd[162194]: Failed password for invalid user admin from 172.17.0.18 port 12050 ssh2
+2026-12-14T15:01:48.466574+01:00 pihole sshd[162194]: Connection closed by invalid user admin 172.17.0.18 port 12050 [preauth]
+2026-12-14T15:11:43.422390+01:00 pihole sshd[161931]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=pi
+2026-12-14T15:11:46.509726+01:00 pihole sshd[161931]: Failed password for pi from 192.168.1.145 port 42386 ssh2
+2026-12-14T15:11:46.652790+01:00 pihole sshd[161931]: Connection closed by authenticating user pi 192.168.1.145 port 42386 [preauth]
+2026-12-14T16:15:05.614997+01:00 pihole sshd[162045]: Invalid user ubnt from 192.168.1.145 port 24595
+2026-12-14T16:15:07.013238+01:00 pihole sshd[162045]: Failed password for invalid user ubnt from 192.168.1.145 port 24595 ssh2
+2026-12-14T16:15:09.215552+01:00 pihole sshd[162045]: Failed password for invalid user ubnt from 192.168.1.145 port 24595 ssh2
+2026-12-14T16:15:10.567441+01:00 pihole sshd[162045]: Failed password for invalid user ubnt from 192.168.1.145 port 24595 ssh2
+2026-12-14T16:15:10.694452+01:00 pihole sshd[162045]: Received disconnect from 192.168.1.145 port 24595:11: Bye Bye [preauth]
+2026-12-14T16:15:10.695759+01:00 pihole sshd[162045]: Disconnected from invalid user ubnt 192.168.1.145 port 24595 [preauth]
+2026-12-14T17:11:18.780337+01:00 pihole sshd[162169]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.18  user=root
+2026-12-14T17:11:20.626749+01:00 pihole sshd[162169]: Failed password for root from 172.17.0.18 port 20967 ssh2
+2026-12-14T17:11:23.044534+01:00 pihole sshd[162169]: Failed password for root from 172.17.0.18 port 20967 ssh2
+2026-12-14T17:11:23.554762+01:00 pihole sshd[162169]: Connection closed by authenticating user root 172.17.0.18 port 20967 [preauth]
+2026-12-14T18:24:33.553847+01:00 pihole sshd[162370]: Invalid user admin from 10.8.0.15 port 16604
+2026-12-14T18:24:35.381877+01:00 pihole sshd[162370]: Failed password for invalid user admin from 10.8.0.15 port 16604 ssh2
+2026-12-14T18:24:35.592404+01:00 pihole sshd[162370]: Received disconnect from 10.8.0.15 port 16604:11: Bye Bye [preauth]
+2026-12-14T18:24:35.593479+01:00 pihole sshd[162370]: Disconnected from invalid user admin 10.8.0.15 port 16604 [preauth]
+2026-12-14T20:53:54.578272+01:00 pihole sshd[162143]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=pi
+2026-12-14T20:53:55.935211+01:00 pihole sshd[162143]: Failed password for pi from 192.168.1.145 port 9695 ssh2
+2026-12-14T20:53:56.541654+01:00 pihole sshd[162143]: Received disconnect from 192.168.1.145 port 9695:11: Bye Bye [preauth]
+2026-12-14T20:53:56.542232+01:00 pihole sshd[162143]: Disconnected from authenticating user pi 192.168.1.145 port 9695 [preauth]
+2026-12-14T22:28:22.043304+01:00 pihole sshd[162419]: error: kex_exchange_identification: Connection closed by remote host
+2026-12-14T22:28:22.044808+01:00 pihole sshd[162419]: Connection closed by 192.168.1.29 port 4868
+2026-12-15T00:17:00.972832+01:00 pihole CRON[163156]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-12-15T00:33:13.958879+01:00 pihole sshd[162805]: Invalid user default from 192.168.1.145 port 19148
+2026-12-15T00:33:16.691325+01:00 pihole sshd[162805]: Failed password for invalid user default from 192.168.1.145 port 19148 ssh2
+2026-12-15T00:33:20.102660+01:00 pihole sshd[162805]: Failed password for invalid user default from 192.168.1.145 port 19148 ssh2
+2026-12-15T00:33:22.912058+01:00 pihole sshd[162805]: Failed password for invalid user default from 192.168.1.145 port 19148 ssh2
+2026-12-15T00:33:23.512566+01:00 pihole sshd[162805]: Received disconnect from 192.168.1.145 port 19148:11: Bye Bye [preauth]
+2026-12-15T00:33:23.513470+01:00 pihole sshd[162805]: Disconnected from invalid user default 192.168.1.145 port 19148 [preauth]
+2026-12-15T01:06:51.219975+01:00 pihole sshd[162682]: Invalid user admin from 192.168.1.145 port 50036
+2026-12-15T01:06:53.913057+01:00 pihole sshd[162682]: Failed password for invalid user admin from 192.168.1.145 port 50036 ssh2
+2026-12-15T01:06:54.233940+01:00 pihole sshd[162682]: Received disconnect from 192.168.1.145 port 50036:11: Bye Bye [preauth]
+2026-12-15T01:06:54.234905+01:00 pihole sshd[162682]: Disconnected from invalid user admin 192.168.1.145 port 50036 [preauth]
+2026-12-15T01:18:35.331071+01:00 pihole sshd[162965]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=pi
+2026-12-15T01:18:36.417573+01:00 pihole sshd[162965]: Failed password for pi from 192.168.1.145 port 2134 ssh2
+2026-12-15T01:18:36.906399+01:00 pihole sshd[162965]: Received disconnect from 192.168.1.145 port 2134:11: Bye Bye [preauth]
+2026-12-15T01:18:36.907920+01:00 pihole sshd[162965]: Disconnected from authenticating user pi 192.168.1.145 port 2134 [preauth]
+2026-12-15T02:02:46.120055+01:00 pihole sshd[162911]: Invalid user ubnt from 192.168.1.145 port 12491
+2026-12-15T02:02:47.327421+01:00 pihole sshd[162911]: Failed password for invalid user ubnt from 192.168.1.145 port 12491 ssh2
+2026-12-15T02:02:47.748951+01:00 pihole sshd[162911]: Received disconnect from 192.168.1.145 port 12491:11: Bye Bye [preauth]
+2026-12-15T02:02:47.749146+01:00 pihole sshd[162911]: Disconnected from invalid user ubnt 192.168.1.145 port 12491 [preauth]
+2026-12-15T02:04:26.304233+01:00 pihole sshd[162700]: Invalid user guest from 192.168.1.145 port 16373
+2026-12-15T02:04:28.516488+01:00 pihole sshd[162700]: Failed password for invalid user guest from 192.168.1.145 port 16373 ssh2
+2026-12-15T02:04:28.895513+01:00 pihole sshd[162700]: Received disconnect from 192.168.1.145 port 16373:11: Bye Bye [preauth]
+2026-12-15T02:04:28.896630+01:00 pihole sshd[162700]: Disconnected from invalid user guest 192.168.1.145 port 16373 [preauth]
+2026-12-15T02:15:25.274644+01:00 pihole sshd[162975]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.20  user=root
+2026-12-15T02:15:26.940334+01:00 pihole sshd[162975]: Failed password for root from 172.17.0.20 port 1918 ssh2
+2026-12-15T02:15:27.333593+01:00 pihole sshd[162975]: Received disconnect from 172.17.0.20 port 1918:11: Bye Bye [preauth]
+2026-12-15T02:15:27.334719+01:00 pihole sshd[162975]: Disconnected from authenticating user root 172.17.0.20 port 1918 [preauth]
+2026-12-15T02:18:48.598645+01:00 pihole sshd[162611]: Invalid user admin from 192.168.1.145 port 38954
+2026-12-15T02:18:50.705597+01:00 pihole sshd[162611]: Failed password for invalid user admin from 192.168.1.145 port 38954 ssh2
+2026-12-15T02:18:51.401082+01:00 pihole sshd[162611]: Received disconnect from 192.168.1.145 port 38954:11: Bye Bye [preauth]
+2026-12-15T02:18:51.402955+01:00 pihole sshd[162611]: Disconnected from invalid user admin 192.168.1.145 port 38954 [preauth]
+2026-12-15T02:43:01.112957+01:00 pihole sshd[162534]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=pi
+2026-12-15T02:43:04.260783+01:00 pihole sshd[162534]: Failed password for pi from 192.168.1.145 port 32267 ssh2
+2026-12-15T02:43:04.654074+01:00 pihole sshd[162534]: Received disconnect from 192.168.1.145 port 32267:11: Bye Bye [preauth]
+2026-12-15T02:43:04.655381+01:00 pihole sshd[162534]: Disconnected from authenticating user pi 192.168.1.145 port 32267 [preauth]
+2026-12-15T02:44:17.880741+01:00 pihole sshd[162824]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=pi
+2026-12-15T02:44:20.817491+01:00 pihole sshd[162824]: Failed password for pi from 192.168.1.145 port 13995 ssh2
+2026-12-15T02:44:21.284719+01:00 pihole sshd[162824]: Connection closed by authenticating user pi 192.168.1.145 port 13995 [preauth]
+2026-12-15T03:01:14.624917+01:00 pihole sshd[162889]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=root
+2026-12-15T03:01:16.787977+01:00 pihole sshd[162889]: Failed password for root from 192.168.1.145 port 32843 ssh2
+2026-12-15T03:01:17.284217+01:00 pihole sshd[162889]: Connection closed by authenticating user root 192.168.1.145 port 32843 [preauth]
+2026-12-15T03:02:31.220771+01:00 pihole sshd[162957]: Invalid user ubnt from 192.168.1.145 port 44874
+2026-12-15T03:02:32.679623+01:00 pihole sshd[162957]: Failed password for invalid user ubnt from 192.168.1.145 port 44874 ssh2
+2026-12-15T03:02:33.203458+01:00 pihole sshd[162957]: Received disconnect from 192.168.1.145 port 44874:11: Bye Bye [preauth]
+2026-12-15T03:02:33.204863+01:00 pihole sshd[162957]: Disconnected from invalid user ubnt 192.168.1.145 port 44874 [preauth]
+2026-12-15T03:38:15.486715+01:00 pihole sshd[162951]: Invalid user admin from 192.168.1.145 port 48007
+2026-12-15T03:38:18.313955+01:00 pihole sshd[162951]: Failed password for invalid user admin from 192.168.1.145 port 48007 ssh2
+2026-12-15T03:38:18.602051+01:00 pihole sshd[162951]: Received disconnect from 192.168.1.145 port 48007:11: Bye Bye [preauth]
+2026-12-15T03:38:18.603628+01:00 pihole sshd[162951]: Disconnected from invalid user admin 192.168.1.145 port 48007 [preauth]
+2026-12-15T03:38:58.776361+01:00 pihole sshd[162807]: Invalid user admin from 192.168.1.145 port 42574
+2026-12-15T03:39:01.318898+01:00 pihole sshd[162807]: Failed password for invalid user admin from 192.168.1.145 port 42574 ssh2
+2026-12-15T03:39:01.940967+01:00 pihole sshd[162807]: Received disconnect from 192.168.1.145 port 42574:11: Bye Bye [preauth]
+2026-12-15T03:39:01.941087+01:00 pihole sshd[162807]: Disconnected from invalid user admin 192.168.1.145 port 42574 [preauth]
+2026-12-15T04:22:16.306342+01:00 pihole sshd[162632]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=root
+2026-12-15T04:22:17.414189+01:00 pihole sshd[162632]: Failed password for root from 192.168.1.145 port 41360 ssh2
+2026-12-15T04:22:19.263462+01:00 pihole sshd[162632]: Failed password for root from 192.168.1.145 port 41360 ssh2
+2026-12-15T04:22:19.559432+01:00 pihole sshd[162632]: Received disconnect from 192.168.1.145 port 41360:11: Bye Bye [preauth]
+2026-12-15T04:22:19.560261+01:00 pihole sshd[162632]: Disconnected from authenticating user root 192.168.1.145 port 41360 [preauth]
+2026-12-15T04:32:06.383137+01:00 pihole sshd[162485]: Invalid user admin from 192.168.1.145 port 59443
+2026-12-15T04:32:09.535429+01:00 pihole sshd[162485]: Failed password for invalid user admin from 192.168.1.145 port 59443 ssh2
+2026-12-15T04:32:09.723715+01:00 pihole sshd[162485]: Connection closed by invalid user admin 192.168.1.145 port 59443 [preauth]
+2026-12-15T05:01:32.329838+01:00 pihole sshd[162738]: Invalid user default from 192.168.1.145 port 41673
+2026-12-15T05:01:35.443109+01:00 pihole sshd[162738]: Failed password for invalid user default from 192.168.1.145 port 41673 ssh2
+2026-12-15T05:01:36.682404+01:00 pihole sshd[162738]: Failed password for invalid user default from 192.168.1.145 port 41673 ssh2
+2026-12-15T05:01:37.024012+01:00 pihole sshd[162738]: Connection closed by invalid user default 192.168.1.145 port 41673 [preauth]
+2026-12-15T05:02:00.685641+01:00 pihole sshd[162979]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.18  user=root
+2026-12-15T05:02:02.418832+01:00 pihole sshd[162979]: Failed password for root from 172.17.0.18 port 58942 ssh2
+2026-12-15T05:02:03.066264+01:00 pihole sshd[162979]: Received disconnect from 172.17.0.18 port 58942:11: Bye Bye [preauth]
+2026-12-15T05:02:03.067743+01:00 pihole sshd[162979]: Disconnected from authenticating user root 172.17.0.18 port 58942 [preauth]
+2026-12-15T06:41:00.262926+01:00 pihole sshd[162846]: Invalid user ubnt from 192.168.1.145 port 36358
+2026-12-15T06:41:03.607921+01:00 pihole sshd[162846]: Failed password for invalid user ubnt from 192.168.1.145 port 36358 ssh2
+2026-12-15T06:41:04.246740+01:00 pihole sshd[162846]: Connection closed by invalid user ubnt 192.168.1.145 port 36358 [preauth]
+2026-12-15T08:35:34.597914+01:00 pihole sshd[162517]: Invalid user admin from 192.168.1.145 port 52550
+2026-12-15T08:35:37.411893+01:00 pihole sshd[162517]: Failed password for invalid user admin from 192.168.1.145 port 52550 ssh2
+2026-12-15T08:35:37.799733+01:00 pihole sshd[162517]: Connection closed by invalid user admin 192.168.1.145 port 52550 [preauth]
+2026-12-15T09:12:20.790298+01:00 pihole sshd[162744]: Invalid user ubnt from 192.168.1.145 port 42513
+2026-12-15T09:12:22.841340+01:00 pihole sshd[162744]: Failed password for invalid user ubnt from 192.168.1.145 port 42513 ssh2
+2026-12-15T09:12:23.074535+01:00 pihole sshd[162744]: Connection closed by invalid user ubnt 192.168.1.145 port 42513 [preauth]
+2026-12-15T09:39:26.033683+01:00 pihole sshd[163089]: Invalid user elastic from 10.8.0.1 port 20355
+2026-12-15T09:39:28.518557+01:00 pihole sshd[163089]: Failed password for invalid user elastic from 10.8.0.1 port 20355 ssh2
+2026-12-15T09:39:30.235432+01:00 pihole sshd[163089]: Failed password for invalid user elastic from 10.8.0.1 port 20355 ssh2
+2026-12-15T09:39:30.452491+01:00 pihole sshd[163089]: Received disconnect from 10.8.0.1 port 20355:11: Bye Bye [preauth]
+2026-12-15T09:39:30.453123+01:00 pihole sshd[163089]: Disconnected from invalid user elastic 10.8.0.1 port 20355 [preauth]
+2026-12-15T09:40:08.299741+01:00 pihole sshd[163066]: Invalid user oracle from 10.8.0.1 port 30164
+2026-12-15T09:40:09.994711+01:00 pihole sshd[163066]: Failed password for invalid user oracle from 10.8.0.1 port 30164 ssh2
+2026-12-15T09:40:10.614606+01:00 pihole sshd[163066]: Received disconnect from 10.8.0.1 port 30164:11: Bye Bye [preauth]
+2026-12-15T09:40:10.615939+01:00 pihole sshd[163066]: Disconnected from invalid user oracle 10.8.0.1 port 30164 [preauth]
+2026-12-15T11:46:12.204846+01:00 pihole sshd[162577]: Invalid user admin from 192.168.1.145 port 56513
+2026-12-15T11:46:14.476048+01:00 pihole sshd[162577]: Failed password for invalid user admin from 192.168.1.145 port 56513 ssh2
+2026-12-15T11:46:15.008097+01:00 pihole sshd[162577]: Connection closed by invalid user admin 192.168.1.145 port 56513 [preauth]
+2026-12-15T13:22:33.309827+01:00 pihole sshd[162559]: Invalid user ubnt from 192.168.1.145 port 59580
+2026-12-15T13:22:34.521653+01:00 pihole sshd[162559]: Failed password for invalid user ubnt from 192.168.1.145 port 59580 ssh2
+2026-12-15T13:22:35.161938+01:00 pihole sshd[162559]: Received disconnect from 192.168.1.145 port 59580:11: Bye Bye [preauth]
+2026-12-15T13:22:35.162191+01:00 pihole sshd[162559]: Disconnected from invalid user ubnt 192.168.1.145 port 59580 [preauth]
+2026-12-15T14:52:11.907376+01:00 pihole sshd[162789]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=root
+2026-12-15T14:52:14.353545+01:00 pihole sshd[162789]: Failed password for root from 192.168.1.145 port 20057 ssh2
+2026-12-15T14:52:17.756074+01:00 pihole sshd[162789]: Failed password for root from 192.168.1.145 port 20057 ssh2
+2026-12-15T14:52:20.909405+01:00 pihole sshd[162789]: Failed password for root from 192.168.1.145 port 20057 ssh2
+2026-12-15T14:52:21.374191+01:00 pihole sshd[162789]: Received disconnect from 192.168.1.145 port 20057:11: Bye Bye [preauth]
+2026-12-15T14:52:21.375859+01:00 pihole sshd[162789]: Disconnected from authenticating user root 192.168.1.145 port 20057 [preauth]
+2026-12-15T15:05:16.160289+01:00 pihole sshd[163111]: error: kex_exchange_identification: Connection closed by remote host
+2026-12-15T15:05:16.161023+01:00 pihole sshd[163111]: Connection closed by 172.17.0.26 port 29188
+2026-12-15T16:01:15.977058+01:00 pihole sshd[163031]: Invalid user admin from 10.8.0.1 port 63008
+2026-12-15T16:01:18.288717+01:00 pihole sshd[163031]: Failed password for invalid user admin from 10.8.0.1 port 63008 ssh2
+2026-12-15T16:01:18.438556+01:00 pihole sshd[163031]: Connection closed by invalid user admin 10.8.0.1 port 63008 [preauth]
+2026-12-15T16:47:48.584041+01:00 pihole sshd[162561]: Invalid user ubnt from 192.168.1.145 port 37226
+2026-12-15T16:47:50.095518+01:00 pihole sshd[162561]: Failed password for invalid user ubnt from 192.168.1.145 port 37226 ssh2
+2026-12-15T16:47:53.007353+01:00 pihole sshd[162561]: Failed password for invalid user ubnt from 192.168.1.145 port 37226 ssh2
+2026-12-15T16:47:53.521341+01:00 pihole sshd[162561]: Received disconnect from 192.168.1.145 port 37226:11: Bye Bye [preauth]
+2026-12-15T16:47:53.522538+01:00 pihole sshd[162561]: Disconnected from invalid user ubnt 192.168.1.145 port 37226 [preauth]
+2026-12-15T17:16:19.637931+01:00 pihole sshd[162670]: Invalid user admin from 192.168.1.145 port 27857
+2026-12-15T17:16:22.156416+01:00 pihole sshd[162670]: Failed password for invalid user admin from 192.168.1.145 port 27857 ssh2
+2026-12-15T17:16:24.727666+01:00 pihole sshd[162670]: Failed password for invalid user admin from 192.168.1.145 port 27857 ssh2
+2026-12-15T17:16:25.172815+01:00 pihole sshd[162670]: Connection closed by invalid user admin 192.168.1.145 port 27857 [preauth]
+2026-12-15T17:18:24.460163+01:00 pihole sshd[162630]: Connection closed by authenticating user pi 192.168.1.145 port 25904 [preauth]
+2026-12-15T18:18:49.526753+01:00 pihole sshd[162651]: Invalid user admin from 192.168.1.145 port 18401
+2026-12-15T18:18:51.002385+01:00 pihole sshd[162651]: Failed password for invalid user admin from 192.168.1.145 port 18401 ssh2
+2026-12-15T18:18:51.598243+01:00 pihole sshd[162651]: Received disconnect from 192.168.1.145 port 18401:11: Bye Bye [preauth]
+2026-12-15T18:18:51.599842+01:00 pihole sshd[162651]: Disconnected from invalid user admin 192.168.1.145 port 18401 [preauth]
+2026-12-15T19:04:42.921622+01:00 pihole sshd[162865]: Invalid user admin from 192.168.1.145 port 21597
+2026-12-15T19:04:46.351866+01:00 pihole sshd[162865]: Failed password for invalid user admin from 192.168.1.145 port 21597 ssh2
+2026-12-15T19:04:46.503926+01:00 pihole sshd[162865]: Received disconnect from 192.168.1.145 port 21597:11: Bye Bye [preauth]
+2026-12-15T19:04:46.504555+01:00 pihole sshd[162865]: Disconnected from invalid user admin 192.168.1.145 port 21597 [preauth]
+2026-12-15T20:23:36.621400+01:00 pihole sshd[162983]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.20  user=root
+2026-12-15T20:23:39.801227+01:00 pihole sshd[162983]: Failed password for root from 172.17.0.20 port 64857 ssh2
+2026-12-15T20:23:41.853416+01:00 pihole sshd[162983]: Failed password for root from 172.17.0.20 port 64857 ssh2
+2026-12-15T20:23:42.312432+01:00 pihole sshd[162983]: Connection closed by authenticating user root 172.17.0.20 port 64857 [preauth]
+2026-12-15T20:31:58.195515+01:00 pihole sshd[163150]: Accepted publickey for pi from 192.168.1.20 port 56599 ssh2: ED25519 SHA256:Y6ktHHITyg5/+wZygu7ftszreY+L2jfnq2a9ZwdeM1m
+2026-12-15T20:31:58.235079+01:00 pihole sshd[163150]: pam_unix(sshd:session): session opened for user pi(uid=1000) by (uid=0)
+2026-12-15T20:31:58.285131+01:00 pihole systemd-logind[712]: New session 21 of user pi.
+2026-12-15T20:36:36.195204+01:00 pihole sudo: pi : TTY=pts/0 ; PWD=/home/pi ; USER=root ; COMMAND=/usr/bin/htop
+2026-12-15T20:44:18.072053+01:00 pihole sshd[163154]: Accepted publickey for pi from 192.168.1.20 port 10876 ssh2: ED25519 SHA256:+J7/OZN+MO3zdrpQkut9eU8ljCIQf0BXk+d+pCN0jGn
+2026-12-15T20:44:18.112060+01:00 pihole sshd[163154]: pam_unix(sshd:session): session opened for user pi(uid=1000) by (uid=0)
+2026-12-15T20:44:18.162368+01:00 pihole systemd-logind[712]: New session 21 of user pi.
+2026-12-15T21:21:58.195779+01:00 pihole sshd[163150]: Received disconnect from 192.168.1.20 port 56599:11: disconnected by user
+2026-12-15T21:21:58.196927+01:00 pihole sshd[163150]: Disconnected from user pi 192.168.1.20 port 56599
+2026-12-15T21:21:58.197457+01:00 pihole sshd[163150]: pam_unix(sshd:session): session closed for user pi
+2026-12-15T21:22:18.072149+01:00 pihole sshd[163154]: Received disconnect from 192.168.1.20 port 10876:11: disconnected by user
+2026-12-15T21:22:18.073098+01:00 pihole sshd[163154]: Disconnected from user pi 192.168.1.20 port 10876
+2026-12-15T21:22:18.074554+01:00 pihole sshd[163154]: pam_unix(sshd:session): session closed for user pi
+2026-12-15T22:10:51.972495+01:00 pihole sshd[162460]: Invalid user admin from 192.168.1.145 port 42342
+2026-12-15T22:10:54.248329+01:00 pihole sshd[162460]: Failed password for invalid user admin from 192.168.1.145 port 42342 ssh2
+2026-12-15T22:10:54.930186+01:00 pihole sshd[162460]: Connection closed by invalid user admin 192.168.1.145 port 42342 [preauth]
+2026-12-15T23:21:34.091084+01:00 pihole sshd[162772]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=pi
+2026-12-15T23:21:35.698754+01:00 pihole sshd[162772]: Failed password for pi from 192.168.1.145 port 65198 ssh2
+2026-12-15T23:21:35.891440+01:00 pihole sshd[162772]: Connection closed by authenticating user pi 192.168.1.145 port 65198 [preauth]
+2026-12-15T23:44:44.766475+01:00 pihole sshd[163005]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.20  user=root
+2026-12-15T23:44:46.363155+01:00 pihole sshd[163005]: Failed password for root from 172.17.0.20 port 41060 ssh2
+2026-12-15T23:44:47.799145+01:00 pihole sshd[163005]: Failed password for root from 172.17.0.20 port 41060 ssh2
+2026-12-15T23:44:48.078434+01:00 pihole sshd[163005]: Connection closed by authenticating user root 172.17.0.20 port 41060 [preauth]
+2026-12-16T00:17:00.094868+01:00 pihole CRON[163971]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-12-16T02:00:18.522059+01:00 pihole sshd[163328]: Invalid user ubnt from 192.168.1.145 port 2587
+2026-12-16T02:00:21.513838+01:00 pihole sshd[163328]: Failed password for invalid user ubnt from 192.168.1.145 port 2587 ssh2
+2026-12-16T02:00:21.965434+01:00 pihole sshd[163328]: Received disconnect from 192.168.1.145 port 2587:11: Bye Bye [preauth]
+2026-12-16T02:00:21.966551+01:00 pihole sshd[163328]: Disconnected from invalid user ubnt 192.168.1.145 port 2587 [preauth]
+2026-12-16T02:00:23.917212+01:00 pihole sshd[163196]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=pi
+2026-12-16T02:00:26.481277+01:00 pihole sshd[163196]: Failed password for pi from 192.168.1.145 port 45332 ssh2
+2026-12-16T02:00:29.741328+01:00 pihole sshd[163196]: Failed password for pi from 192.168.1.145 port 45332 ssh2
+2026-12-16T02:00:30.257573+01:00 pihole sshd[163196]: Received disconnect from 192.168.1.145 port 45332:11: Bye Bye [preauth]
+2026-12-16T02:00:30.258206+01:00 pihole sshd[163196]: Disconnected from authenticating user pi 192.168.1.145 port 45332 [preauth]
+2026-12-16T02:39:50.234339+01:00 pihole sshd[163565]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=pi
+2026-12-16T02:39:52.766240+01:00 pihole sshd[163565]: Failed password for pi from 192.168.1.145 port 48901 ssh2
+2026-12-16T02:39:54.156440+01:00 pihole sshd[163565]: Failed password for pi from 192.168.1.145 port 48901 ssh2
+2026-12-16T02:39:55.842981+01:00 pihole sshd[163565]: Failed password for pi from 192.168.1.145 port 48901 ssh2
+2026-12-16T02:39:56.401215+01:00 pihole sshd[163565]: Connection closed by authenticating user pi 192.168.1.145 port 48901 [preauth]
+2026-12-16T02:42:54.313688+01:00 pihole sshd[163461]: Connection closed by authenticating user pi 192.168.1.145 port 46150 [preauth]
+2026-12-16T03:31:34.392536+01:00 pihole sshd[163296]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=root
+2026-12-16T03:31:35.962913+01:00 pihole sshd[163296]: Failed password for root from 192.168.1.145 port 8486 ssh2
+2026-12-16T03:31:39.003617+01:00 pihole sshd[163296]: Failed password for root from 192.168.1.145 port 8486 ssh2
+2026-12-16T03:31:40.647258+01:00 pihole sshd[163296]: Failed password for root from 192.168.1.145 port 8486 ssh2
+2026-12-16T03:31:41.029590+01:00 pihole sshd[163296]: Received disconnect from 192.168.1.145 port 8486:11: Bye Bye [preauth]
+2026-12-16T03:31:41.030965+01:00 pihole sshd[163296]: Disconnected from authenticating user root 192.168.1.145 port 8486 [preauth]
+2026-12-16T03:39:33.604063+01:00 pihole sshd[163208]: Invalid user admin from 192.168.1.145 port 64609
+2026-12-16T03:39:35.650501+01:00 pihole sshd[163208]: Failed password for invalid user admin from 192.168.1.145 port 64609 ssh2
+2026-12-16T03:39:35.776616+01:00 pihole sshd[163208]: Received disconnect from 192.168.1.145 port 64609:11: Bye Bye [preauth]
+2026-12-16T03:39:35.777263+01:00 pihole sshd[163208]: Disconnected from invalid user admin 192.168.1.145 port 64609 [preauth]
+2026-12-16T03:40:17.144225+01:00 pihole sshd[163416]: Invalid user guest from 192.168.1.145 port 50614
+2026-12-16T03:40:18.699456+01:00 pihole sshd[163416]: Failed password for invalid user guest from 192.168.1.145 port 50614 ssh2
+2026-12-16T03:40:21.708425+01:00 pihole sshd[163416]: Failed password for invalid user guest from 192.168.1.145 port 50614 ssh2
+2026-12-16T03:40:22.090480+01:00 pihole sshd[163416]: Connection closed by invalid user guest 192.168.1.145 port 50614 [preauth]
+2026-12-16T03:40:29.018273+01:00 pihole sshd[163498]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=root
+2026-12-16T03:40:30.607042+01:00 pihole sshd[163498]: Failed password for root from 192.168.1.145 port 63933 ssh2
+2026-12-16T03:40:33.608845+01:00 pihole sshd[163498]: Failed password for root from 192.168.1.145 port 63933 ssh2
+2026-12-16T03:40:35.765773+01:00 pihole sshd[163498]: Failed password for root from 192.168.1.145 port 63933 ssh2
+2026-12-16T03:40:38.020277+01:00 pihole sshd[163498]: Failed password for root from 192.168.1.145 port 63933 ssh2
+2026-12-16T03:40:39.240374+01:00 pihole sshd[163498]: Failed password for root from 192.168.1.145 port 63933 ssh2
+2026-12-16T03:40:41.082404+01:00 pihole sshd[163498]: Failed password for root from 192.168.1.145 port 63933 ssh2
+2026-12-16T03:40:41.381709+01:00 pihole sshd[163498]: Received disconnect from 192.168.1.145 port 63933:11: Bye Bye [preauth]
+2026-12-16T03:40:41.382645+01:00 pihole sshd[163498]: Disconnected from authenticating user root 192.168.1.145 port 63933 [preauth]
+2026-12-16T03:42:33.560151+01:00 pihole sshd[163399]: Invalid user default from 192.168.1.145 port 50343
+2026-12-16T03:42:36.261390+01:00 pihole sshd[163399]: Failed password for invalid user default from 192.168.1.145 port 50343 ssh2
+2026-12-16T03:42:36.679729+01:00 pihole sshd[163399]: Connection closed by invalid user default 192.168.1.145 port 50343 [preauth]
+2026-12-16T03:47:37.085848+01:00 pihole sshd[163834]: Invalid user ubuntu from 10.8.0.1 port 18584
+2026-12-16T03:47:40.199720+01:00 pihole sshd[163834]: Failed password for invalid user ubuntu from 10.8.0.1 port 18584 ssh2
+2026-12-16T03:47:43.083654+01:00 pihole sshd[163834]: Failed password for invalid user ubuntu from 10.8.0.1 port 18584 ssh2
+2026-12-16T03:47:43.715124+01:00 pihole sshd[163834]: Connection closed by invalid user ubuntu 10.8.0.1 port 18584 [preauth]
+2026-12-16T03:57:37.050000+01:00 pihole sshd[163330]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=root
+2026-12-16T03:57:39.936427+01:00 pihole sshd[163330]: Failed password for root from 192.168.1.145 port 43474 ssh2
+2026-12-16T03:57:41.409167+01:00 pihole sshd[163330]: Failed password for root from 192.168.1.145 port 43474 ssh2
+2026-12-16T03:57:41.976616+01:00 pihole sshd[163330]: Received disconnect from 192.168.1.145 port 43474:11: Bye Bye [preauth]
+2026-12-16T03:57:41.977862+01:00 pihole sshd[163330]: Disconnected from authenticating user root 192.168.1.145 port 43474 [preauth]
+2026-12-16T04:07:34.313586+01:00 pihole sshd[163869]: Invalid user ec2-user from 10.8.0.1 port 38679
+2026-12-16T04:07:35.529519+01:00 pihole sshd[163869]: Failed password for invalid user ec2-user from 10.8.0.1 port 38679 ssh2
+2026-12-16T04:07:35.737423+01:00 pihole sshd[163869]: Received disconnect from 10.8.0.1 port 38679:11: Bye Bye [preauth]
+2026-12-16T04:07:35.738566+01:00 pihole sshd[163869]: Disconnected from invalid user ec2-user 10.8.0.1 port 38679 [preauth]
+2026-12-16T04:20:42.385100+01:00 pihole sshd[163386]: Invalid user admin from 192.168.1.145 port 7934
+2026-12-16T04:20:45.079855+01:00 pihole sshd[163386]: Failed password for invalid user admin from 192.168.1.145 port 7934 ssh2
+2026-12-16T04:20:45.588174+01:00 pihole sshd[163386]: Received disconnect from 192.168.1.145 port 7934:11: Bye Bye [preauth]
+2026-12-16T04:20:45.589687+01:00 pihole sshd[163386]: Disconnected from invalid user admin 192.168.1.145 port 7934 [preauth]
+2026-12-16T04:43:22.716157+01:00 pihole sshd[163929]: Did not receive identification string from 100.101.49.156 port 34811
+2026-12-16T04:48:06.323473+01:00 pihole sshd[163543]: Invalid user admin from 192.168.1.145 port 47248
+2026-12-16T04:48:09.756737+01:00 pihole sshd[163543]: Failed password for invalid user admin from 192.168.1.145 port 47248 ssh2
+2026-12-16T04:48:10.332439+01:00 pihole sshd[163543]: Connection closed by invalid user admin 192.168.1.145 port 47248 [preauth]
+2026-12-16T04:54:27.029315+01:00 pihole sshd[163898]: Unable to negotiate with 100.101.129.143 port 15286: no matching key exchange method found. Their offer: diffie-hellman-group14-sha1,diffie-hellman-group-exchange-sha1,diffie-hellman-group1-sha1 [preauth]
+2026-12-16T04:56:17.802281+01:00 pihole sshd[163242]: Invalid user admin from 192.168.1.145 port 2782
+2026-12-16T04:56:20.420244+01:00 pihole sshd[163242]: Failed password for invalid user admin from 192.168.1.145 port 2782 ssh2
+2026-12-16T04:56:20.665897+01:00 pihole sshd[163242]: Connection closed by invalid user admin 192.168.1.145 port 2782 [preauth]
+2026-12-16T05:57:33.984566+01:00 pihole sshd[163352]: Invalid user admin from 192.168.1.145 port 55771
+2026-12-16T05:57:36.019461+01:00 pihole sshd[163352]: Failed password for invalid user admin from 192.168.1.145 port 55771 ssh2
+2026-12-16T05:57:36.256276+01:00 pihole sshd[163352]: Received disconnect from 192.168.1.145 port 55771:11: Bye Bye [preauth]
+2026-12-16T05:57:36.257699+01:00 pihole sshd[163352]: Disconnected from invalid user admin 192.168.1.145 port 55771 [preauth]
+2026-12-16T06:03:48.614271+01:00 pihole sshd[163593]: Invalid user ubnt from 192.168.1.145 port 42737
+2026-12-16T06:03:50.021806+01:00 pihole sshd[163593]: Failed password for invalid user ubnt from 192.168.1.145 port 42737 ssh2
+2026-12-16T06:03:52.801947+01:00 pihole sshd[163593]: Failed password for invalid user ubnt from 192.168.1.145 port 42737 ssh2
+2026-12-16T06:03:54.514982+01:00 pihole sshd[163593]: Failed password for invalid user ubnt from 192.168.1.145 port 42737 ssh2
+2026-12-16T06:03:54.711541+01:00 pihole sshd[163593]: Connection closed by invalid user ubnt 192.168.1.145 port 42737 [preauth]
+2026-12-16T09:43:37.830028+01:00 pihole sshd[163749]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.18  user=root
+2026-12-16T09:43:40.838657+01:00 pihole sshd[163749]: Failed password for root from 172.17.0.18 port 11520 ssh2
+2026-12-16T09:43:42.969355+01:00 pihole sshd[163749]: Failed password for root from 172.17.0.18 port 11520 ssh2
+2026-12-16T09:43:43.433462+01:00 pihole sshd[163749]: Connection closed by authenticating user root 172.17.0.18 port 11520 [preauth]
+2026-12-16T11:01:12.220741+01:00 pihole sshd[163879]: Invalid user admin from 10.8.0.15 port 48834
+2026-12-16T11:01:13.510464+01:00 pihole sshd[163879]: Failed password for invalid user admin from 10.8.0.15 port 48834 ssh2
+2026-12-16T11:01:13.614946+01:00 pihole sshd[163879]: Received disconnect from 10.8.0.15 port 48834:11: Bye Bye [preauth]
+2026-12-16T11:01:13.615361+01:00 pihole sshd[163879]: Disconnected from invalid user admin 10.8.0.15 port 48834 [preauth]
+2026-12-16T11:23:30.475425+01:00 pihole sshd[163809]: Invalid user ubuntu from 10.8.0.1 port 15767
+2026-12-16T11:23:31.986875+01:00 pihole sshd[163809]: Failed password for invalid user ubuntu from 10.8.0.1 port 15767 ssh2
+2026-12-16T11:23:32.091826+01:00 pihole sshd[163809]: Received disconnect from 10.8.0.1 port 15767:11: Bye Bye [preauth]
+2026-12-16T11:23:32.092170+01:00 pihole sshd[163809]: Disconnected from invalid user ubuntu 10.8.0.1 port 15767 [preauth]
+2026-12-16T12:27:24.677289+01:00 pihole sshd[163698]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.18  user=root
+2026-12-16T12:27:25.689385+01:00 pihole sshd[163698]: Failed password for root from 172.17.0.18 port 17119 ssh2
+2026-12-16T12:27:28.157346+01:00 pihole sshd[163698]: Failed password for root from 172.17.0.18 port 17119 ssh2
+2026-12-16T12:27:30.938216+01:00 pihole sshd[163698]: Failed password for root from 172.17.0.18 port 17119 ssh2
+2026-12-16T12:27:31.373897+01:00 pihole sshd[163698]: Received disconnect from 172.17.0.18 port 17119:11: Bye Bye [preauth]
+2026-12-16T12:27:31.374222+01:00 pihole sshd[163698]: Disconnected from authenticating user root 172.17.0.18 port 17119 [preauth]
+2026-12-16T12:27:46.778410+01:00 pihole sshd[163683]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.20  user=root
+2026-12-16T12:27:49.521503+01:00 pihole sshd[163683]: Failed password for root from 172.17.0.20 port 9013 ssh2
+2026-12-16T12:27:52.493102+01:00 pihole sshd[163683]: Failed password for root from 172.17.0.20 port 9013 ssh2
+2026-12-16T12:27:55.462907+01:00 pihole sshd[163683]: Failed password for root from 172.17.0.20 port 9013 ssh2
+2026-12-16T12:27:55.912081+01:00 pihole sshd[163683]: Received disconnect from 172.17.0.20 port 9013:11: Bye Bye [preauth]
+2026-12-16T12:27:55.913741+01:00 pihole sshd[163683]: Disconnected from authenticating user root 172.17.0.20 port 9013 [preauth]
+2026-12-16T12:42:10.257215+01:00 pihole sshd[163671]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.20  user=root
+2026-12-16T12:42:13.457242+01:00 pihole sshd[163671]: Failed password for root from 172.17.0.20 port 39402 ssh2
+2026-12-16T12:42:13.830055+01:00 pihole sshd[163671]: Connection closed by authenticating user root 172.17.0.20 port 39402 [preauth]
+2026-12-16T13:04:52.242822+01:00 pihole sshd[163793]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.18  user=root
+2026-12-16T13:04:53.492968+01:00 pihole sshd[163793]: Failed password for root from 172.17.0.18 port 21579 ssh2
+2026-12-16T13:04:56.153641+01:00 pihole sshd[163793]: Failed password for root from 172.17.0.18 port 21579 ssh2
+2026-12-16T13:04:58.727056+01:00 pihole sshd[163793]: Failed password for root from 172.17.0.18 port 21579 ssh2
+2026-12-16T13:04:58.987068+01:00 pihole sshd[163793]: Received disconnect from 172.17.0.18 port 21579:11: Bye Bye [preauth]
+2026-12-16T13:04:58.988394+01:00 pihole sshd[163793]: Disconnected from authenticating user root 172.17.0.18 port 21579 [preauth]
+2026-12-16T13:17:42.960155+01:00 pihole sshd[163726]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.18  user=root
+2026-12-16T13:17:44.684352+01:00 pihole sshd[163726]: Failed password for root from 172.17.0.18 port 23972 ssh2
+2026-12-16T13:17:45.197728+01:00 pihole sshd[163726]: Received disconnect from 172.17.0.18 port 23972:11: Bye Bye [preauth]
+2026-12-16T13:17:45.198736+01:00 pihole sshd[163726]: Disconnected from authenticating user root 172.17.0.18 port 23972 [preauth]
+2026-12-16T14:34:11.683305+01:00 pihole sshd[163783]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.18  user=root
+2026-12-16T14:34:13.049325+01:00 pihole sshd[163783]: Failed password for root from 172.17.0.18 port 4391 ssh2
+2026-12-16T14:34:14.703240+01:00 pihole sshd[163783]: Failed password for root from 172.17.0.18 port 4391 ssh2
+2026-12-16T14:34:15.294895+01:00 pihole sshd[163783]: Received disconnect from 172.17.0.18 port 4391:11: Bye Bye [preauth]
+2026-12-16T14:34:15.295022+01:00 pihole sshd[163783]: Disconnected from authenticating user root 172.17.0.18 port 4391 [preauth]
+2026-12-16T14:59:27.446111+01:00 pihole sshd[163792]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.20  user=root
+2026-12-16T14:59:28.771989+01:00 pihole sshd[163792]: Failed password for root from 172.17.0.20 port 5825 ssh2
+2026-12-16T14:59:30.330901+01:00 pihole sshd[163792]: Failed password for root from 172.17.0.20 port 5825 ssh2
+2026-12-16T14:59:30.604392+01:00 pihole sshd[163792]: Connection closed by authenticating user root 172.17.0.20 port 5825 [preauth]
+2026-12-16T15:15:25.319192+01:00 pihole sshd[163449]: Connection closed by authenticating user pi 192.168.1.145 port 34892 [preauth]
+2026-12-16T15:36:13.251173+01:00 pihole sshd[163940]: Accepted publickey for pi from 192.168.1.20 port 46961 ssh2: ED25519 SHA256:/jGv4A1WpKITbZM0cdlAuPGbDZ0jYfML162NkVOqM2T
+2026-12-16T15:36:13.291715+01:00 pihole sshd[163940]: pam_unix(sshd:session): session opened for user pi(uid=1000) by (uid=0)
+2026-12-16T15:36:13.341204+01:00 pihole systemd-logind[712]: New session 98 of user pi.
+2026-12-16T16:14:13.251143+01:00 pihole sshd[163940]: Received disconnect from 192.168.1.20 port 46961:11: disconnected by user
+2026-12-16T16:14:13.252267+01:00 pihole sshd[163940]: Disconnected from user pi 192.168.1.20 port 46961
+2026-12-16T16:14:13.253191+01:00 pihole sshd[163940]: pam_unix(sshd:session): session closed for user pi
+2026-12-16T17:35:52.270122+01:00 pihole sshd[163246]: Invalid user admin from 192.168.1.145 port 26738
+2026-12-16T17:35:54.366120+01:00 pihole sshd[163246]: Failed password for invalid user admin from 192.168.1.145 port 26738 ssh2
+2026-12-16T17:35:56.627907+01:00 pihole sshd[163246]: Failed password for invalid user admin from 192.168.1.145 port 26738 ssh2
+2026-12-16T17:35:58.535954+01:00 pihole sshd[163246]: Failed password for invalid user admin from 192.168.1.145 port 26738 ssh2
+2026-12-16T17:35:59.091841+01:00 pihole sshd[163246]: Received disconnect from 192.168.1.145 port 26738:11: Bye Bye [preauth]
+2026-12-16T17:35:59.092423+01:00 pihole sshd[163246]: Disconnected from invalid user admin 192.168.1.145 port 26738 [preauth]
+2026-12-16T18:06:39.471763+01:00 pihole sshd[163456]: Invalid user admin from 192.168.1.145 port 45366
+2026-12-16T18:06:40.950478+01:00 pihole sshd[163456]: Failed password for invalid user admin from 192.168.1.145 port 45366 ssh2
+2026-12-16T18:06:41.622642+01:00 pihole sshd[163456]: Received disconnect from 192.168.1.145 port 45366:11: Bye Bye [preauth]
+2026-12-16T18:06:41.623745+01:00 pihole sshd[163456]: Disconnected from invalid user admin 192.168.1.145 port 45366 [preauth]
+2026-12-16T18:39:51.178820+01:00 pihole sshd[163803]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=172.17.0.20  user=root
+2026-12-16T18:39:52.478095+01:00 pihole sshd[163803]: Failed password for root from 172.17.0.20 port 24354 ssh2
+2026-12-16T18:39:55.892287+01:00 pihole sshd[163803]: Failed password for root from 172.17.0.20 port 24354 ssh2
+2026-12-16T18:39:56.504796+01:00 pihole sshd[163803]: Connection closed by authenticating user root 172.17.0.20 port 24354 [preauth]
+2026-12-16T18:49:01.437059+01:00 pihole sshd[163817]: Invalid user ubuntu from 10.8.0.15 port 38291
+2026-12-16T18:49:03.963483+01:00 pihole sshd[163817]: Failed password for invalid user ubuntu from 10.8.0.15 port 38291 ssh2
+2026-12-16T18:49:04.636933+01:00 pihole sshd[163817]: Received disconnect from 10.8.0.15 port 38291:11: Bye Bye [preauth]
+2026-12-16T18:49:04.637449+01:00 pihole sshd[163817]: Disconnected from invalid user ubuntu 10.8.0.15 port 38291 [preauth]
+2026-12-16T19:24:10.936310+01:00 pihole sshd[163622]: Invalid user admin from 192.168.1.145 port 58563
+2026-12-16T19:24:12.699124+01:00 pihole sshd[163622]: Failed password for invalid user admin from 192.168.1.145 port 58563 ssh2
+2026-12-16T19:24:14.590667+01:00 pihole sshd[163622]: Failed password for invalid user admin from 192.168.1.145 port 58563 ssh2
+2026-12-16T19:24:15.181173+01:00 pihole sshd[163622]: Received disconnect from 192.168.1.145 port 58563:11: Bye Bye [preauth]
+2026-12-16T19:24:15.182717+01:00 pihole sshd[163622]: Disconnected from invalid user admin 192.168.1.145 port 58563 [preauth]
+2026-12-16T19:27:24.967466+01:00 pihole sshd[163611]: Invalid user admin from 192.168.1.145 port 10488
+2026-12-16T19:27:26.240762+01:00 pihole sshd[163611]: Failed password for invalid user admin from 192.168.1.145 port 10488 ssh2
+2026-12-16T19:27:26.572674+01:00 pihole sshd[163611]: Connection closed by invalid user admin 192.168.1.145 port 10488 [preauth]
+2026-12-16T20:43:31.773981+01:00 pihole sshd[163855]: Invalid user orangepi from 10.8.0.1 port 40536
+2026-12-16T20:43:33.610936+01:00 pihole sshd[163855]: Failed password for invalid user orangepi from 10.8.0.1 port 40536 ssh2
+2026-12-16T20:43:36.088970+01:00 pihole sshd[163855]: Failed password for invalid user orangepi from 10.8.0.1 port 40536 ssh2
+2026-12-16T20:43:36.688535+01:00 pihole sshd[163855]: Received disconnect from 10.8.0.1 port 40536:11: Bye Bye [preauth]
+2026-12-16T20:43:36.689189+01:00 pihole sshd[163855]: Disconnected from invalid user orangepi 10.8.0.1 port 40536 [preauth]
+2026-12-16T21:33:10.062267+01:00 pihole sshd[163650]: Invalid user admin from 192.168.1.145 port 16981
+2026-12-16T21:33:12.656728+01:00 pihole sshd[163650]: Failed password for invalid user admin from 192.168.1.145 port 16981 ssh2
+2026-12-16T21:33:12.820203+01:00 pihole sshd[163650]: Received disconnect from 192.168.1.145 port 16981:11: Bye Bye [preauth]
+2026-12-16T21:33:12.821538+01:00 pihole sshd[163650]: Disconnected from invalid user admin 192.168.1.145 port 16981 [preauth]
+2026-12-16T22:29:37.064638+01:00 pihole sshd[163274]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.145  user=root
+2026-12-16T22:29:38.281515+01:00 pihole sshd[163274]: Failed password for root from 192.168.1.145 port 33577 ssh2
+2026-12-16T22:29:39.965764+01:00 pihole sshd[163274]: Failed password for root from 192.168.1.145 port 33577 ssh2
+2026-12-16T22:29:40.470604+01:00 pihole sshd[163274]: Received disconnect from 192.168.1.145 port 33577:11: Bye Bye [preauth]
+2026-12-16T22:29:40.471189+01:00 pihole sshd[163274]: Disconnected from authenticating user root 192.168.1.145 port 33577 [preauth]
+2026-12-16T22:29:49.273164+01:00 pihole sshd[163513]: Invalid user admin from 192.168.1.145 port 63762
+2026-12-16T22:29:51.783390+01:00 pihole sshd[163513]: Failed password for invalid user admin from 192.168.1.145 port 63762 ssh2
+2026-12-16T22:29:52.443286+01:00 pihole sshd[163513]: Connection closed by invalid user admin 192.168.1.145 port 63762 [preauth]

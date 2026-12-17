@@ -1,0 +1,987 @@
+Dec  1 00:17:01 devbox CRON[72544]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 08:58:39 devbox sshd[72450]: Accepted publickey for sam from 100.101.7.9 port 7136 ssh2: ED25519 SHA256:xdyBoP/A9oIYhWyu1ZoWB/FPKYPMigqClVH1w5ffBPJ
+Dec  1 08:58:39 devbox sshd[72450]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  1 08:58:39 devbox systemd-logind[712]: New session 92 of user sam.
+Dec  1 09:08:28 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/htop
+Dec  1 09:58:39 devbox sshd[72450]: Received disconnect from 100.101.7.9 port 7136:11: disconnected by user
+Dec  1 09:58:39 devbox sshd[72450]: Disconnected from user sam 100.101.7.9 port 7136
+Dec  1 09:58:39 devbox sshd[72450]: pam_unix(sshd:session): session closed for user sam
+Dec  1 10:21:34 devbox sshd[72388]: Accepted publickey for sam from 192.168.1.10 port 20660 ssh2: ED25519 SHA256:njDHvbV4oroTTOrYx7m80EkzGsyOYOWAabS78vqPYw6
+Dec  1 10:21:34 devbox sshd[72388]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  1 10:21:34 devbox systemd-logind[712]: New session 238 of user sam.
+Dec  1 10:24:21 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec  1 11:49:34 devbox sshd[72388]: Received disconnect from 192.168.1.10 port 20660:11: disconnected by user
+Dec  1 11:49:34 devbox sshd[72388]: Disconnected from user sam 192.168.1.10 port 20660
+Dec  1 11:49:34 devbox sshd[72388]: pam_unix(sshd:session): session closed for user sam
+Dec  1 12:10:04 devbox sshd[72525]: Accepted publickey for sam from 192.168.1.10 port 35447 ssh2: ED25519 SHA256:5+iosylahBKKMIUXYKaBc70lNMbcX45rCj0T1E3vRqB
+Dec  1 12:10:04 devbox sshd[72525]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  1 12:10:04 devbox systemd-logind[712]: New session 430 of user sam.
+Dec  1 12:32:57 devbox sshd[72352]: Accepted publickey for sam from 192.168.1.10 port 6493 ssh2: ED25519 SHA256:ciom+Wa127RS5llPO2THxAiHY3TOyvO60SJGhAv/k2K
+Dec  1 12:32:57 devbox sshd[72352]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  1 12:32:57 devbox systemd-logind[712]: New session 280 of user sam.
+Dec  1 12:37:00 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/journalctl -f
+Dec  1 12:58:04 devbox sshd[72525]: Received disconnect from 192.168.1.10 port 35447:11: disconnected by user
+Dec  1 12:58:04 devbox sshd[72525]: Disconnected from user sam 192.168.1.10 port 35447
+Dec  1 12:58:04 devbox sshd[72525]: pam_unix(sshd:session): session closed for user sam
+Dec  1 13:47:57 devbox sshd[72352]: Received disconnect from 192.168.1.10 port 6493:11: disconnected by user
+Dec  1 13:47:57 devbox sshd[72352]: Disconnected from user sam 192.168.1.10 port 6493
+Dec  1 13:47:57 devbox sshd[72352]: pam_unix(sshd:session): session closed for user sam
+Dec  1 16:44:03 devbox sshd[72414]: Accepted publickey for sam from 192.168.1.10 port 16691 ssh2: ED25519 SHA256:GOxwiB3+ywwxSttfdc+AuUjLAugYoHcExDE5Pok5UQr
+Dec  1 16:44:03 devbox sshd[72414]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  1 16:44:03 devbox systemd-logind[712]: New session 265 of user sam.
+Dec  1 17:10:03 devbox sshd[72414]: Received disconnect from 192.168.1.10 port 16691:11: disconnected by user
+Dec  1 17:10:03 devbox sshd[72414]: Disconnected from user sam 192.168.1.10 port 16691
+Dec  1 17:10:03 devbox sshd[72414]: pam_unix(sshd:session): session closed for user sam
+Dec  1 19:33:25 devbox sshd[72321]: Accepted publickey for sam from 192.168.1.24 port 42012 ssh2: ED25519 SHA256:Nd9sdz3Ghr+lzdqypAW3LBjttXOvQyrKct2He97Iq4I
+Dec  1 19:33:25 devbox sshd[72321]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  1 19:33:25 devbox systemd-logind[712]: New session 42 of user sam.
+Dec  1 19:58:50 devbox sshd[72478]: Accepted publickey for sam from 192.168.1.10 port 39794 ssh2: ED25519 SHA256:dbJ1H4RIoyobP9FGIU4LCB5dQ7TaP0vTC9gWPi6ZCGN
+Dec  1 19:58:50 devbox sshd[72478]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  1 19:58:50 devbox systemd-logind[712]: New session 192 of user sam.
+Dec  1 19:59:43 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec  1 20:11:25 devbox sshd[72321]: Received disconnect from 192.168.1.24 port 42012:11: disconnected by user
+Dec  1 20:11:25 devbox sshd[72321]: Disconnected from user sam 192.168.1.24 port 42012
+Dec  1 20:11:25 devbox sshd[72321]: pam_unix(sshd:session): session closed for user sam
+Dec  1 20:22:50 devbox sshd[72478]: Received disconnect from 192.168.1.10 port 39794:11: disconnected by user
+Dec  1 20:22:50 devbox sshd[72478]: Disconnected from user sam 192.168.1.10 port 39794
+Dec  1 20:22:50 devbox sshd[72478]: pam_unix(sshd:session): session closed for user sam
+Dec  1 21:16:35 devbox sshd[72495]: Accepted password for sam from 192.168.1.24 port 29733 ssh2
+Dec  1 21:16:35 devbox sshd[72495]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  1 21:16:35 devbox systemd-logind[712]: New session 251 of user sam.
+Dec  1 21:24:07 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/htop
+Dec  1 21:25:35 devbox sshd[72495]: Received disconnect from 192.168.1.24 port 29733:11: disconnected by user
+Dec  1 21:25:35 devbox sshd[72495]: Disconnected from user sam 192.168.1.24 port 29733
+Dec  1 21:25:35 devbox sshd[72495]: pam_unix(sshd:session): session closed for user sam
+Dec  2 00:17:01 devbox CRON[72683]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  2 08:25:32 devbox sshd[72650]: Accepted password for sam from 192.168.1.10 port 18819 ssh2
+Dec  2 08:25:32 devbox sshd[72650]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  2 08:25:32 devbox systemd-logind[712]: New session 375 of user sam.
+Dec  2 08:52:32 devbox sshd[72650]: Received disconnect from 192.168.1.10 port 18819:11: disconnected by user
+Dec  2 08:52:32 devbox sshd[72650]: Disconnected from user sam 192.168.1.10 port 18819
+Dec  2 08:52:32 devbox sshd[72650]: pam_unix(sshd:session): session closed for user sam
+Dec  2 11:44:26 devbox sshd[72578]: Accepted publickey for sam from 192.168.1.24 port 55307 ssh2: ED25519 SHA256:m/A/DRFBbONsqYuOkISPT1zgXDOOJmz46cF9sBp609N
+Dec  2 11:44:26 devbox sshd[72578]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  2 11:44:26 devbox systemd-logind[712]: New session 724 of user sam.
+Dec  2 11:49:13 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  2 12:01:26 devbox sshd[72578]: Received disconnect from 192.168.1.24 port 55307:11: disconnected by user
+Dec  2 12:01:26 devbox sshd[72578]: Disconnected from user sam 192.168.1.24 port 55307
+Dec  2 12:01:26 devbox sshd[72578]: pam_unix(sshd:session): session closed for user sam
+Dec  2 12:35:24 devbox sshd[72593]: Accepted publickey for sam from 192.168.1.24 port 23859 ssh2: ED25519 SHA256:LPGSADc7+CJ7VZcJnQmhqtcpFXlvZhxoWfbiaAW8Yxj
+Dec  2 12:35:24 devbox sshd[72593]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  2 12:35:24 devbox systemd-logind[712]: New session 174 of user sam.
+Dec  2 12:39:15 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/journalctl -f
+Dec  2 12:52:24 devbox sshd[72593]: Received disconnect from 192.168.1.24 port 23859:11: disconnected by user
+Dec  2 12:52:24 devbox sshd[72593]: Disconnected from user sam 192.168.1.24 port 23859
+Dec  2 12:52:24 devbox sshd[72593]: pam_unix(sshd:session): session closed for user sam
+Dec  2 15:41:35 devbox sshd[72681]: Accepted publickey for sam from 192.168.1.10 port 43322 ssh2: ED25519 SHA256:oNrCJVko4wK3a2eQBPm7etETSFLfXGlH6h7VcLaagi0
+Dec  2 15:41:35 devbox sshd[72681]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  2 15:41:35 devbox systemd-logind[712]: New session 483 of user sam.
+Dec  2 15:51:15 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/docker compose pull
+Dec  2 16:02:40 devbox sshd[72671]: Accepted publickey for sam from 192.168.1.10 port 50101 ssh2: ED25519 SHA256:xTqQx5uKy5iKODZg+C3vziDRm+VxMubCjlJ6ooXDLL2
+Dec  2 16:02:40 devbox sshd[72671]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  2 16:02:40 devbox systemd-logind[712]: New session 640 of user sam.
+Dec  2 16:48:40 devbox sshd[72671]: Received disconnect from 192.168.1.10 port 50101:11: disconnected by user
+Dec  2 16:48:40 devbox sshd[72671]: Disconnected from user sam 192.168.1.10 port 50101
+Dec  2 16:48:40 devbox sshd[72671]: pam_unix(sshd:session): session closed for user sam
+Dec  2 17:03:35 devbox sshd[72681]: Received disconnect from 192.168.1.10 port 43322:11: disconnected by user
+Dec  2 17:03:35 devbox sshd[72681]: Disconnected from user sam 192.168.1.10 port 43322
+Dec  2 17:03:35 devbox sshd[72681]: pam_unix(sshd:session): session closed for user sam
+Dec  2 19:52:15 devbox sshd[72545]: Accepted password for sam from 192.168.1.24 port 12529 ssh2
+Dec  2 19:52:15 devbox sshd[72545]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  2 19:52:15 devbox systemd-logind[712]: New session 893 of user sam.
+Dec  2 19:53:06 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec  2 20:30:15 devbox sshd[72545]: Received disconnect from 192.168.1.24 port 12529:11: disconnected by user
+Dec  2 20:30:15 devbox sshd[72545]: Disconnected from user sam 192.168.1.24 port 12529
+Dec  2 20:30:15 devbox sshd[72545]: pam_unix(sshd:session): session closed for user sam
+Dec  2 21:50:38 devbox sshd[72561]: Accepted publickey for sam from 100.101.7.9 port 7710 ssh2: ED25519 SHA256:KhtK+Z3VS9vP/3Wk/EceU8T8xGO9z3uAPYHTeqwiYCc
+Dec  2 21:50:38 devbox sshd[72561]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  2 21:50:38 devbox systemd-logind[712]: New session 535 of user sam.
+Dec  2 21:57:17 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/docker compose pull
+Dec  2 22:24:19 devbox sshd[72588]: Accepted publickey for sam from 192.168.1.24 port 53859 ssh2: ED25519 SHA256:03QoSZM/3y8lwrgqhTFW9crq85gb1KDVVjgtoAkpG1u
+Dec  2 22:24:19 devbox sshd[72588]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  2 22:24:19 devbox systemd-logind[712]: New session 769 of user sam.
+Dec  2 22:34:38 devbox sshd[72561]: Received disconnect from 100.101.7.9 port 7710:11: disconnected by user
+Dec  2 22:34:38 devbox sshd[72561]: Disconnected from user sam 100.101.7.9 port 7710
+Dec  2 22:34:38 devbox sshd[72561]: pam_unix(sshd:session): session closed for user sam
+Dec  2 22:50:44 devbox sshd[72627]: Accepted publickey for sam from 192.168.1.24 port 51120 ssh2: ED25519 SHA256:cVGQW/hBuS6xoQQ4G0oEVIcNcED3A/MIO3lP4eaZOba
+Dec  2 22:50:44 devbox sshd[72627]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  2 22:50:44 devbox systemd-logind[712]: New session 258 of user sam.
+Dec  2 23:35:19 devbox sshd[72588]: Received disconnect from 192.168.1.24 port 53859:11: disconnected by user
+Dec  2 23:35:19 devbox sshd[72588]: Disconnected from user sam 192.168.1.24 port 53859
+Dec  2 23:35:19 devbox sshd[72588]: pam_unix(sshd:session): session closed for user sam
+Dec  3 00:16:44 devbox sshd[72627]: Received disconnect from 192.168.1.24 port 51120:11: disconnected by user
+Dec  3 00:16:44 devbox sshd[72627]: Disconnected from user sam 192.168.1.24 port 51120
+Dec  3 00:16:44 devbox sshd[72627]: pam_unix(sshd:session): session closed for user sam
+Dec  3 00:17:02 devbox CRON[72913]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  3 08:37:18 devbox sshd[72818]: Accepted publickey for sam from 192.168.1.10 port 64600 ssh2: ED25519 SHA256:gZGu4ATQZGHdUtkdbnzK7HBRu9xxfBH/eZEyQoTANFx
+Dec  3 08:37:18 devbox sshd[72818]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  3 08:37:18 devbox systemd-logind[712]: New session 202 of user sam.
+Dec  3 09:21:18 devbox sshd[72818]: Received disconnect from 192.168.1.10 port 64600:11: disconnected by user
+Dec  3 09:21:18 devbox sshd[72818]: Disconnected from user sam 192.168.1.10 port 64600
+Dec  3 09:21:18 devbox sshd[72818]: pam_unix(sshd:session): session closed for user sam
+Dec  3 09:36:00 devbox sshd[72771]: Accepted publickey for sam from 192.168.1.24 port 6605 ssh2: ED25519 SHA256:53R6fsPJ8Rr51SvMqmpHR+np+SZDdBNUYrCMtqvhzXW
+Dec  3 09:36:00 devbox sshd[72771]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  3 09:36:01 devbox systemd-logind[712]: New session 872 of user sam.
+Dec  3 09:42:27 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec  3 09:53:00 devbox sshd[72771]: Received disconnect from 192.168.1.24 port 6605:11: disconnected by user
+Dec  3 09:53:00 devbox sshd[72771]: Disconnected from user sam 192.168.1.24 port 6605
+Dec  3 09:53:00 devbox sshd[72771]: pam_unix(sshd:session): session closed for user sam
+Dec  3 12:10:06 devbox sshd[72840]: Accepted password for sam from 192.168.1.10 port 4573 ssh2
+Dec  3 12:10:06 devbox sshd[72840]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  3 12:10:06 devbox systemd-logind[712]: New session 570 of user sam.
+Dec  3 12:13:38 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/htop
+Dec  3 12:44:06 devbox sshd[72840]: Received disconnect from 192.168.1.10 port 4573:11: disconnected by user
+Dec  3 12:44:06 devbox sshd[72840]: Disconnected from user sam 192.168.1.10 port 4573
+Dec  3 12:44:06 devbox sshd[72840]: pam_unix(sshd:session): session closed for user sam
+Dec  3 13:13:13 devbox sshd[72808]: Accepted publickey for sam from 192.168.1.10 port 18916 ssh2: ED25519 SHA256:cL8ZupWrOopU3hTNzisa8dSx0uZl0USy0MNYEt8SnMD
+Dec  3 13:13:13 devbox sshd[72808]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  3 13:13:13 devbox systemd-logind[712]: New session 20 of user sam.
+Dec  3 13:13:50 devbox sshd[72699]: Accepted publickey for sam from 192.168.1.24 port 26812 ssh2: ED25519 SHA256:hyT+z7ICKIVseF2QE7oqJTyF1v1YpX2242rE7Ep6zEO
+Dec  3 13:13:50 devbox sshd[72699]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  3 13:13:50 devbox systemd-logind[712]: New session 254 of user sam.
+Dec  3 13:16:58 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec  3 13:33:13 devbox sshd[72808]: Received disconnect from 192.168.1.10 port 18916:11: disconnected by user
+Dec  3 13:33:13 devbox sshd[72808]: Disconnected from user sam 192.168.1.10 port 18916
+Dec  3 13:33:13 devbox sshd[72808]: pam_unix(sshd:session): session closed for user sam
+Dec  3 14:15:50 devbox sshd[72699]: Received disconnect from 192.168.1.24 port 26812:11: disconnected by user
+Dec  3 14:15:50 devbox sshd[72699]: Disconnected from user sam 192.168.1.24 port 26812
+Dec  3 14:15:50 devbox sshd[72699]: pam_unix(sshd:session): session closed for user sam
+Dec  3 16:26:47 devbox sshd[72731]: Accepted publickey for sam from 192.168.1.10 port 8202 ssh2: ED25519 SHA256:cOKQRowS0FfS/Km15gdakMy7RuLy1zY+6Qw42DZrsVB
+Dec  3 16:26:47 devbox sshd[72731]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  3 16:26:47 devbox systemd-logind[712]: New session 551 of user sam.
+Dec  3 17:42:47 devbox sshd[72731]: Received disconnect from 192.168.1.10 port 8202:11: disconnected by user
+Dec  3 17:42:47 devbox sshd[72731]: Disconnected from user sam 192.168.1.10 port 8202
+Dec  3 17:42:47 devbox sshd[72731]: pam_unix(sshd:session): session closed for user sam
+Dec  3 19:26:39 devbox sshd[72900]: Accepted publickey for sam from 192.168.1.10 port 60588 ssh2: ED25519 SHA256:xgm+VS4j1NjCnkHcWnHQ37mxD2YSmQMWAXXcyoEz5y/
+Dec  3 19:26:39 devbox sshd[72900]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  3 19:26:39 devbox systemd-logind[712]: New session 773 of user sam.
+Dec  3 19:31:53 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  3 20:40:27 devbox sshd[72883]: Accepted publickey for sam from 192.168.1.24 port 14890 ssh2: ED25519 SHA256:P+5ituZqHXdW9JuAxv8sus2XV1hE2EPGXnTrGaB8HYl
+Dec  3 20:40:27 devbox sshd[72883]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  3 20:40:27 devbox systemd-logind[712]: New session 40 of user sam.
+Dec  3 20:50:39 devbox sshd[72900]: Received disconnect from 192.168.1.10 port 60588:11: disconnected by user
+Dec  3 20:50:39 devbox sshd[72900]: Disconnected from user sam 192.168.1.10 port 60588
+Dec  3 20:50:39 devbox sshd[72900]: pam_unix(sshd:session): session closed for user sam
+Dec  3 21:12:08 devbox sshd[72851]: Accepted publickey for sam from 192.168.1.10 port 40464 ssh2: ED25519 SHA256:uU/LaCpWGmh/uj5VE469IiUfR4OU8AC+ktDltTaHobx
+Dec  3 21:12:08 devbox sshd[72851]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  3 21:12:08 devbox systemd-logind[712]: New session 6 of user sam.
+Dec  3 21:12:42 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/docker compose pull
+Dec  3 21:34:08 devbox sshd[72851]: Received disconnect from 192.168.1.10 port 40464:11: disconnected by user
+Dec  3 21:34:08 devbox sshd[72851]: Disconnected from user sam 192.168.1.10 port 40464
+Dec  3 21:34:08 devbox sshd[72851]: pam_unix(sshd:session): session closed for user sam
+Dec  3 21:54:27 devbox sshd[72883]: Received disconnect from 192.168.1.24 port 14890:11: disconnected by user
+Dec  3 21:54:27 devbox sshd[72883]: Disconnected from user sam 192.168.1.24 port 14890
+Dec  3 21:54:27 devbox sshd[72883]: pam_unix(sshd:session): session closed for user sam
+Dec  4 00:17:02 devbox CRON[73175]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  4 00:40:09 devbox sshd[72963]: Did not receive identification string from 5.175.137.61 port 42721
+Dec  4 11:27:10 devbox sshd[73065]: Accepted password for sam from 192.168.1.10 port 21721 ssh2
+Dec  4 11:27:10 devbox sshd[73065]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  4 11:27:10 devbox systemd-logind[712]: New session 691 of user sam.
+Dec  4 11:29:22 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/docker compose pull
+Dec  4 12:28:16 devbox sshd[72926]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.51  user=sam
+Dec  4 12:28:19 devbox sshd[72926]: Failed password for sam from 192.168.1.51 port 24867 ssh2
+Dec  4 12:28:22 devbox sshd[72926]: Failed password for sam from 192.168.1.51 port 24867 ssh2
+Dec  4 12:28:23 devbox sshd[72926]: Failed password for sam from 192.168.1.51 port 24867 ssh2
+Dec  4 12:28:24 devbox sshd[72926]: Received disconnect from 192.168.1.51 port 24867:11: Bye Bye [preauth]
+Dec  4 12:28:24 devbox sshd[72926]: Disconnected from authenticating user sam 192.168.1.51 port 24867 [preauth]
+Dec  4 12:34:10 devbox sshd[73065]: Received disconnect from 192.168.1.10 port 21721:11: disconnected by user
+Dec  4 12:34:10 devbox sshd[73065]: Disconnected from user sam 192.168.1.10 port 21721
+Dec  4 12:34:10 devbox sshd[73065]: pam_unix(sshd:session): session closed for user sam
+Dec  4 13:52:08 devbox sshd[73015]: Accepted publickey for sam from 192.168.1.24 port 4801 ssh2: ED25519 SHA256:I2NQouTnPUg/EnGm1V7+bSLzrgA9U1Wip35vAngesDd
+Dec  4 13:52:08 devbox sshd[73015]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  4 13:52:08 devbox systemd-logind[712]: New session 343 of user sam.
+Dec  4 13:55:08 devbox sshd[73015]: Received disconnect from 192.168.1.24 port 4801:11: disconnected by user
+Dec  4 13:55:08 devbox sshd[73015]: Disconnected from user sam 192.168.1.24 port 4801
+Dec  4 13:55:08 devbox sshd[73015]: pam_unix(sshd:session): session closed for user sam
+Dec  4 14:47:54 devbox sshd[73129]: Accepted publickey for sam from 192.168.1.10 port 59567 ssh2: ED25519 SHA256:dDDRDEApTLahjcMRXuJLKCeUtot7lXEwHw3ZvciqrAS
+Dec  4 14:47:54 devbox sshd[73129]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  4 14:47:54 devbox systemd-logind[712]: New session 99 of user sam.
+Dec  4 16:09:54 devbox sshd[73129]: Received disconnect from 192.168.1.10 port 59567:11: disconnected by user
+Dec  4 16:09:54 devbox sshd[73129]: Disconnected from user sam 192.168.1.10 port 59567
+Dec  4 16:09:54 devbox sshd[73129]: pam_unix(sshd:session): session closed for user sam
+Dec  4 18:21:16 devbox sshd[73159]: Accepted publickey for sam from 192.168.1.24 port 62754 ssh2: ED25519 SHA256:tQdT5N4z5GQQ/YnZ2995RZK48NGvsfDKOhJOlm2Dxb2
+Dec  4 18:21:16 devbox sshd[73159]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  4 18:21:16 devbox systemd-logind[712]: New session 188 of user sam.
+Dec  4 18:44:02 devbox sshd[73114]: Accepted publickey for sam from 100.101.7.9 port 9501 ssh2: ED25519 SHA256:NGvDMBSxpmcAi3NVo98Mvzzr7NGxaARr9CHFz+tH/4D
+Dec  4 18:44:02 devbox sshd[73114]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  4 18:44:02 devbox systemd-logind[712]: New session 110 of user sam.
+Dec  4 18:45:49 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  4 19:19:32 devbox sshd[73142]: Accepted publickey for sam from 192.168.1.24 port 2200 ssh2: ED25519 SHA256:5qQXR0O9DlquaM3vYgOt/toVAmRk4blQhdiFcoU4jL3
+Dec  4 19:19:32 devbox sshd[73142]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  4 19:19:32 devbox systemd-logind[712]: New session 771 of user sam.
+Dec  4 19:25:28 devbox sshd[73098]: Accepted publickey for sam from 100.101.7.9 port 56652 ssh2: ED25519 SHA256:hrfgC78sAnIlI5CS+07yXDduMQEobkkhXE+ChF3M7HY
+Dec  4 19:25:28 devbox sshd[73098]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  4 19:25:28 devbox systemd-logind[712]: New session 412 of user sam.
+Dec  4 19:28:41 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  4 19:34:32 devbox sshd[73142]: Received disconnect from 192.168.1.24 port 2200:11: disconnected by user
+Dec  4 19:34:32 devbox sshd[73142]: Disconnected from user sam 192.168.1.24 port 2200
+Dec  4 19:34:32 devbox sshd[73142]: pam_unix(sshd:session): session closed for user sam
+Dec  4 19:39:16 devbox sshd[73159]: Received disconnect from 192.168.1.24 port 62754:11: disconnected by user
+Dec  4 19:39:16 devbox sshd[73159]: Disconnected from user sam 192.168.1.24 port 62754
+Dec  4 19:39:16 devbox sshd[73159]: pam_unix(sshd:session): session closed for user sam
+Dec  4 20:07:30 devbox sshd[73092]: Accepted password for sam from 192.168.1.10 port 63643 ssh2
+Dec  4 20:07:30 devbox sshd[73092]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  4 20:07:30 devbox systemd-logind[712]: New session 609 of user sam.
+Dec  4 20:09:02 devbox sshd[73114]: Received disconnect from 100.101.7.9 port 9501:11: disconnected by user
+Dec  4 20:09:02 devbox sshd[73114]: Disconnected from user sam 100.101.7.9 port 9501
+Dec  4 20:09:02 devbox sshd[73114]: pam_unix(sshd:session): session closed for user sam
+Dec  4 20:10:03 devbox sshd[73045]: Accepted password for sam from 192.168.1.24 port 16778 ssh2
+Dec  4 20:10:03 devbox sshd[73045]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  4 20:10:03 devbox systemd-logind[712]: New session 303 of user sam.
+Dec  4 20:10:24 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec  4 20:21:30 devbox sshd[73092]: Received disconnect from 192.168.1.10 port 63643:11: disconnected by user
+Dec  4 20:21:30 devbox sshd[73092]: Disconnected from user sam 192.168.1.10 port 63643
+Dec  4 20:21:30 devbox sshd[73092]: pam_unix(sshd:session): session closed for user sam
+Dec  4 20:42:28 devbox sshd[73098]: Received disconnect from 100.101.7.9 port 56652:11: disconnected by user
+Dec  4 20:42:28 devbox sshd[73098]: Disconnected from user sam 100.101.7.9 port 56652
+Dec  4 20:42:28 devbox sshd[73098]: pam_unix(sshd:session): session closed for user sam
+Dec  4 20:45:03 devbox sshd[73045]: Received disconnect from 192.168.1.24 port 16778:11: disconnected by user
+Dec  4 20:45:03 devbox sshd[73045]: Disconnected from user sam 192.168.1.24 port 16778
+Dec  4 20:45:03 devbox sshd[73045]: pam_unix(sshd:session): session closed for user sam
+Dec  4 21:12:04 devbox sshd[73149]: Accepted password for sam from 192.168.1.10 port 5352 ssh2
+Dec  4 21:12:04 devbox sshd[73149]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  4 21:12:04 devbox systemd-logind[712]: New session 120 of user sam.
+Dec  4 21:18:37 devbox sshd[72976]: Accepted publickey for sam from 100.101.7.9 port 53238 ssh2: ED25519 SHA256:GOoHYV2KLwq2N68lCickYHTEC04DNCPDOlOa2o1UsOH
+Dec  4 21:18:37 devbox sshd[72976]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  4 21:18:37 devbox systemd-logind[712]: New session 460 of user sam.
+Dec  4 21:27:11 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec  4 21:37:37 devbox sshd[72976]: Received disconnect from 100.101.7.9 port 53238:11: disconnected by user
+Dec  4 21:37:37 devbox sshd[72976]: Disconnected from user sam 100.101.7.9 port 53238
+Dec  4 21:37:37 devbox sshd[72976]: pam_unix(sshd:session): session closed for user sam
+Dec  4 22:22:04 devbox sshd[73149]: Received disconnect from 192.168.1.10 port 5352:11: disconnected by user
+Dec  4 22:22:04 devbox sshd[73149]: Disconnected from user sam 192.168.1.10 port 5352
+Dec  4 22:22:04 devbox sshd[73149]: pam_unix(sshd:session): session closed for user sam
+Dec  5 00:17:01 devbox CRON[73364]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 08:39:14 devbox sshd[73323]: Accepted publickey for sam from 100.101.7.9 port 4799 ssh2: ED25519 SHA256:FhTE49g/pcBepbHRtDk+lEBpnzio5FsyGUms6JCEwiB
+Dec  5 08:39:14 devbox sshd[73323]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  5 08:39:14 devbox systemd-logind[712]: New session 594 of user sam.
+Dec  5 08:44:05 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/journalctl -f
+Dec  5 10:08:14 devbox sshd[73323]: Received disconnect from 100.101.7.9 port 4799:11: disconnected by user
+Dec  5 10:08:14 devbox sshd[73323]: Disconnected from user sam 100.101.7.9 port 4799
+Dec  5 10:08:14 devbox sshd[73323]: pam_unix(sshd:session): session closed for user sam
+Dec  5 10:20:36 devbox sshd[73200]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.51  user=sam
+Dec  5 10:20:39 devbox sshd[73200]: Failed password for sam from 192.168.1.51 port 21122 ssh2
+Dec  5 10:20:39 devbox sshd[73200]: Connection closed by authenticating user sam 192.168.1.51 port 21122 [preauth]
+Dec  5 12:34:52 devbox sshd[73288]: Accepted publickey for sam from 192.168.1.10 port 44479 ssh2: ED25519 SHA256:ArEYXEJq7z5BJOcKaTvK0uITY4r+5/qfVJTDsIcVpy+
+Dec  5 12:34:52 devbox sshd[73288]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  5 12:34:52 devbox systemd-logind[712]: New session 192 of user sam.
+Dec  5 12:41:44 devbox sshd[73225]: Accepted password for sam from 192.168.1.10 port 44948 ssh2
+Dec  5 12:41:44 devbox sshd[73225]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  5 12:41:44 devbox systemd-logind[712]: New session 726 of user sam.
+Dec  5 12:54:44 devbox sshd[73225]: Received disconnect from 192.168.1.10 port 44948:11: disconnected by user
+Dec  5 12:54:44 devbox sshd[73225]: Disconnected from user sam 192.168.1.10 port 44948
+Dec  5 12:54:44 devbox sshd[73225]: pam_unix(sshd:session): session closed for user sam
+Dec  5 13:11:52 devbox sshd[73288]: Received disconnect from 192.168.1.10 port 44479:11: disconnected by user
+Dec  5 13:11:52 devbox sshd[73288]: Disconnected from user sam 192.168.1.10 port 44479
+Dec  5 13:11:52 devbox sshd[73288]: pam_unix(sshd:session): session closed for user sam
+Dec  5 16:01:24 devbox sshd[73271]: Accepted publickey for sam from 100.101.7.9 port 31717 ssh2: ED25519 SHA256:2Mnu8cyUDEnfUxjn6giPVG5akRuqc52UrmB1JRJtYEx
+Dec  5 16:01:24 devbox sshd[73271]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  5 16:01:24 devbox systemd-logind[712]: New session 681 of user sam.
+Dec  5 17:06:24 devbox sshd[73271]: Received disconnect from 100.101.7.9 port 31717:11: disconnected by user
+Dec  5 17:06:24 devbox sshd[73271]: Disconnected from user sam 100.101.7.9 port 31717
+Dec  5 17:06:24 devbox sshd[73271]: pam_unix(sshd:session): session closed for user sam
+Dec  5 18:46:57 devbox sshd[73246]: Accepted publickey for sam from 100.101.7.9 port 38727 ssh2: ED25519 SHA256:SwD04KSKU5UOTI55+ugtT5197/LRRJavoilmUGa+MbS
+Dec  5 18:46:57 devbox sshd[73246]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  5 18:46:57 devbox systemd-logind[712]: New session 557 of user sam.
+Dec  5 18:52:00 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  5 19:13:57 devbox sshd[73246]: Received disconnect from 100.101.7.9 port 38727:11: disconnected by user
+Dec  5 19:13:57 devbox sshd[73246]: Disconnected from user sam 100.101.7.9 port 38727
+Dec  5 19:13:57 devbox sshd[73246]: pam_unix(sshd:session): session closed for user sam
+Dec  5 21:35:20 devbox sshd[73247]: Accepted publickey for sam from 192.168.1.24 port 24162 ssh2: ED25519 SHA256:/0pXCInO5iA6rf7nEqSRHu+Yr+QoL0xLeiVFpA5PHIs
+Dec  5 21:35:20 devbox sshd[73247]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  5 21:35:20 devbox systemd-logind[712]: New session 649 of user sam.
+Dec  5 22:41:20 devbox sshd[73247]: Received disconnect from 192.168.1.24 port 24162:11: disconnected by user
+Dec  5 22:41:20 devbox sshd[73247]: Disconnected from user sam 192.168.1.24 port 24162
+Dec  5 22:41:20 devbox sshd[73247]: pam_unix(sshd:session): session closed for user sam
+Dec  5 23:32:02 devbox sshd[73326]: Accepted publickey for sam from 192.168.1.10 port 56422 ssh2: ED25519 SHA256:S9W3lXHnyMZlx3aebgDPMC1SI+7ryH8dIW9Y8tZpGQY
+Dec  5 23:32:02 devbox sshd[73326]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  5 23:32:02 devbox systemd-logind[712]: New session 426 of user sam.
+Dec  5 23:38:57 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/htop
+Dec  5 23:53:02 devbox sshd[73326]: Received disconnect from 192.168.1.10 port 56422:11: disconnected by user
+Dec  5 23:53:02 devbox sshd[73326]: Disconnected from user sam 192.168.1.10 port 56422
+Dec  5 23:53:02 devbox sshd[73326]: pam_unix(sshd:session): session closed for user sam
+Dec  6 00:17:00 devbox CRON[73660]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  6 09:05:35 devbox sshd[73641]: Accepted password for sam from 100.101.7.9 port 40573 ssh2
+Dec  6 09:05:35 devbox sshd[73641]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  6 09:05:35 devbox systemd-logind[712]: New session 501 of user sam.
+Dec  6 09:14:14 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec  6 09:23:47 devbox sshd[73394]: Accepted password for sam from 192.168.1.24 port 48954 ssh2
+Dec  6 09:23:47 devbox sshd[73394]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  6 09:23:47 devbox systemd-logind[712]: New session 301 of user sam.
+Dec  6 10:19:47 devbox sshd[73394]: Received disconnect from 192.168.1.24 port 48954:11: disconnected by user
+Dec  6 10:19:47 devbox sshd[73394]: Disconnected from user sam 192.168.1.24 port 48954
+Dec  6 10:19:47 devbox sshd[73394]: pam_unix(sshd:session): session closed for user sam
+Dec  6 10:21:35 devbox sshd[73641]: Received disconnect from 100.101.7.9 port 40573:11: disconnected by user
+Dec  6 10:21:35 devbox sshd[73641]: Disconnected from user sam 100.101.7.9 port 40573
+Dec  6 10:21:35 devbox sshd[73641]: pam_unix(sshd:session): session closed for user sam
+Dec  6 10:36:33 devbox sshd[73538]: Accepted publickey for sam from 192.168.1.10 port 17550 ssh2: ED25519 SHA256:5MpBMTSnBWiaNttr+YtxaISeYs8XggrHxdTniy6Ofqw
+Dec  6 10:36:33 devbox sshd[73538]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  6 10:36:33 devbox systemd-logind[712]: New session 766 of user sam.
+Dec  6 10:37:27 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/htop
+Dec  6 11:24:55 devbox sshd[73393]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.51  user=sam
+Dec  6 11:24:58 devbox sshd[73393]: Failed password for sam from 192.168.1.51 port 23415 ssh2
+Dec  6 11:25:01 devbox sshd[73393]: Failed password for sam from 192.168.1.51 port 23415 ssh2
+Dec  6 11:25:02 devbox sshd[73393]: Received disconnect from 192.168.1.51 port 23415:11: Bye Bye [preauth]
+Dec  6 11:25:02 devbox sshd[73393]: Disconnected from authenticating user sam 192.168.1.51 port 23415 [preauth]
+Dec  6 11:41:33 devbox sshd[73538]: Received disconnect from 192.168.1.10 port 17550:11: disconnected by user
+Dec  6 11:41:33 devbox sshd[73538]: Disconnected from user sam 192.168.1.10 port 17550
+Dec  6 11:41:33 devbox sshd[73538]: pam_unix(sshd:session): session closed for user sam
+Dec  6 12:51:30 devbox sshd[73434]: Accepted password for sam from 192.168.1.24 port 32832 ssh2
+Dec  6 12:51:30 devbox sshd[73434]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  6 12:51:30 devbox systemd-logind[712]: New session 792 of user sam.
+Dec  6 13:05:30 devbox sshd[73434]: Received disconnect from 192.168.1.24 port 32832:11: disconnected by user
+Dec  6 13:05:30 devbox sshd[73434]: Disconnected from user sam 192.168.1.24 port 32832
+Dec  6 13:05:30 devbox sshd[73434]: pam_unix(sshd:session): session closed for user sam
+Dec  6 13:27:10 devbox sshd[73480]: Accepted publickey for sam from 192.168.1.24 port 30587 ssh2: ED25519 SHA256:AFQZGw8mJ95VEUdlxH7U/bfFlRcD9LE08bPXLnlVGC+
+Dec  6 13:27:10 devbox sshd[73480]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  6 13:27:10 devbox systemd-logind[712]: New session 133 of user sam.
+Dec  6 13:36:45 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/docker compose pull
+Dec  6 14:44:10 devbox sshd[73480]: Received disconnect from 192.168.1.24 port 30587:11: disconnected by user
+Dec  6 14:44:10 devbox sshd[73480]: Disconnected from user sam 192.168.1.24 port 30587
+Dec  6 14:44:10 devbox sshd[73480]: pam_unix(sshd:session): session closed for user sam
+Dec  6 15:25:25 devbox sshd[73584]: Accepted password for sam from 192.168.1.24 port 39908 ssh2
+Dec  6 15:25:25 devbox sshd[73584]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  6 15:25:25 devbox systemd-logind[712]: New session 679 of user sam.
+Dec  6 15:30:23 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/journalctl -f
+Dec  6 15:31:25 devbox sshd[73584]: Received disconnect from 192.168.1.24 port 39908:11: disconnected by user
+Dec  6 15:31:25 devbox sshd[73584]: Disconnected from user sam 192.168.1.24 port 39908
+Dec  6 15:31:25 devbox sshd[73584]: pam_unix(sshd:session): session closed for user sam
+Dec  6 17:23:11 devbox sshd[73549]: Accepted publickey for sam from 100.101.7.9 port 42371 ssh2: ED25519 SHA256:zMzuK+Q/AUALT7oVv1dTki7N1c37w75mZYhsIGdXD2B
+Dec  6 17:23:11 devbox sshd[73549]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  6 17:23:12 devbox systemd-logind[712]: New session 805 of user sam.
+Dec  6 17:26:11 devbox sshd[73549]: Received disconnect from 100.101.7.9 port 42371:11: disconnected by user
+Dec  6 17:26:11 devbox sshd[73549]: Disconnected from user sam 100.101.7.9 port 42371
+Dec  6 17:26:11 devbox sshd[73549]: pam_unix(sshd:session): session closed for user sam
+Dec  6 19:22:42 devbox sshd[73454]: Accepted publickey for sam from 192.168.1.24 port 34302 ssh2: ED25519 SHA256:0EEQi+lDqj+fpo0770/xE0Ee/FR6WUPnT3NYveASvP1
+Dec  6 19:22:42 devbox sshd[73454]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  6 19:22:43 devbox systemd-logind[712]: New session 162 of user sam.
+Dec  6 19:27:42 devbox sshd[73454]: Received disconnect from 192.168.1.24 port 34302:11: disconnected by user
+Dec  6 19:27:42 devbox sshd[73454]: Disconnected from user sam 192.168.1.24 port 34302
+Dec  6 19:27:42 devbox sshd[73454]: pam_unix(sshd:session): session closed for user sam
+Dec  6 19:30:01 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  6 19:31:13 devbox sshd[73620]: Accepted publickey for sam from 192.168.1.24 port 2803 ssh2: ED25519 SHA256:uZHjN/3kre/M3Gj5hX1a7AzEbgNe3/bnkDqG7mkjt1g
+Dec  6 19:31:13 devbox sshd[73620]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  6 19:31:13 devbox systemd-logind[712]: New session 358 of user sam.
+Dec  6 20:47:13 devbox sshd[73620]: Received disconnect from 192.168.1.24 port 2803:11: disconnected by user
+Dec  6 20:47:13 devbox sshd[73620]: Disconnected from user sam 192.168.1.24 port 2803
+Dec  6 20:47:13 devbox sshd[73620]: pam_unix(sshd:session): session closed for user sam
+Dec  6 22:06:06 devbox sshd[73473]: Accepted publickey for sam from 192.168.1.10 port 18435 ssh2: ED25519 SHA256:Xfn1v5y8VXNZVz/IP/0nJbxa4cKOruMGK+R9jmbFUvX
+Dec  6 22:06:06 devbox sshd[73473]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  6 22:06:06 devbox systemd-logind[712]: New session 762 of user sam.
+Dec  6 22:12:01 devbox sshd[73513]: Accepted publickey for sam from 192.168.1.24 port 21714 ssh2: ED25519 SHA256:BLd2bE5GvMMMK7D9Y7xcVdUrBiogbsp/rwjIRgEA9/N
+Dec  6 22:12:01 devbox sshd[73513]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  6 22:12:01 devbox systemd-logind[712]: New session 220 of user sam.
+Dec  6 22:25:06 devbox sshd[73473]: Received disconnect from 192.168.1.10 port 18435:11: disconnected by user
+Dec  6 22:25:06 devbox sshd[73473]: Disconnected from user sam 192.168.1.10 port 18435
+Dec  6 22:25:06 devbox sshd[73473]: pam_unix(sshd:session): session closed for user sam
+Dec  6 22:34:01 devbox sshd[73513]: Received disconnect from 192.168.1.24 port 21714:11: disconnected by user
+Dec  6 22:34:01 devbox sshd[73513]: Disconnected from user sam 192.168.1.24 port 21714
+Dec  6 22:34:01 devbox sshd[73513]: pam_unix(sshd:session): session closed for user sam
+Dec  7 00:17:01 devbox CRON[73953]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  7 08:38:43 devbox sshd[73868]: Accepted publickey for sam from 192.168.1.10 port 24083 ssh2: ED25519 SHA256:jTMzW5UktFetp1jH9US3DbJXF6XR+QZvnh+A02gzRbW
+Dec  7 08:38:43 devbox sshd[73868]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  7 08:38:43 devbox systemd-logind[712]: New session 689 of user sam.
+Dec  7 09:51:43 devbox sshd[73868]: Received disconnect from 192.168.1.10 port 24083:11: disconnected by user
+Dec  7 09:51:43 devbox sshd[73868]: Disconnected from user sam 192.168.1.10 port 24083
+Dec  7 09:51:43 devbox sshd[73868]: pam_unix(sshd:session): session closed for user sam
+Dec  7 09:57:11 devbox sshd[73799]: Accepted publickey for sam from 192.168.1.24 port 4137 ssh2: ED25519 SHA256:Ls+kHWbW0MMtFRZ7H67Ypm/PR1+P+r8Vto9pld+5379
+Dec  7 09:57:11 devbox sshd[73799]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  7 09:57:11 devbox systemd-logind[712]: New session 415 of user sam.
+Dec  7 10:59:21 devbox sshd[73732]: Accepted password for sam from 100.101.7.9 port 61368 ssh2
+Dec  7 10:59:21 devbox sshd[73732]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  7 10:59:21 devbox systemd-logind[712]: New session 273 of user sam.
+Dec  7 11:11:11 devbox sshd[73799]: Received disconnect from 192.168.1.24 port 4137:11: disconnected by user
+Dec  7 11:11:11 devbox sshd[73799]: Disconnected from user sam 192.168.1.24 port 4137
+Dec  7 11:11:11 devbox sshd[73799]: pam_unix(sshd:session): session closed for user sam
+Dec  7 11:12:34 devbox sshd[73922]: Accepted password for sam from 100.101.7.9 port 10962 ssh2
+Dec  7 11:12:34 devbox sshd[73922]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  7 11:12:34 devbox systemd-logind[712]: New session 258 of user sam.
+Dec  7 11:15:54 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/journalctl -f
+Dec  7 11:28:52 devbox sshd[73854]: Accepted publickey for sam from 192.168.1.10 port 29200 ssh2: ED25519 SHA256:YR1Tr8FXaYB7ZLOAOiVgn4CrEtHmHa5oFhf7mr9EHtH
+Dec  7 11:28:52 devbox sshd[73854]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  7 11:28:52 devbox systemd-logind[712]: New session 481 of user sam.
+Dec  7 11:50:34 devbox sshd[73922]: Received disconnect from 100.101.7.9 port 10962:11: disconnected by user
+Dec  7 11:50:34 devbox sshd[73922]: Disconnected from user sam 100.101.7.9 port 10962
+Dec  7 11:50:34 devbox sshd[73922]: pam_unix(sshd:session): session closed for user sam
+Dec  7 12:14:52 devbox sshd[73854]: Received disconnect from 192.168.1.10 port 29200:11: disconnected by user
+Dec  7 12:14:52 devbox sshd[73854]: Disconnected from user sam 192.168.1.10 port 29200
+Dec  7 12:14:52 devbox sshd[73854]: pam_unix(sshd:session): session closed for user sam
+Dec  7 12:29:21 devbox sshd[73732]: Received disconnect from 100.101.7.9 port 61368:11: disconnected by user
+Dec  7 12:29:21 devbox sshd[73732]: Disconnected from user sam 100.101.7.9 port 61368
+Dec  7 12:29:21 devbox sshd[73732]: pam_unix(sshd:session): session closed for user sam
+Dec  7 13:17:29 devbox sshd[73947]: Accepted publickey for sam from 100.101.7.9 port 45828 ssh2: ED25519 SHA256:tavQBmDEZsGcAezGjbpZEAiKzjnW7WGa1mkHns/Jcti
+Dec  7 13:17:29 devbox sshd[73947]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  7 13:17:29 devbox systemd-logind[712]: New session 849 of user sam.
+Dec  7 13:42:29 devbox sshd[73947]: Received disconnect from 100.101.7.9 port 45828:11: disconnected by user
+Dec  7 13:42:29 devbox sshd[73947]: Disconnected from user sam 100.101.7.9 port 45828
+Dec  7 13:42:29 devbox sshd[73947]: pam_unix(sshd:session): session closed for user sam
+Dec  7 14:09:26 devbox sshd[73692]: Accepted publickey for sam from 192.168.1.10 port 64354 ssh2: ED25519 SHA256:0hXdLLIiP+a2l3s7pTBnK1iRxeuIBzojJGJB+vVJkJ/
+Dec  7 14:09:26 devbox sshd[73692]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  7 14:09:26 devbox systemd-logind[712]: New session 290 of user sam.
+Dec  7 14:10:11 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec  7 15:29:26 devbox sshd[73692]: Received disconnect from 192.168.1.10 port 64354:11: disconnected by user
+Dec  7 15:29:26 devbox sshd[73692]: Disconnected from user sam 192.168.1.10 port 64354
+Dec  7 15:29:26 devbox sshd[73692]: pam_unix(sshd:session): session closed for user sam
+Dec  7 17:05:50 devbox sshd[73898]: Accepted publickey for sam from 192.168.1.24 port 51617 ssh2: ED25519 SHA256:6rUf6Tf53ZTyuuDuepdiY9fKp0z0Kru1jv9H7UQOpIf
+Dec  7 17:05:50 devbox sshd[73898]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  7 17:05:50 devbox systemd-logind[712]: New session 831 of user sam.
+Dec  7 17:14:39 devbox sshd[73825]: Accepted publickey for sam from 192.168.1.10 port 1238 ssh2: ED25519 SHA256:NkW6BURNYWWCamabmbnCOZKBwUYCWbwa5j68JGoTZh1
+Dec  7 17:14:39 devbox sshd[73825]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  7 17:14:40 devbox systemd-logind[712]: New session 866 of user sam.
+Dec  7 17:30:39 devbox sshd[73825]: Received disconnect from 192.168.1.10 port 1238:11: disconnected by user
+Dec  7 17:30:39 devbox sshd[73825]: Disconnected from user sam 192.168.1.10 port 1238
+Dec  7 17:30:39 devbox sshd[73825]: pam_unix(sshd:session): session closed for user sam
+Dec  7 17:53:50 devbox sshd[73898]: Received disconnect from 192.168.1.24 port 51617:11: disconnected by user
+Dec  7 17:53:50 devbox sshd[73898]: Disconnected from user sam 192.168.1.24 port 51617
+Dec  7 17:53:50 devbox sshd[73898]: pam_unix(sshd:session): session closed for user sam
+Dec  7 22:44:10 devbox sshd[73772]: Accepted password for sam from 192.168.1.10 port 19040 ssh2
+Dec  7 22:44:10 devbox sshd[73772]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  7 22:44:10 devbox systemd-logind[712]: New session 333 of user sam.
+Dec  7 22:48:10 devbox sshd[73772]: Received disconnect from 192.168.1.10 port 19040:11: disconnected by user
+Dec  7 22:48:10 devbox sshd[73772]: Disconnected from user sam 192.168.1.10 port 19040
+Dec  7 22:48:10 devbox sshd[73772]: pam_unix(sshd:session): session closed for user sam
+Dec  7 22:53:17 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  8 00:17:01 devbox CRON[74229]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 05:16:42 devbox sshd[73981]: error: kex_exchange_identification: Connection closed by remote host
+Dec  8 05:16:42 devbox sshd[73981]: Connection closed by 51.15.245.8 port 49339
+Dec  8 09:45:36 devbox sshd[74156]: Accepted publickey for sam from 100.101.7.9 port 2984 ssh2: ED25519 SHA256:+NfCLssrueg5AS1fvpz7UIfm8jR0B7e6x9x9x4QHCb2
+Dec  8 09:45:36 devbox sshd[74156]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  8 09:45:36 devbox systemd-logind[712]: New session 484 of user sam.
+Dec  8 11:15:36 devbox sshd[74156]: Received disconnect from 100.101.7.9 port 2984:11: disconnected by user
+Dec  8 11:15:36 devbox sshd[74156]: Disconnected from user sam 100.101.7.9 port 2984
+Dec  8 11:15:36 devbox sshd[74156]: pam_unix(sshd:session): session closed for user sam
+Dec  8 13:47:49 devbox sshd[74202]: Accepted password for sam from 192.168.1.10 port 60672 ssh2
+Dec  8 13:47:49 devbox sshd[74202]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  8 13:47:49 devbox systemd-logind[712]: New session 692 of user sam.
+Dec  8 13:53:49 devbox sshd[74202]: Received disconnect from 192.168.1.10 port 60672:11: disconnected by user
+Dec  8 13:53:49 devbox sshd[74202]: Disconnected from user sam 192.168.1.10 port 60672
+Dec  8 13:53:49 devbox sshd[74202]: pam_unix(sshd:session): session closed for user sam
+Dec  8 14:14:34 devbox sshd[74191]: Accepted publickey for sam from 100.101.7.9 port 31960 ssh2: ED25519 SHA256:Z9v44OmgmxjAGsZa6knloaGRv6DnwBXK1V0uSlLBMQm
+Dec  8 14:14:34 devbox sshd[74191]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  8 14:14:34 devbox systemd-logind[712]: New session 286 of user sam.
+Dec  8 15:31:47 devbox sshd[74028]: Accepted publickey for sam from 192.168.1.24 port 27890 ssh2: ED25519 SHA256:j44zvHiiFA9KDwdGa2TVTFXrOtekmx3RJVjfv+fufc5
+Dec  8 15:31:47 devbox sshd[74028]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  8 15:31:47 devbox systemd-logind[712]: New session 277 of user sam.
+Dec  8 15:32:34 devbox sshd[74191]: Received disconnect from 100.101.7.9 port 31960:11: disconnected by user
+Dec  8 15:32:34 devbox sshd[74191]: Disconnected from user sam 100.101.7.9 port 31960
+Dec  8 15:32:34 devbox sshd[74191]: pam_unix(sshd:session): session closed for user sam
+Dec  8 15:38:20 devbox sshd[74009]: Accepted publickey for sam from 192.168.1.24 port 2681 ssh2: ED25519 SHA256:m0stAEsdKgbhLeKIV5qGiKIZ3rLmdG0Zb7gNMdwQUQK
+Dec  8 15:38:21 devbox sshd[74009]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  8 15:38:21 devbox systemd-logind[712]: New session 858 of user sam.
+Dec  8 15:48:33 devbox sshd[74113]: Accepted publickey for sam from 192.168.1.10 port 1129 ssh2: ED25519 SHA256:Ux1rt4IC7DcjLPfXWWwAK0KZ10kayXVrxWui0hgeYVb
+Dec  8 15:48:33 devbox sshd[74113]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  8 15:48:33 devbox systemd-logind[712]: New session 84 of user sam.
+Dec  8 15:49:44 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/htop
+Dec  8 16:03:47 devbox sshd[74028]: Received disconnect from 192.168.1.24 port 27890:11: disconnected by user
+Dec  8 16:03:47 devbox sshd[74028]: Disconnected from user sam 192.168.1.24 port 27890
+Dec  8 16:03:47 devbox sshd[74028]: pam_unix(sshd:session): session closed for user sam
+Dec  8 16:04:39 devbox sshd[74087]: Accepted publickey for sam from 100.101.7.9 port 25007 ssh2: ED25519 SHA256:IbypevztLfxPNpRJocBfC2O3hx8bSR9VTMlH9/deOIG
+Dec  8 16:04:39 devbox sshd[74087]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  8 16:04:39 devbox systemd-logind[712]: New session 889 of user sam.
+Dec  8 16:10:41 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/docker compose pull
+Dec  8 16:56:20 devbox sshd[74009]: Received disconnect from 192.168.1.24 port 2681:11: disconnected by user
+Dec  8 16:56:20 devbox sshd[74009]: Disconnected from user sam 192.168.1.24 port 2681
+Dec  8 16:56:20 devbox sshd[74009]: pam_unix(sshd:session): session closed for user sam
+Dec  8 17:12:33 devbox sshd[74113]: Received disconnect from 192.168.1.10 port 1129:11: disconnected by user
+Dec  8 17:12:33 devbox sshd[74113]: Disconnected from user sam 192.168.1.10 port 1129
+Dec  8 17:12:33 devbox sshd[74113]: pam_unix(sshd:session): session closed for user sam
+Dec  8 17:25:39 devbox sshd[74087]: Received disconnect from 100.101.7.9 port 25007:11: disconnected by user
+Dec  8 17:25:39 devbox sshd[74087]: Disconnected from user sam 100.101.7.9 port 25007
+Dec  8 17:25:39 devbox sshd[74087]: pam_unix(sshd:session): session closed for user sam
+Dec  8 20:16:28 devbox sshd[74050]: Accepted password for sam from 192.168.1.24 port 52807 ssh2
+Dec  8 20:16:28 devbox sshd[74050]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  8 20:16:28 devbox systemd-logind[712]: New session 388 of user sam.
+Dec  8 20:28:28 devbox sshd[74050]: Received disconnect from 192.168.1.24 port 52807:11: disconnected by user
+Dec  8 20:28:28 devbox sshd[74050]: Disconnected from user sam 192.168.1.24 port 52807
+Dec  8 20:28:28 devbox sshd[74050]: pam_unix(sshd:session): session closed for user sam
+Dec  8 20:36:29 devbox sshd[74061]: Accepted publickey for sam from 192.168.1.24 port 29860 ssh2: ED25519 SHA256:Cw+I2z5i2sqgLMWlMHbpPnaOLnzXKrJJTapDuBhc7o5
+Dec  8 20:36:29 devbox sshd[74061]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  8 20:36:29 devbox systemd-logind[712]: New session 520 of user sam.
+Dec  8 21:24:29 devbox sshd[74061]: Received disconnect from 192.168.1.24 port 29860:11: disconnected by user
+Dec  8 21:24:29 devbox sshd[74061]: Disconnected from user sam 192.168.1.24 port 29860
+Dec  8 21:24:29 devbox sshd[74061]: pam_unix(sshd:session): session closed for user sam
+Dec  8 21:29:24 devbox sshd[74117]: Accepted publickey for sam from 192.168.1.24 port 26036 ssh2: ED25519 SHA256:8kaJsJKGwGn9hE5L8depUbos5VNzQcenmZniilOv6vn
+Dec  8 21:29:24 devbox sshd[74117]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  8 21:29:25 devbox systemd-logind[712]: New session 407 of user sam.
+Dec  8 21:35:42 devbox sshd[74036]: Accepted publickey for sam from 192.168.1.10 port 28065 ssh2: ED25519 SHA256:jMNP4ffIw4vYma6VqTp1ohYAc81uddKWYPKPOEkbdYM
+Dec  8 21:35:42 devbox sshd[74036]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  8 21:35:42 devbox systemd-logind[712]: New session 326 of user sam.
+Dec  8 22:13:24 devbox sshd[74117]: Received disconnect from 192.168.1.24 port 26036:11: disconnected by user
+Dec  8 22:13:24 devbox sshd[74117]: Disconnected from user sam 192.168.1.24 port 26036
+Dec  8 22:13:24 devbox sshd[74117]: pam_unix(sshd:session): session closed for user sam
+Dec  8 22:22:42 devbox sshd[74036]: Received disconnect from 192.168.1.10 port 28065:11: disconnected by user
+Dec  8 22:22:42 devbox sshd[74036]: Disconnected from user sam 192.168.1.10 port 28065
+Dec  8 22:22:42 devbox sshd[74036]: pam_unix(sshd:session): session closed for user sam
+Dec  9 00:17:00 devbox CRON[74423]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  9 05:00:11 devbox sshd[74265]: error: kex_exchange_identification: Connection closed by remote host
+Dec  9 05:00:11 devbox sshd[74265]: Connection closed by 8.128.34.94 port 64992
+Dec  9 11:23:00 devbox sshd[74359]: Accepted publickey for sam from 192.168.1.24 port 62422 ssh2: ED25519 SHA256:HOzBdpolVVwsCPPn9uQD3Kc5Z7liTwiWxLIQ+DeXcgQ
+Dec  9 11:23:00 devbox sshd[74359]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  9 11:23:00 devbox systemd-logind[712]: New session 850 of user sam.
+Dec  9 11:30:00 devbox sshd[74359]: Received disconnect from 192.168.1.24 port 62422:11: disconnected by user
+Dec  9 11:30:00 devbox sshd[74359]: Disconnected from user sam 192.168.1.24 port 62422
+Dec  9 11:30:00 devbox sshd[74359]: pam_unix(sshd:session): session closed for user sam
+Dec  9 12:58:04 devbox sshd[74266]: Accepted publickey for sam from 100.101.7.9 port 5383 ssh2: ED25519 SHA256:OYZXRYTAEYJCTRkyRcwVENI0Osiujq5NM2rp8rXZ3cK
+Dec  9 12:58:04 devbox sshd[74266]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  9 12:58:04 devbox systemd-logind[712]: New session 332 of user sam.
+Dec  9 13:06:46 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/htop
+Dec  9 13:24:04 devbox sshd[74266]: Received disconnect from 100.101.7.9 port 5383:11: disconnected by user
+Dec  9 13:24:04 devbox sshd[74266]: Disconnected from user sam 100.101.7.9 port 5383
+Dec  9 13:24:04 devbox sshd[74266]: pam_unix(sshd:session): session closed for user sam
+Dec  9 17:55:23 devbox sshd[74291]: Accepted publickey for sam from 192.168.1.10 port 15298 ssh2: ED25519 SHA256:KAh3o9ZWO7pXV3SCThhbLUW96Y5bkMxyxZPpz6g6v78
+Dec  9 17:55:24 devbox sshd[74291]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  9 17:55:24 devbox systemd-logind[712]: New session 609 of user sam.
+Dec  9 18:01:43 devbox sshd[74287]: Accepted publickey for sam from 100.101.7.9 port 10523 ssh2: ED25519 SHA256:YGfgHM/+dtD7QKBWR2SiJ6RCnAjrKZgQwoaDYyuFg8u
+Dec  9 18:01:43 devbox sshd[74287]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  9 18:01:43 devbox systemd-logind[712]: New session 817 of user sam.
+Dec  9 18:26:23 devbox sshd[74291]: Received disconnect from 192.168.1.10 port 15298:11: disconnected by user
+Dec  9 18:26:23 devbox sshd[74291]: Disconnected from user sam 192.168.1.10 port 15298
+Dec  9 18:26:23 devbox sshd[74291]: pam_unix(sshd:session): session closed for user sam
+Dec  9 18:47:16 devbox sshd[74343]: Accepted password for sam from 192.168.1.10 port 1116 ssh2
+Dec  9 18:47:16 devbox sshd[74343]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  9 18:47:16 devbox systemd-logind[712]: New session 824 of user sam.
+Dec  9 19:14:59 devbox sshd[74375]: Accepted publickey for sam from 192.168.1.10 port 12764 ssh2: ED25519 SHA256:jRaYsxt0dtPYlzUWNvJ5cquDRbp89khDP7p1BdNYwQS
+Dec  9 19:14:59 devbox sshd[74375]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  9 19:14:59 devbox systemd-logind[712]: New session 111 of user sam.
+Dec  9 19:16:43 devbox sshd[74287]: Received disconnect from 100.101.7.9 port 10523:11: disconnected by user
+Dec  9 19:16:43 devbox sshd[74287]: Disconnected from user sam 100.101.7.9 port 10523
+Dec  9 19:16:43 devbox sshd[74287]: pam_unix(sshd:session): session closed for user sam
+Dec  9 19:23:24 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/journalctl -f
+Dec  9 19:50:12 devbox sshd[74401]: Accepted publickey for sam from 192.168.1.24 port 5229 ssh2: ED25519 SHA256:EotPZ6XaQYslARJqg+Gh1Fw4EOEMHPwolnBe8gSlc5V
+Dec  9 19:50:12 devbox sshd[74401]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  9 19:50:12 devbox systemd-logind[712]: New session 355 of user sam.
+Dec  9 19:58:16 devbox sshd[74343]: Received disconnect from 192.168.1.10 port 1116:11: disconnected by user
+Dec  9 19:58:16 devbox sshd[74343]: Disconnected from user sam 192.168.1.10 port 1116
+Dec  9 19:58:16 devbox sshd[74343]: pam_unix(sshd:session): session closed for user sam
+Dec  9 19:59:01 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec  9 20:19:12 devbox sshd[74401]: Received disconnect from 192.168.1.24 port 5229:11: disconnected by user
+Dec  9 20:19:12 devbox sshd[74401]: Disconnected from user sam 192.168.1.24 port 5229
+Dec  9 20:19:12 devbox sshd[74401]: pam_unix(sshd:session): session closed for user sam
+Dec  9 20:41:59 devbox sshd[74375]: Received disconnect from 192.168.1.10 port 12764:11: disconnected by user
+Dec  9 20:41:59 devbox sshd[74375]: Disconnected from user sam 192.168.1.10 port 12764
+Dec  9 20:41:59 devbox sshd[74375]: pam_unix(sshd:session): session closed for user sam
+Dec  9 21:33:06 devbox sshd[74315]: Accepted password for sam from 192.168.1.10 port 28681 ssh2
+Dec  9 21:33:06 devbox sshd[74315]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec  9 21:33:06 devbox systemd-logind[712]: New session 627 of user sam.
+Dec  9 23:03:06 devbox sshd[74315]: Received disconnect from 192.168.1.10 port 28681:11: disconnected by user
+Dec  9 23:03:06 devbox sshd[74315]: Disconnected from user sam 192.168.1.10 port 28681
+Dec  9 23:03:06 devbox sshd[74315]: pam_unix(sshd:session): session closed for user sam
+Dec 10 00:17:00 devbox CRON[74626]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 10 11:00:47 devbox sshd[74430]: error: kex_exchange_identification: Connection closed by remote host
+Dec 10 11:00:47 devbox sshd[74430]: Connection closed by 37.230.48.77 port 54038
+Dec 10 12:26:02 devbox sshd[74495]: Accepted publickey for sam from 100.101.7.9 port 57817 ssh2: ED25519 SHA256:yIj1swE0xqDqk8ulRq+UdbpaIehppz1H1abxYHVDoN9
+Dec 10 12:26:02 devbox sshd[74495]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 10 12:26:02 devbox systemd-logind[712]: New session 281 of user sam.
+Dec 10 13:10:59 devbox sshd[74594]: Accepted publickey for sam from 100.101.7.9 port 1750 ssh2: ED25519 SHA256:49kPoVa0Ss42EqLf4hPax7YPKfrxvuUqUw8vyU3vZaT
+Dec 10 13:10:59 devbox sshd[74594]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 10 13:10:59 devbox systemd-logind[712]: New session 824 of user sam.
+Dec 10 13:45:02 devbox sshd[74495]: Received disconnect from 100.101.7.9 port 57817:11: disconnected by user
+Dec 10 13:45:02 devbox sshd[74495]: Disconnected from user sam 100.101.7.9 port 57817
+Dec 10 13:45:02 devbox sshd[74495]: pam_unix(sshd:session): session closed for user sam
+Dec 10 14:11:59 devbox sshd[74594]: Received disconnect from 100.101.7.9 port 1750:11: disconnected by user
+Dec 10 14:11:59 devbox sshd[74594]: Disconnected from user sam 100.101.7.9 port 1750
+Dec 10 14:11:59 devbox sshd[74594]: pam_unix(sshd:session): session closed for user sam
+Dec 10 14:31:51 devbox sshd[74492]: Accepted password for sam from 192.168.1.10 port 27839 ssh2
+Dec 10 14:31:51 devbox sshd[74492]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 10 14:31:51 devbox systemd-logind[712]: New session 9 of user sam.
+Dec 10 15:58:51 devbox sshd[74492]: Received disconnect from 192.168.1.10 port 27839:11: disconnected by user
+Dec 10 15:58:51 devbox sshd[74492]: Disconnected from user sam 192.168.1.10 port 27839
+Dec 10 15:58:51 devbox sshd[74492]: pam_unix(sshd:session): session closed for user sam
+Dec 10 16:21:42 devbox sshd[74452]: Accepted publickey for sam from 192.168.1.24 port 5052 ssh2: ED25519 SHA256:zw2J7KaM81cLlDLBvnBpSIisXDwGrq+E2Ng5uaQU9aw
+Dec 10 16:21:43 devbox sshd[74452]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 10 16:21:43 devbox systemd-logind[712]: New session 27 of user sam.
+Dec 10 16:29:30 devbox sshd[74510]: Accepted publickey for sam from 192.168.1.10 port 59804 ssh2: ED25519 SHA256:S5+GGQt9cMujh8eMln4En7RRwGSHb8c52+nA8+FCCkz
+Dec 10 16:29:30 devbox sshd[74510]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 10 16:29:30 devbox systemd-logind[712]: New session 679 of user sam.
+Dec 10 16:37:30 devbox sshd[74510]: Received disconnect from 192.168.1.10 port 59804:11: disconnected by user
+Dec 10 16:37:30 devbox sshd[74510]: Disconnected from user sam 192.168.1.10 port 59804
+Dec 10 16:37:30 devbox sshd[74510]: pam_unix(sshd:session): session closed for user sam
+Dec 10 16:37:33 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 10 17:48:42 devbox sshd[74452]: Received disconnect from 192.168.1.24 port 5052:11: disconnected by user
+Dec 10 17:48:42 devbox sshd[74452]: Disconnected from user sam 192.168.1.24 port 5052
+Dec 10 17:48:42 devbox sshd[74452]: pam_unix(sshd:session): session closed for user sam
+Dec 10 19:21:10 devbox sshd[74562]: Accepted publickey for sam from 192.168.1.10 port 43155 ssh2: ED25519 SHA256:S4xIC4cVl/QBFmW8mRK1+xGyqxCg3TWxREgxX3mVqpM
+Dec 10 19:21:10 devbox sshd[74562]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 10 19:21:10 devbox systemd-logind[712]: New session 807 of user sam.
+Dec 10 19:37:40 devbox sshd[74545]: Accepted password for sam from 100.101.7.9 port 60977 ssh2
+Dec 10 19:37:40 devbox sshd[74545]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 10 19:37:40 devbox systemd-logind[712]: New session 642 of user sam.
+Dec 10 19:49:40 devbox sshd[74545]: Received disconnect from 100.101.7.9 port 60977:11: disconnected by user
+Dec 10 19:49:40 devbox sshd[74545]: Disconnected from user sam 100.101.7.9 port 60977
+Dec 10 19:49:40 devbox sshd[74545]: pam_unix(sshd:session): session closed for user sam
+Dec 10 20:13:10 devbox sshd[74562]: Received disconnect from 192.168.1.10 port 43155:11: disconnected by user
+Dec 10 20:13:10 devbox sshd[74562]: Disconnected from user sam 192.168.1.10 port 43155
+Dec 10 20:13:10 devbox sshd[74562]: pam_unix(sshd:session): session closed for user sam
+Dec 11 00:17:02 devbox CRON[74857]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 11 08:11:32 devbox sshd[74631]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.51  user=sam
+Dec 11 08:11:35 devbox sshd[74631]: Failed password for sam from 192.168.1.51 port 2924 ssh2
+Dec 11 08:11:35 devbox sshd[74631]: Received disconnect from 192.168.1.51 port 2924:11: Bye Bye [preauth]
+Dec 11 08:11:35 devbox sshd[74631]: Disconnected from authenticating user sam 192.168.1.51 port 2924 [preauth]
+Dec 11 09:12:55 devbox sshd[74688]: Accepted password for sam from 192.168.1.24 port 10644 ssh2
+Dec 11 09:12:55 devbox sshd[74688]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 11 09:12:55 devbox systemd-logind[712]: New session 548 of user sam.
+Dec 11 09:21:07 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 11 10:21:55 devbox sshd[74688]: Received disconnect from 192.168.1.24 port 10644:11: disconnected by user
+Dec 11 10:21:55 devbox sshd[74688]: Disconnected from user sam 192.168.1.24 port 10644
+Dec 11 10:21:55 devbox sshd[74688]: pam_unix(sshd:session): session closed for user sam
+Dec 11 10:27:13 devbox sshd[74752]: Accepted password for sam from 192.168.1.10 port 6357 ssh2
+Dec 11 10:27:13 devbox sshd[74752]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 11 10:27:13 devbox systemd-logind[712]: New session 793 of user sam.
+Dec 11 10:28:47 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 11 10:32:02 devbox sshd[74647]: Accepted publickey for sam from 192.168.1.10 port 19583 ssh2: ED25519 SHA256:JtZlOrkucCwO10JqmdOas70uEPvupP4EJ04STe4JG3v
+Dec 11 10:32:02 devbox sshd[74647]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 11 10:32:03 devbox systemd-logind[712]: New session 82 of user sam.
+Dec 11 10:36:16 devbox sshd[74748]: Accepted password for sam from 192.168.1.24 port 26349 ssh2
+Dec 11 10:36:16 devbox sshd[74748]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 11 10:36:16 devbox systemd-logind[712]: New session 734 of user sam.
+Dec 11 10:37:02 devbox sshd[74647]: Received disconnect from 192.168.1.10 port 19583:11: disconnected by user
+Dec 11 10:37:02 devbox sshd[74647]: Disconnected from user sam 192.168.1.10 port 19583
+Dec 11 10:37:02 devbox sshd[74647]: pam_unix(sshd:session): session closed for user sam
+Dec 11 10:49:16 devbox sshd[74748]: Received disconnect from 192.168.1.24 port 26349:11: disconnected by user
+Dec 11 10:49:16 devbox sshd[74748]: Disconnected from user sam 192.168.1.24 port 26349
+Dec 11 10:49:16 devbox sshd[74748]: pam_unix(sshd:session): session closed for user sam
+Dec 11 11:05:13 devbox sshd[74752]: Received disconnect from 192.168.1.10 port 6357:11: disconnected by user
+Dec 11 11:05:13 devbox sshd[74752]: Disconnected from user sam 192.168.1.10 port 6357
+Dec 11 11:05:13 devbox sshd[74752]: pam_unix(sshd:session): session closed for user sam
+Dec 11 11:40:48 devbox sshd[74833]: Accepted password for sam from 192.168.1.10 port 42473 ssh2
+Dec 11 11:40:48 devbox sshd[74833]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 11 11:40:48 devbox systemd-logind[712]: New session 355 of user sam.
+Dec 11 11:45:45 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/htop
+Dec 11 11:59:48 devbox sshd[74833]: Received disconnect from 192.168.1.10 port 42473:11: disconnected by user
+Dec 11 11:59:48 devbox sshd[74833]: Disconnected from user sam 192.168.1.10 port 42473
+Dec 11 11:59:48 devbox sshd[74833]: pam_unix(sshd:session): session closed for user sam
+Dec 11 14:11:01 devbox sshd[74731]: Accepted publickey for sam from 100.101.7.9 port 6628 ssh2: ED25519 SHA256:VEvWid8LbnfSJPR9uEZBY2tFaGX4tt2TrBvrpm3zKNK
+Dec 11 14:11:01 devbox sshd[74731]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 11 14:11:01 devbox systemd-logind[712]: New session 309 of user sam.
+Dec 11 14:20:50 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/journalctl -f
+Dec 11 14:48:01 devbox sshd[74731]: Received disconnect from 100.101.7.9 port 6628:11: disconnected by user
+Dec 11 14:48:01 devbox sshd[74731]: Disconnected from user sam 100.101.7.9 port 6628
+Dec 11 14:48:01 devbox sshd[74731]: pam_unix(sshd:session): session closed for user sam
+Dec 11 15:46:58 devbox sshd[74774]: Accepted publickey for sam from 100.101.7.9 port 55331 ssh2: ED25519 SHA256:gjeFv0thSQjj+ESuxDnSnEWe46b5NZ2B+IWy9sqrDdZ
+Dec 11 15:46:59 devbox sshd[74774]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 11 15:46:59 devbox systemd-logind[712]: New session 711 of user sam.
+Dec 11 16:05:12 devbox sshd[74727]: Accepted publickey for sam from 100.101.7.9 port 37043 ssh2: ED25519 SHA256:FTcInzub+FWxPnqK3XffPSF+CgcwrTx8Otw9QbqugYV
+Dec 11 16:05:12 devbox sshd[74727]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 11 16:05:12 devbox systemd-logind[712]: New session 380 of user sam.
+Dec 11 16:07:12 devbox sshd[74727]: Received disconnect from 100.101.7.9 port 37043:11: disconnected by user
+Dec 11 16:07:12 devbox sshd[74727]: Disconnected from user sam 100.101.7.9 port 37043
+Dec 11 16:07:12 devbox sshd[74727]: pam_unix(sshd:session): session closed for user sam
+Dec 11 16:11:11 devbox sshd[74680]: Accepted publickey for sam from 192.168.1.10 port 60497 ssh2: ED25519 SHA256:m0v2+1JFHvItMjOT8K9ZZO/5BRVftQEATGLn2qC/FUs
+Dec 11 16:11:11 devbox sshd[74680]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 11 16:11:11 devbox systemd-logind[712]: New session 695 of user sam.
+Dec 11 16:13:07 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/htop
+Dec 11 16:16:48 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 11 16:16:57 devbox sshd[74644]: Unable to negotiate with 31.57.185.8 port 55718: no matching key exchange method found. Their offer: diffie-hellman-group14-sha1,diffie-hellman-group-exchange-sha1,diffie-hellman-group1-sha1 [preauth]
+Dec 11 16:53:58 devbox sshd[74774]: Received disconnect from 100.101.7.9 port 55331:11: disconnected by user
+Dec 11 16:53:58 devbox sshd[74774]: Disconnected from user sam 100.101.7.9 port 55331
+Dec 11 16:53:59 devbox sshd[74774]: pam_unix(sshd:session): session closed for user sam
+Dec 11 17:37:11 devbox sshd[74680]: Received disconnect from 192.168.1.10 port 60497:11: disconnected by user
+Dec 11 17:37:11 devbox sshd[74680]: Disconnected from user sam 192.168.1.10 port 60497
+Dec 11 17:37:11 devbox sshd[74680]: pam_unix(sshd:session): session closed for user sam
+Dec 11 19:23:49 devbox sshd[74791]: Accepted publickey for sam from 192.168.1.24 port 46176 ssh2: ED25519 SHA256:CVzXQjTns+mUfwdB08bjc8Wf8/9kxwQGFjTsttwOkBf
+Dec 11 19:23:50 devbox sshd[74791]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 11 19:23:50 devbox systemd-logind[712]: New session 887 of user sam.
+Dec 11 20:20:49 devbox sshd[74791]: Received disconnect from 192.168.1.24 port 46176:11: disconnected by user
+Dec 11 20:20:50 devbox sshd[74791]: Disconnected from user sam 192.168.1.24 port 46176
+Dec 11 20:20:50 devbox sshd[74791]: pam_unix(sshd:session): session closed for user sam
+Dec 11 22:10:55 devbox sshd[74795]: Accepted publickey for sam from 100.101.7.9 port 25553 ssh2: ED25519 SHA256:fXESwhsxDE2kdqLRcB0ygWw4kkSGB1ygWDrFMgH1+9T
+Dec 11 22:10:55 devbox sshd[74795]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 11 22:10:55 devbox systemd-logind[712]: New session 134 of user sam.
+Dec 11 22:14:48 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/journalctl -f
+Dec 11 22:40:55 devbox sshd[74795]: Received disconnect from 100.101.7.9 port 25553:11: disconnected by user
+Dec 11 22:40:55 devbox sshd[74795]: Disconnected from user sam 100.101.7.9 port 25553
+Dec 11 22:40:55 devbox sshd[74795]: pam_unix(sshd:session): session closed for user sam
+Dec 11 23:03:08 devbox sshd[74738]: Accepted publickey for sam from 100.101.7.9 port 13317 ssh2: ED25519 SHA256:v/8JPx87Gx2sO2q70gnRV8wp1KDQR8tc3iGHbRCmTTR
+Dec 11 23:03:08 devbox sshd[74738]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 11 23:03:08 devbox systemd-logind[712]: New session 322 of user sam.
+Dec 11 23:10:08 devbox sshd[74738]: Received disconnect from 100.101.7.9 port 13317:11: disconnected by user
+Dec 11 23:10:08 devbox sshd[74738]: Disconnected from user sam 100.101.7.9 port 13317
+Dec 11 23:10:08 devbox sshd[74738]: pam_unix(sshd:session): session closed for user sam
+Dec 12 00:17:02 devbox CRON[74920]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 12 09:28:02 devbox sshd[74863]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.51  user=sam
+Dec 12 09:28:04 devbox sshd[74863]: Failed password for sam from 192.168.1.51 port 27533 ssh2
+Dec 12 09:28:07 devbox sshd[74863]: Failed password for sam from 192.168.1.51 port 27533 ssh2
+Dec 12 09:28:09 devbox sshd[74863]: Failed password for sam from 192.168.1.51 port 27533 ssh2
+Dec 12 09:28:09 devbox sshd[74863]: Received disconnect from 192.168.1.51 port 27533:11: Bye Bye [preauth]
+Dec 12 09:28:09 devbox sshd[74863]: Disconnected from authenticating user sam 192.168.1.51 port 27533 [preauth]
+Dec 12 10:31:08 devbox sshd[74874]: Accepted publickey for sam from 100.101.7.9 port 47511 ssh2: ED25519 SHA256:Uk6y+bFBZutzlQIztMeawsbH9s20a9bWzyx0cVnq7R3
+Dec 12 10:31:08 devbox sshd[74874]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 12 10:31:08 devbox systemd-logind[712]: New session 711 of user sam.
+Dec 12 11:40:08 devbox sshd[74874]: Received disconnect from 100.101.7.9 port 47511:11: disconnected by user
+Dec 12 11:40:08 devbox sshd[74874]: Disconnected from user sam 100.101.7.9 port 47511
+Dec 12 11:40:08 devbox sshd[74874]: pam_unix(sshd:session): session closed for user sam
+Dec 12 15:01:46 devbox sshd[74904]: Accepted publickey for sam from 192.168.1.10 port 13251 ssh2: ED25519 SHA256:7yKkXijRU1P57G/vH05PvoJPhCbkycf1C/RB5jIFQBw
+Dec 12 15:01:46 devbox sshd[74904]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 12 15:01:46 devbox systemd-logind[712]: New session 845 of user sam.
+Dec 12 15:55:46 devbox sshd[74904]: Received disconnect from 192.168.1.10 port 13251:11: disconnected by user
+Dec 12 15:55:46 devbox sshd[74904]: Disconnected from user sam 192.168.1.10 port 13251
+Dec 12 15:55:46 devbox sshd[74904]: pam_unix(sshd:session): session closed for user sam
+Dec 12 18:42:34 devbox sshd[74876]: Accepted publickey for sam from 100.101.7.9 port 64761 ssh2: ED25519 SHA256:c1joCPcsuHFQwOTCpA8lNF6eLZ9RLUiIpVM0Ti7YpkO
+Dec 12 18:42:34 devbox sshd[74876]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 12 18:42:34 devbox systemd-logind[712]: New session 38 of user sam.
+Dec 12 18:52:31 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/htop
+Dec 12 18:55:58 devbox sshd[74887]: Accepted password for sam from 100.101.7.9 port 2145 ssh2
+Dec 12 18:55:58 devbox sshd[74887]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 12 18:55:58 devbox systemd-logind[712]: New session 51 of user sam.
+Dec 12 19:11:04 devbox sshd[74869]: Accepted publickey for sam from 100.101.7.9 port 57199 ssh2: ED25519 SHA256:1xN8eyFoxs2WBC16sLR3AA0/Af0YfrKpdME8MkJvci1
+Dec 12 19:11:04 devbox sshd[74869]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 12 19:11:04 devbox systemd-logind[712]: New session 713 of user sam.
+Dec 12 19:13:04 devbox sshd[74869]: Received disconnect from 100.101.7.9 port 57199:11: disconnected by user
+Dec 12 19:13:04 devbox sshd[74869]: Disconnected from user sam 100.101.7.9 port 57199
+Dec 12 19:13:04 devbox sshd[74869]: pam_unix(sshd:session): session closed for user sam
+Dec 12 19:26:34 devbox sshd[74876]: Received disconnect from 100.101.7.9 port 64761:11: disconnected by user
+Dec 12 19:26:34 devbox sshd[74876]: Disconnected from user sam 100.101.7.9 port 64761
+Dec 12 19:26:34 devbox sshd[74876]: pam_unix(sshd:session): session closed for user sam
+Dec 12 20:05:58 devbox sshd[74887]: Received disconnect from 100.101.7.9 port 2145:11: disconnected by user
+Dec 12 20:05:58 devbox sshd[74887]: Disconnected from user sam 100.101.7.9 port 2145
+Dec 12 20:05:58 devbox sshd[74887]: pam_unix(sshd:session): session closed for user sam
+Dec 13 00:17:00 devbox CRON[75155]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 13 08:44:13 devbox sshd[75119]: Accepted publickey for sam from 192.168.1.24 port 11685 ssh2: ED25519 SHA256:fZnybdWCLyv+o3zRAqdBJO1zmkAi8AifW4eqiATzxtf
+Dec 13 08:44:13 devbox sshd[75119]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 13 08:44:13 devbox systemd-logind[712]: New session 333 of user sam.
+Dec 13 08:47:54 devbox sshd[75011]: Accepted password for sam from 192.168.1.24 port 8611 ssh2
+Dec 13 08:47:54 devbox sshd[75011]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 13 08:47:54 devbox systemd-logind[712]: New session 818 of user sam.
+Dec 13 08:51:47 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/docker compose pull
+Dec 13 08:57:19 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec 13 09:04:13 devbox sshd[75119]: Received disconnect from 192.168.1.24 port 11685:11: disconnected by user
+Dec 13 09:04:13 devbox sshd[75119]: Disconnected from user sam 192.168.1.24 port 11685
+Dec 13 09:04:13 devbox sshd[75119]: pam_unix(sshd:session): session closed for user sam
+Dec 13 09:39:54 devbox sshd[75011]: Received disconnect from 192.168.1.24 port 8611:11: disconnected by user
+Dec 13 09:39:54 devbox sshd[75011]: Disconnected from user sam 192.168.1.24 port 8611
+Dec 13 09:39:54 devbox sshd[75011]: pam_unix(sshd:session): session closed for user sam
+Dec 13 10:27:15 devbox sshd[74937]: Accepted publickey for sam from 192.168.1.10 port 4720 ssh2: ED25519 SHA256:PwsQnMfsdx+iNjxZ885Wn1ikuBb4pFjCxFzDpmfeci6
+Dec 13 10:27:15 devbox sshd[74937]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 13 10:27:15 devbox systemd-logind[712]: New session 648 of user sam.
+Dec 13 10:32:59 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 13 10:50:15 devbox sshd[74937]: Received disconnect from 192.168.1.10 port 4720:11: disconnected by user
+Dec 13 10:50:15 devbox sshd[74937]: Disconnected from user sam 192.168.1.10 port 4720
+Dec 13 10:50:15 devbox sshd[74937]: pam_unix(sshd:session): session closed for user sam
+Dec 13 11:15:37 devbox sshd[75072]: Accepted publickey for sam from 192.168.1.10 port 14715 ssh2: ED25519 SHA256:ybi26AvCrLjwxyQk6Ynx5sx9P+BEBqRiCz6oOQBzFCa
+Dec 13 11:15:37 devbox sshd[75072]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 13 11:15:37 devbox systemd-logind[712]: New session 266 of user sam.
+Dec 13 12:25:37 devbox sshd[75072]: Received disconnect from 192.168.1.10 port 14715:11: disconnected by user
+Dec 13 12:25:37 devbox sshd[75072]: Disconnected from user sam 192.168.1.10 port 14715
+Dec 13 12:25:37 devbox sshd[75072]: pam_unix(sshd:session): session closed for user sam
+Dec 13 12:48:40 devbox sshd[75044]: Accepted publickey for sam from 100.101.7.9 port 20711 ssh2: ED25519 SHA256:zNj1trkYBDIOmSFXYQd2MgThfznQyyd1I81XuYpYtSY
+Dec 13 12:48:40 devbox sshd[75044]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 13 12:48:40 devbox systemd-logind[712]: New session 152 of user sam.
+Dec 13 12:58:24 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/htop
+Dec 13 14:18:40 devbox sshd[75044]: Received disconnect from 100.101.7.9 port 20711:11: disconnected by user
+Dec 13 14:18:40 devbox sshd[75044]: Disconnected from user sam 100.101.7.9 port 20711
+Dec 13 14:18:40 devbox sshd[75044]: pam_unix(sshd:session): session closed for user sam
+Dec 13 15:48:26 devbox sshd[74963]: Accepted publickey for sam from 192.168.1.24 port 1482 ssh2: ED25519 SHA256:fyR4t+eokcMiM8ZajuWpRkoQoUbRn0w9mEhmE+B3ToM
+Dec 13 15:48:26 devbox sshd[74963]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 13 15:48:26 devbox systemd-logind[712]: New session 517 of user sam.
+Dec 13 16:08:26 devbox sshd[74963]: Received disconnect from 192.168.1.24 port 1482:11: disconnected by user
+Dec 13 16:08:26 devbox sshd[74963]: Disconnected from user sam 192.168.1.24 port 1482
+Dec 13 16:08:26 devbox sshd[74963]: pam_unix(sshd:session): session closed for user sam
+Dec 13 21:39:41 devbox sshd[75055]: Accepted password for sam from 192.168.1.24 port 61182 ssh2
+Dec 13 21:39:41 devbox sshd[75055]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 13 21:39:41 devbox systemd-logind[712]: New session 488 of user sam.
+Dec 13 22:16:11 devbox sshd[74991]: Accepted password for sam from 192.168.1.10 port 43324 ssh2
+Dec 13 22:16:11 devbox sshd[74991]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 13 22:16:11 devbox systemd-logind[712]: New session 461 of user sam.
+Dec 13 22:17:39 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec 13 22:17:41 devbox sshd[75055]: Received disconnect from 192.168.1.24 port 61182:11: disconnected by user
+Dec 13 22:17:41 devbox sshd[75055]: Disconnected from user sam 192.168.1.24 port 61182
+Dec 13 22:17:41 devbox sshd[75055]: pam_unix(sshd:session): session closed for user sam
+Dec 13 22:30:11 devbox sshd[74991]: Received disconnect from 192.168.1.10 port 43324:11: disconnected by user
+Dec 13 22:30:11 devbox sshd[74991]: Disconnected from user sam 192.168.1.10 port 43324
+Dec 13 22:30:11 devbox sshd[74991]: pam_unix(sshd:session): session closed for user sam
+Dec 13 23:10:51 devbox sshd[75049]: Accepted publickey for sam from 192.168.1.24 port 34790 ssh2: ED25519 SHA256:mxB50hl7iV33RNyqhZbvSCil5Od7WWZboTW6O9hv3DJ
+Dec 13 23:10:51 devbox sshd[75049]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 13 23:10:51 devbox systemd-logind[712]: New session 458 of user sam.
+Dec 13 23:37:10 devbox sshd[75102]: Accepted publickey for sam from 100.101.7.9 port 34169 ssh2: ED25519 SHA256:aBuxjiOLARalP6lHyfsrL+Z2e8wJMwywVVZ5smAoaEB
+Dec 13 23:37:10 devbox sshd[75102]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 13 23:37:10 devbox systemd-logind[712]: New session 226 of user sam.
+Dec 13 23:57:51 devbox sshd[75049]: Received disconnect from 192.168.1.24 port 34790:11: disconnected by user
+Dec 13 23:57:51 devbox sshd[75049]: Disconnected from user sam 192.168.1.24 port 34790
+Dec 13 23:57:51 devbox sshd[75049]: pam_unix(sshd:session): session closed for user sam
+Dec 14 00:17:02 devbox CRON[75365]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 00:56:10 devbox sshd[75102]: Received disconnect from 100.101.7.9 port 34169:11: disconnected by user
+Dec 14 00:56:10 devbox sshd[75102]: Disconnected from user sam 100.101.7.9 port 34169
+Dec 14 00:56:10 devbox sshd[75102]: pam_unix(sshd:session): session closed for user sam
+Dec 14 09:08:07 devbox sshd[75335]: Accepted publickey for sam from 100.101.7.9 port 11041 ssh2: ED25519 SHA256:uBFF5veJheVXATxnrlYad6DOJ4rcqueBdQp55XmYIY2
+Dec 14 09:08:07 devbox sshd[75335]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 14 09:08:07 devbox systemd-logind[712]: New session 248 of user sam.
+Dec 14 09:16:38 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/journalctl -f
+Dec 14 09:49:00 devbox sshd[75223]: Accepted publickey for sam from 100.101.7.9 port 58806 ssh2: ED25519 SHA256:oPAoddeAyHu0tlX1zqQ/LsKiOfibsWBPFwXZo/xBNnV
+Dec 14 09:49:00 devbox sshd[75223]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 14 09:49:00 devbox systemd-logind[712]: New session 587 of user sam.
+Dec 14 09:54:45 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/docker compose pull
+Dec 14 10:06:00 devbox sshd[75223]: Received disconnect from 100.101.7.9 port 58806:11: disconnected by user
+Dec 14 10:06:00 devbox sshd[75223]: Disconnected from user sam 100.101.7.9 port 58806
+Dec 14 10:06:00 devbox sshd[75223]: pam_unix(sshd:session): session closed for user sam
+Dec 14 10:12:07 devbox sshd[75335]: Received disconnect from 100.101.7.9 port 11041:11: disconnected by user
+Dec 14 10:12:07 devbox sshd[75335]: Disconnected from user sam 100.101.7.9 port 11041
+Dec 14 10:12:07 devbox sshd[75335]: pam_unix(sshd:session): session closed for user sam
+Dec 14 10:18:50 devbox sshd[75310]: Accepted publickey for sam from 100.101.7.9 port 34813 ssh2: ED25519 SHA256:o4oo60OHP+4D1y87kVp9fv1smhvo/ghEdEJV57TrsFM
+Dec 14 10:18:50 devbox sshd[75310]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 14 10:18:50 devbox systemd-logind[712]: New session 520 of user sam.
+Dec 14 10:22:02 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/htop
+Dec 14 11:39:50 devbox sshd[75310]: Received disconnect from 100.101.7.9 port 34813:11: disconnected by user
+Dec 14 11:39:50 devbox sshd[75310]: Disconnected from user sam 100.101.7.9 port 34813
+Dec 14 11:39:50 devbox sshd[75310]: pam_unix(sshd:session): session closed for user sam
+Dec 14 12:26:43 devbox sshd[75299]: Accepted password for sam from 192.168.1.24 port 38175 ssh2
+Dec 14 12:26:44 devbox sshd[75299]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 14 12:26:44 devbox systemd-logind[712]: New session 202 of user sam.
+Dec 14 12:31:21 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/docker compose pull
+Dec 14 13:37:43 devbox sshd[75299]: Received disconnect from 192.168.1.24 port 38175:11: disconnected by user
+Dec 14 13:37:43 devbox sshd[75299]: Disconnected from user sam 192.168.1.24 port 38175
+Dec 14 13:37:43 devbox sshd[75299]: pam_unix(sshd:session): session closed for user sam
+Dec 14 15:49:10 devbox sshd[75280]: Accepted publickey for sam from 100.101.7.9 port 54301 ssh2: ED25519 SHA256:KecpKpFkPKSM/8IFYQmu8BxEbQpsuZUofqo+QL9RFFg
+Dec 14 15:49:10 devbox sshd[75280]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 14 15:49:10 devbox systemd-logind[712]: New session 550 of user sam.
+Dec 14 15:56:41 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec 14 16:29:10 devbox sshd[75280]: Received disconnect from 100.101.7.9 port 54301:11: disconnected by user
+Dec 14 16:29:10 devbox sshd[75280]: Disconnected from user sam 100.101.7.9 port 54301
+Dec 14 16:29:10 devbox sshd[75280]: pam_unix(sshd:session): session closed for user sam
+Dec 14 16:38:43 devbox sshd[75257]: Accepted publickey for sam from 192.168.1.24 port 6589 ssh2: ED25519 SHA256:YRnDoaYu6xDb/ZiUdKWEx8Ts6FoS4Hk8IoFwy6rQZ8O
+Dec 14 16:38:43 devbox sshd[75257]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 14 16:38:43 devbox systemd-logind[712]: New session 276 of user sam.
+Dec 14 16:43:44 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec 14 16:57:43 devbox sshd[75257]: Received disconnect from 192.168.1.24 port 6589:11: disconnected by user
+Dec 14 16:57:43 devbox sshd[75257]: Disconnected from user sam 192.168.1.24 port 6589
+Dec 14 16:57:43 devbox sshd[75257]: pam_unix(sshd:session): session closed for user sam
+Dec 14 18:11:11 devbox sshd[75330]: Accepted publickey for sam from 100.101.7.9 port 64128 ssh2: ED25519 SHA256:ShcRocQldD5aRuN28TUI4xO4v926V7aDLC/cMBlFohF
+Dec 14 18:11:11 devbox sshd[75330]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 14 18:11:11 devbox systemd-logind[712]: New session 118 of user sam.
+Dec 14 18:21:11 devbox sshd[75330]: Received disconnect from 100.101.7.9 port 64128:11: disconnected by user
+Dec 14 18:21:11 devbox sshd[75330]: Disconnected from user sam 100.101.7.9 port 64128
+Dec 14 18:21:11 devbox sshd[75330]: pam_unix(sshd:session): session closed for user sam
+Dec 14 19:20:23 devbox sshd[75189]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.51  user=sam
+Dec 14 19:20:25 devbox sshd[75189]: Failed password for sam from 192.168.1.51 port 63581 ssh2
+Dec 14 19:20:25 devbox sshd[75189]: Received disconnect from 192.168.1.51 port 63581:11: Bye Bye [preauth]
+Dec 14 19:20:25 devbox sshd[75189]: Disconnected from authenticating user sam 192.168.1.51 port 63581 [preauth]
+Dec 14 20:57:12 devbox sshd[75207]: Accepted publickey for sam from 192.168.1.24 port 45108 ssh2: ED25519 SHA256:sl9jkA75o06+DNT6EiiSIAAso7e5S2g6Ax12PnafVnD
+Dec 14 20:57:12 devbox sshd[75207]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 14 20:57:12 devbox systemd-logind[712]: New session 634 of user sam.
+Dec 14 21:13:12 devbox sshd[75207]: Received disconnect from 192.168.1.24 port 45108:11: disconnected by user
+Dec 14 21:13:12 devbox sshd[75207]: Disconnected from user sam 192.168.1.24 port 45108
+Dec 14 21:13:12 devbox sshd[75207]: pam_unix(sshd:session): session closed for user sam
+Dec 14 22:56:03 devbox sshd[75242]: Accepted publickey for sam from 100.101.7.9 port 56297 ssh2: ED25519 SHA256:E+T4vYrSU1Q5TDQbMiJy3jgAb3dWfHS56AnUwruOZo1
+Dec 14 22:56:04 devbox sshd[75242]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 14 22:56:04 devbox systemd-logind[712]: New session 782 of user sam.
+Dec 15 00:05:03 devbox sshd[75242]: Received disconnect from 100.101.7.9 port 56297:11: disconnected by user
+Dec 15 00:05:03 devbox sshd[75242]: Disconnected from user sam 100.101.7.9 port 56297
+Dec 15 00:05:03 devbox sshd[75242]: pam_unix(sshd:session): session closed for user sam
+Dec 15 00:17:01 devbox CRON[75648]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 04:28:44 devbox sshd[75399]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.51  user=sam
+Dec 15 04:28:45 devbox sshd[75399]: Failed password for sam from 192.168.1.51 port 3116 ssh2
+Dec 15 04:28:45 devbox sshd[75399]: Received disconnect from 192.168.1.51 port 3116:11: Bye Bye [preauth]
+Dec 15 04:28:45 devbox sshd[75399]: Disconnected from authenticating user sam 192.168.1.51 port 3116 [preauth]
+Dec 15 09:46:44 devbox sshd[75480]: Accepted publickey for sam from 192.168.1.10 port 2137 ssh2: ED25519 SHA256:rLw22xZrlB7VR8NSFarAt1XjMZvIQNlJh3anNVPGynS
+Dec 15 09:46:44 devbox sshd[75480]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 15 09:46:44 devbox systemd-logind[712]: New session 359 of user sam.
+Dec 15 09:48:00 devbox sshd[75547]: Accepted publickey for sam from 192.168.1.10 port 59885 ssh2: ED25519 SHA256:pG44mpTFKnD3ZOwz/5vSbTjfQteF3Q0d7wHVjImeqtJ
+Dec 15 09:48:00 devbox sshd[75547]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 15 09:48:00 devbox systemd-logind[712]: New session 463 of user sam.
+Dec 15 10:27:00 devbox sshd[75547]: Received disconnect from 192.168.1.10 port 59885:11: disconnected by user
+Dec 15 10:27:00 devbox sshd[75547]: Disconnected from user sam 192.168.1.10 port 59885
+Dec 15 10:27:00 devbox sshd[75547]: pam_unix(sshd:session): session closed for user sam
+Dec 15 10:29:44 devbox sshd[75480]: Received disconnect from 192.168.1.10 port 2137:11: disconnected by user
+Dec 15 10:29:44 devbox sshd[75480]: Disconnected from user sam 192.168.1.10 port 2137
+Dec 15 10:29:44 devbox sshd[75480]: pam_unix(sshd:session): session closed for user sam
+Dec 15 11:00:50 devbox sshd[75615]: Accepted password for sam from 192.168.1.24 port 40854 ssh2
+Dec 15 11:00:51 devbox sshd[75615]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 15 11:00:51 devbox systemd-logind[712]: New session 555 of user sam.
+Dec 15 11:37:50 devbox sshd[75615]: Received disconnect from 192.168.1.24 port 40854:11: disconnected by user
+Dec 15 11:37:50 devbox sshd[75615]: Disconnected from user sam 192.168.1.24 port 40854
+Dec 15 11:37:50 devbox sshd[75615]: pam_unix(sshd:session): session closed for user sam
+Dec 15 13:27:35 devbox sshd[75448]: Accepted publickey for sam from 192.168.1.10 port 12235 ssh2: ED25519 SHA256:X9tomTIZ86myCbOWkYNLF8IPeSB3KK92nQT8rzTl04Z
+Dec 15 13:27:35 devbox sshd[75448]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 15 13:27:35 devbox systemd-logind[712]: New session 793 of user sam.
+Dec 15 13:30:55 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/htop
+Dec 15 14:09:51 devbox sshd[75432]: Accepted publickey for sam from 100.101.7.9 port 2476 ssh2: ED25519 SHA256:Ac7NADxeQNDGpr1Olqkrce6ni8W0+uEZIk98UBqaqhH
+Dec 15 14:09:51 devbox sshd[75432]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 15 14:09:51 devbox systemd-logind[712]: New session 738 of user sam.
+Dec 15 14:35:17 devbox sshd[75626]: Accepted publickey for sam from 192.168.1.10 port 56266 ssh2: ED25519 SHA256:Ff4VLBIe9JSSYdpHtg26AAwvbXmQloC5TnVbLJ99CwE
+Dec 15 14:35:17 devbox sshd[75626]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 15 14:35:17 devbox systemd-logind[712]: New session 580 of user sam.
+Dec 15 14:40:35 devbox sshd[75448]: Received disconnect from 192.168.1.10 port 12235:11: disconnected by user
+Dec 15 14:40:35 devbox sshd[75448]: Disconnected from user sam 192.168.1.10 port 12235
+Dec 15 14:40:35 devbox sshd[75448]: pam_unix(sshd:session): session closed for user sam
+Dec 15 14:43:51 devbox sshd[75432]: Received disconnect from 100.101.7.9 port 2476:11: disconnected by user
+Dec 15 14:43:51 devbox sshd[75432]: Disconnected from user sam 100.101.7.9 port 2476
+Dec 15 14:43:51 devbox sshd[75432]: pam_unix(sshd:session): session closed for user sam
+Dec 15 15:33:40 devbox sshd[75580]: Accepted password for sam from 192.168.1.10 port 62735 ssh2
+Dec 15 15:33:40 devbox sshd[75580]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 15 15:33:40 devbox systemd-logind[712]: New session 874 of user sam.
+Dec 15 15:37:05 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec 15 15:44:17 devbox sshd[75626]: Received disconnect from 192.168.1.10 port 56266:11: disconnected by user
+Dec 15 15:44:17 devbox sshd[75626]: Disconnected from user sam 192.168.1.10 port 56266
+Dec 15 15:44:17 devbox sshd[75626]: pam_unix(sshd:session): session closed for user sam
+Dec 15 16:00:00 devbox sshd[75446]: Accepted publickey for sam from 192.168.1.10 port 58339 ssh2: ED25519 SHA256:FtQBVSkMzuByz3waiGT/ltASR0aeaWYeXlTdSIz6VlQ
+Dec 15 16:00:00 devbox sshd[75446]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 15 16:00:00 devbox systemd-logind[712]: New session 660 of user sam.
+Dec 15 16:58:40 devbox sshd[75580]: Received disconnect from 192.168.1.10 port 62735:11: disconnected by user
+Dec 15 16:58:40 devbox sshd[75580]: Disconnected from user sam 192.168.1.10 port 62735
+Dec 15 16:58:40 devbox sshd[75580]: pam_unix(sshd:session): session closed for user sam
+Dec 15 17:08:24 devbox sshd[75548]: Accepted publickey for sam from 192.168.1.24 port 57865 ssh2: ED25519 SHA256:67Kl4eL6YnZ/HbEwCvquJKiSdhJ2IP3roIHBtUxMSBF
+Dec 15 17:08:24 devbox sshd[75548]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 15 17:08:24 devbox systemd-logind[712]: New session 685 of user sam.
+Dec 15 17:25:00 devbox sshd[75446]: Received disconnect from 192.168.1.10 port 58339:11: disconnected by user
+Dec 15 17:25:00 devbox sshd[75446]: Disconnected from user sam 192.168.1.10 port 58339
+Dec 15 17:25:00 devbox sshd[75446]: pam_unix(sshd:session): session closed for user sam
+Dec 15 18:30:24 devbox sshd[75548]: Received disconnect from 192.168.1.24 port 57865:11: disconnected by user
+Dec 15 18:30:24 devbox sshd[75548]: Disconnected from user sam 192.168.1.24 port 57865
+Dec 15 18:30:24 devbox sshd[75548]: pam_unix(sshd:session): session closed for user sam
+Dec 15 21:32:16 devbox sshd[75643]: Accepted publickey for sam from 100.101.7.9 port 60645 ssh2: ED25519 SHA256:3vhCAZdmtadvBXab2AmI6LmslUF76E4+JCzn8VZGzt/
+Dec 15 21:32:16 devbox sshd[75643]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 15 21:32:16 devbox systemd-logind[712]: New session 87 of user sam.
+Dec 15 21:36:24 devbox sshd[75500]: Accepted publickey for sam from 192.168.1.10 port 22566 ssh2: ED25519 SHA256:Z5UrOQcx3jKDAndqrwitBwUHUbXgEYOAXfUVh9esUk3
+Dec 15 21:36:24 devbox sshd[75500]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 15 21:36:24 devbox systemd-logind[712]: New session 500 of user sam.
+Dec 15 21:43:40 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec 15 21:47:42 devbox sshd[75537]: Accepted publickey for sam from 100.101.7.9 port 40522 ssh2: ED25519 SHA256:OfsJuViWaxVA9e/9EjNfhEzygN0bDuUVo6HpKVzWNtv
+Dec 15 21:47:42 devbox sshd[75537]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 15 21:47:42 devbox systemd-logind[712]: New session 363 of user sam.
+Dec 15 21:49:16 devbox sshd[75643]: Received disconnect from 100.101.7.9 port 60645:11: disconnected by user
+Dec 15 21:49:16 devbox sshd[75643]: Disconnected from user sam 100.101.7.9 port 60645
+Dec 15 21:49:16 devbox sshd[75643]: pam_unix(sshd:session): session closed for user sam
+Dec 15 21:53:00 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 15 21:56:24 devbox sshd[75500]: Received disconnect from 192.168.1.10 port 22566:11: disconnected by user
+Dec 15 21:56:24 devbox sshd[75500]: Disconnected from user sam 192.168.1.10 port 22566
+Dec 15 21:56:24 devbox sshd[75500]: pam_unix(sshd:session): session closed for user sam
+Dec 15 23:02:42 devbox sshd[75537]: Received disconnect from 100.101.7.9 port 40522:11: disconnected by user
+Dec 15 23:02:42 devbox sshd[75537]: Disconnected from user sam 100.101.7.9 port 40522
+Dec 15 23:02:42 devbox sshd[75537]: pam_unix(sshd:session): session closed for user sam
+Dec 16 00:17:01 devbox CRON[75804]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 16 09:21:39 devbox sshd[75654]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.1.51  user=sam
+Dec 16 09:21:42 devbox sshd[75654]: Failed password for sam from 192.168.1.51 port 57496 ssh2
+Dec 16 09:21:42 devbox sshd[75654]: Received disconnect from 192.168.1.51 port 57496:11: Bye Bye [preauth]
+Dec 16 09:21:42 devbox sshd[75654]: Disconnected from authenticating user sam 192.168.1.51 port 57496 [preauth]
+Dec 16 10:52:41 devbox sshd[75788]: Accepted publickey for sam from 100.101.7.9 port 26209 ssh2: ED25519 SHA256:IRXUXy1+d+n7HUpyEDQWWs9pC0i4HdNTjl9/pu309WF
+Dec 16 10:52:41 devbox sshd[75788]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 16 10:52:41 devbox systemd-logind[712]: New session 82 of user sam.
+Dec 16 11:09:41 devbox sshd[75788]: Received disconnect from 100.101.7.9 port 26209:11: disconnected by user
+Dec 16 11:09:41 devbox sshd[75788]: Disconnected from user sam 100.101.7.9 port 26209
+Dec 16 11:09:41 devbox sshd[75788]: pam_unix(sshd:session): session closed for user sam
+Dec 16 13:41:36 devbox sshd[75696]: Accepted publickey for sam from 100.101.7.9 port 40485 ssh2: ED25519 SHA256:6hhVJH5xD+WKYvdWKDvRsmSsWb7XrHn/cqlt1EWwEXx
+Dec 16 13:41:36 devbox sshd[75696]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 16 13:41:36 devbox systemd-logind[712]: New session 413 of user sam.
+Dec 16 14:21:36 devbox sshd[75696]: Received disconnect from 100.101.7.9 port 40485:11: disconnected by user
+Dec 16 14:21:36 devbox sshd[75696]: Disconnected from user sam 100.101.7.9 port 40485
+Dec 16 14:21:36 devbox sshd[75696]: pam_unix(sshd:session): session closed for user sam
+Dec 16 17:33:46 devbox sshd[75667]: Accepted publickey for sam from 192.168.1.24 port 25304 ssh2: ED25519 SHA256:XeR5bbH9D/HJsAYQTxEU0h/XedQE27EDvDeINquxqXK
+Dec 16 17:33:46 devbox sshd[75667]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 16 17:33:46 devbox systemd-logind[712]: New session 191 of user sam.
+Dec 16 17:37:55 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec 16 17:39:11 devbox sshd[75720]: Accepted publickey for sam from 192.168.1.24 port 32506 ssh2: ED25519 SHA256:xBRYHTQ7/c55V7wHiB2Wbm/sERXqVMBK6YlhWOyYwcS
+Dec 16 17:39:11 devbox sshd[75720]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 16 17:39:11 devbox systemd-logind[712]: New session 302 of user sam.
+Dec 16 17:39:15 devbox sshd[75759]: Accepted publickey for sam from 192.168.1.10 port 44471 ssh2: ED25519 SHA256:YGiRgYi/qcZkwUKdaS8iLYWKtwRDc4KJFas2mRTZGZG
+Dec 16 17:39:15 devbox sshd[75759]: pam_unix(sshd:session): session opened for user sam(uid=1000) by (uid=0)
+Dec 16 17:39:15 devbox systemd-logind[712]: New session 760 of user sam.
+Dec 16 17:40:22 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/docker compose pull
+Dec 16 17:44:13 devbox sudo: sam : TTY=pts/0 ; PWD=/home/sam ; USER=root ; COMMAND=/usr/bin/journalctl -f
+Dec 16 18:11:46 devbox sshd[75667]: Received disconnect from 192.168.1.24 port 25304:11: disconnected by user
+Dec 16 18:11:46 devbox sshd[75667]: Disconnected from user sam 192.168.1.24 port 25304
+Dec 16 18:11:46 devbox sshd[75667]: pam_unix(sshd:session): session closed for user sam
+Dec 16 18:25:15 devbox sshd[75759]: Received disconnect from 192.168.1.10 port 44471:11: disconnected by user
+Dec 16 18:25:15 devbox sshd[75759]: Disconnected from user sam 192.168.1.10 port 44471
+Dec 16 18:25:15 devbox sshd[75759]: pam_unix(sshd:session): session closed for user sam
+Dec 16 18:55:11 devbox sshd[75720]: Received disconnect from 192.168.1.24 port 32506:11: disconnected by user
+Dec 16 18:55:11 devbox sshd[75720]: Disconnected from user sam 192.168.1.24 port 32506
+Dec 16 18:55:11 devbox sshd[75720]: pam_unix(sshd:session): session closed for user sam

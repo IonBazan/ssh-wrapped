@@ -1,0 +1,43 @@
+{
+  "name": "ssh-wrapped",
+  "version": "1.0.0",
+  "description": "Your year of failed SSH logins, wrapped. Turns sshd logs into a shareable story-style HTML page.",
+  "type": "module",
+  "bin": {
+    "ssh-wrapped": "bin/ssh-wrapped.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "assets"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "demo": "node bin/ssh-wrapped.js --demo homelab --open",
+    "examples": "node scripts/build-examples.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "ssh",
+    "sshd",
+    "wrapped",
+    "fail2ban",
+    "selfhosted",
+    "homelab",
+    "security",
+    "logs"
+  ],
+  "author": "Ion Bazan <ion.bazan@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IonBazan/ssh-wrapped.git"
+  },
+  "dependencies": {
+    "@ip-location-db/dbip-asn-mmdb": "^2.3.2026060407",
+    "@ip-location-db/dbip-country-mmdb": "^2.3.2026060120",
+    "mmdb-lib": "^3.0.5"
+  }
+}

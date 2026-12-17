@@ -1,0 +1,600 @@
+Dec  1 00:17:02 bastion CRON[114402]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  1 01:13:25 bastion sshd[114276]: error: kex_exchange_identification: Connection closed by remote host
+Dec  1 01:13:25 bastion sshd[114276]: Connection closed by 1.94.28.59 port 58702
+Dec  1 03:08:33 bastion sshd[114241]: Did not receive identification string from 38.54.0.80 port 8015
+Dec  1 04:11:17 bastion sshd[114274]: error: kex_exchange_identification: Connection closed by remote host
+Dec  1 04:11:17 bastion sshd[114274]: Connection closed by 27.0.211.89 port 61833
+Dec  1 09:00:11 bastion sshd[114327]: error: kex_exchange_identification: Connection closed by remote host
+Dec  1 09:00:11 bastion sshd[114327]: Connection closed by 2.57.120.39 port 10126
+Dec  1 13:58:21 bastion sshd[114197]: Connection closed by authenticating user root 51.15.184.114 port 42800 [preauth]
+Dec  1 14:35:20 bastion sshd[114212]: Did not receive identification string from 5.101.108.176 port 26089
+Dec  1 17:09:03 bastion sshd[114343]: Accepted publickey for kim from 198.51.100.7 port 34965 ssh2: ED25519 SHA256:HZhGmUfEuHkfB8g6wVn6fxUryIN4sH63gzUbEYqRVjZ
+Dec  1 17:09:03 bastion sshd[114343]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  1 17:09:03 bastion systemd-logind[712]: New session 144 of user kim.
+Dec  1 17:12:49 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/docker compose pull
+Dec  1 18:24:48 bastion sshd[114358]: Accepted publickey for kim from 198.51.100.7 port 38896 ssh2: ED25519 SHA256:tI0ZGP1LIXJSO4a1kj5yp0OQ0J7QLswZsWEEjsKF6NV
+Dec  1 18:24:48 bastion sshd[114358]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  1 18:24:49 bastion systemd-logind[712]: New session 696 of user kim.
+Dec  1 18:31:03 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec  1 18:35:03 bastion sshd[114343]: Received disconnect from 198.51.100.7 port 34965:11: disconnected by user
+Dec  1 18:35:03 bastion sshd[114343]: Disconnected from user kim 198.51.100.7 port 34965
+Dec  1 18:35:03 bastion sshd[114343]: pam_unix(sshd:session): session closed for user kim
+Dec  1 19:31:48 bastion sshd[114358]: Received disconnect from 198.51.100.7 port 38896:11: disconnected by user
+Dec  1 19:31:48 bastion sshd[114358]: Disconnected from user kim 198.51.100.7 port 38896
+Dec  1 19:31:48 bastion sshd[114358]: pam_unix(sshd:session): session closed for user kim
+Dec  1 20:54:19 bastion sshd[114312]: Did not receive identification string from 45.146.131.152 port 24750
+Dec  1 23:38:32 bastion sshd[114384]: Accepted publickey for kim from 203.0.113.40 port 7683 ssh2: ED25519 SHA256:MTj04grJR9q8Od6HNUKX9OHju0YXj1Kvg6p/GGhmc8p
+Dec  1 23:38:32 bastion sshd[114384]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  1 23:38:32 bastion systemd-logind[712]: New session 608 of user kim.
+Dec  1 23:43:32 bastion sshd[114384]: Received disconnect from 203.0.113.40 port 7683:11: disconnected by user
+Dec  1 23:43:32 bastion sshd[114384]: Disconnected from user kim 203.0.113.40 port 7683
+Dec  1 23:43:32 bastion sshd[114384]: pam_unix(sshd:session): session closed for user kim
+Dec  2 00:17:02 bastion CRON[114701]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  2 00:39:07 bastion sshd[114626]: error: kex_exchange_identification: Connection closed by remote host
+Dec  2 00:39:07 bastion sshd[114626]: Connection closed by 1.12.13.33 port 40789
+Dec  2 01:14:50 bastion sshd[114513]: Did not receive identification string from 5.101.101.198 port 63610
+Dec  2 02:21:41 bastion sshd[114427]: Invalid user ubuntu from 51.15.184.97 port 14683
+Dec  2 02:21:42 bastion sshd[114427]: Connection closed by invalid user ubuntu 51.15.184.97 port 14683 [preauth]
+Dec  2 03:59:16 bastion sshd[114443]: Connection closed by authenticating user root 51.15.184.97 port 37162 [preauth]
+Dec  2 06:48:24 bastion sshd[114531]: Unable to negotiate with 177.74.108.232 port 31246: no matching key exchange method found. Their offer: diffie-hellman-group14-sha1,diffie-hellman-group-exchange-sha1,diffie-hellman-group1-sha1 [preauth]
+Dec  2 08:00:20 bastion sshd[114567]: error: kex_exchange_identification: Connection closed by remote host
+Dec  2 08:00:20 bastion sshd[114567]: Connection closed by 45.146.131.200 port 30007
+Dec  2 08:54:32 bastion sshd[114534]: error: kex_exchange_identification: Connection closed by remote host
+Dec  2 08:54:32 bastion sshd[114534]: Connection closed by 51.15.142.10 port 48636
+Dec  2 10:20:52 bastion sshd[114697]: Accepted publickey for kim from 198.51.100.7 port 46714 ssh2: ED25519 SHA256:7ohcgwEdBhKRwW6tvXEhj+39ulUz7Qvxw9U/D99SBWh
+Dec  2 10:20:52 bastion sshd[114697]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  2 10:20:52 bastion systemd-logind[712]: New session 395 of user kim.
+Dec  2 10:32:52 bastion sshd[114697]: Received disconnect from 198.51.100.7 port 46714:11: disconnected by user
+Dec  2 10:32:52 bastion sshd[114697]: Disconnected from user kim 198.51.100.7 port 46714
+Dec  2 10:32:52 bastion sshd[114697]: pam_unix(sshd:session): session closed for user kim
+Dec  2 12:07:38 bastion sshd[114502]: Invalid user www-data from 2.26.132.196 port 13345
+Dec  2 12:07:39 bastion sshd[114502]: Connection closed by invalid user www-data 2.26.132.196 port 13345 [preauth]
+Dec  2 12:15:24 bastion sshd[114616]: Did not receive identification string from 1.96.23.210 port 32085
+Dec  2 13:32:02 bastion sshd[114482]: Connection closed by authenticating user root 51.15.184.114 port 2263 [preauth]
+Dec  2 14:49:29 bastion sshd[114633]: Accepted publickey for kim from 198.51.100.7 port 8656 ssh2: ED25519 SHA256:cSwX5/Y7GnNG8SeXJVl7617/zmKcvRcsx6oOyc6mAiw
+Dec  2 14:49:29 bastion sshd[114633]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  2 14:49:29 bastion systemd-logind[712]: New session 316 of user kim.
+Dec  2 15:23:29 bastion sshd[114633]: Received disconnect from 198.51.100.7 port 8656:11: disconnected by user
+Dec  2 15:23:29 bastion sshd[114633]: Disconnected from user kim 198.51.100.7 port 8656
+Dec  2 15:23:29 bastion sshd[114633]: pam_unix(sshd:session): session closed for user kim
+Dec  2 18:50:27 bastion sshd[114525]: Did not receive identification string from 2.26.132.17 port 8278
+Dec  2 20:11:06 bastion sshd[114607]: error: kex_exchange_identification: Connection closed by remote host
+Dec  2 20:11:06 bastion sshd[114607]: Connection closed by 8.128.44.211 port 42099
+Dec  2 20:51:30 bastion sshd[114666]: Accepted publickey for kim from 198.51.100.7 port 28222 ssh2: ED25519 SHA256:Xsx0eJ+3Dz+H6biwWMCe1NlmZL6obx+ThwTrRgpE2rs
+Dec  2 20:51:30 bastion sshd[114666]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  2 20:51:30 bastion systemd-logind[712]: New session 219 of user kim.
+Dec  2 20:55:46 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  2 20:57:30 bastion sshd[114666]: Received disconnect from 198.51.100.7 port 28222:11: disconnected by user
+Dec  2 20:57:30 bastion sshd[114666]: Disconnected from user kim 198.51.100.7 port 28222
+Dec  2 20:57:30 bastion sshd[114666]: pam_unix(sshd:session): session closed for user kim
+Dec  3 00:17:00 bastion CRON[115119]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  3 00:52:53 bastion sshd[114942]: banner exchange: Connection from 31.57.185.160 port 44600: invalid format
+Dec  3 04:47:46 bastion sshd[114790]: error: kex_exchange_identification: Connection closed by remote host
+Dec  3 04:47:46 bastion sshd[114790]: Connection closed by 45.148.10.113 port 51236
+Dec  3 07:57:38 bastion sshd[114763]: Invalid user $(id) from 31.57.185.83 port 33996
+Dec  3 07:57:39 bastion sshd[114763]: Connection closed by invalid user $(id) 31.57.185.83 port 33996 [preauth]
+Dec  3 08:10:55 bastion sshd[115093]: Accepted publickey for kim from 198.51.100.7 port 40201 ssh2: ED25519 SHA256:COT2kYV98edVXTbStiL7j0UUcx7VtdhkQbZKxlmpzge
+Dec  3 08:10:55 bastion sshd[115093]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  3 08:10:56 bastion systemd-logind[712]: New session 657 of user kim.
+Dec  3 08:11:52 bastion sshd[115020]: Did not receive identification string from 45.148.10.88 port 37837
+Dec  3 08:14:55 bastion sshd[115093]: Received disconnect from 198.51.100.7 port 40201:11: disconnected by user
+Dec  3 08:14:55 bastion sshd[115093]: Disconnected from user kim 198.51.100.7 port 40201
+Dec  3 08:14:55 bastion sshd[115093]: pam_unix(sshd:session): session closed for user kim
+Dec  3 08:32:44 bastion sshd[114822]: banner exchange: Connection from 5.101.96.131 port 29933: invalid format
+Dec  3 09:25:25 bastion sshd[114831]: error: kex_exchange_identification: Connection closed by remote host
+Dec  3 09:25:25 bastion sshd[114831]: Connection closed by 31.57.185.68 port 12017
+Dec  3 09:55:26 bastion sshd[114954]: error: kex_exchange_identification: Connection closed by remote host
+Dec  3 09:55:26 bastion sshd[114954]: Connection closed by 1.119.179.122 port 38628
+Dec  3 11:01:36 bastion sshd[114922]: error: kex_exchange_identification: Connection closed by remote host
+Dec  3 11:01:36 bastion sshd[114922]: Connection closed by 1.12.7.196 port 22485
+Dec  3 11:02:28 bastion sshd[115045]: Accepted publickey for kim from 198.51.100.7 port 13984 ssh2: ED25519 SHA256:sgf8g/quz7WHRq6G0jyXecmW9kqPsiVv/1gZaErx4+X
+Dec  3 11:02:28 bastion sshd[115045]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  3 11:02:28 bastion systemd-logind[712]: New session 494 of user kim.
+Dec  3 11:10:28 bastion sshd[115045]: Received disconnect from 198.51.100.7 port 13984:11: disconnected by user
+Dec  3 11:10:28 bastion sshd[115045]: Disconnected from user kim 198.51.100.7 port 13984
+Dec  3 11:10:28 bastion sshd[115045]: pam_unix(sshd:session): session closed for user kim
+Dec  3 11:12:08 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/docker compose pull
+Dec  3 15:06:16 bastion sshd[114983]: error: kex_exchange_identification: Connection closed by remote host
+Dec  3 15:06:16 bastion sshd[114983]: Connection closed by 177.74.109.198 port 25077
+Dec  3 15:15:44 bastion sshd[114761]: Invalid user admin from 2.26.132.196 port 11240
+Dec  3 15:15:45 bastion sshd[114761]: Connection closed by invalid user admin 2.26.132.196 port 11240 [preauth]
+Dec  3 16:13:30 bastion sshd[114867]: error: kex_exchange_identification: Connection closed by remote host
+Dec  3 16:13:30 bastion sshd[114867]: Connection closed by 31.57.185.204 port 51667
+Dec  3 16:34:00 bastion sshd[115074]: Accepted publickey for kim from 203.0.113.40 port 49680 ssh2: ED25519 SHA256:YGdia6EtMsNcZhoapmt5dSvKNBbyPAM8Ymxa1fAfLtD
+Dec  3 16:34:00 bastion sshd[115074]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  3 16:34:00 bastion systemd-logind[712]: New session 218 of user kim.
+Dec  3 16:38:28 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/docker compose pull
+Dec  3 18:02:00 bastion sshd[115074]: Received disconnect from 203.0.113.40 port 49680:11: disconnected by user
+Dec  3 18:02:00 bastion sshd[115074]: Disconnected from user kim 203.0.113.40 port 49680
+Dec  3 18:02:00 bastion sshd[115074]: pam_unix(sshd:session): session closed for user kim
+Dec  3 18:56:51 bastion sshd[114727]: Connection closed by authenticating user root 51.15.184.97 port 18158 [preauth]
+Dec  3 22:11:03 bastion sshd[114895]: error: kex_exchange_identification: Connection closed by remote host
+Dec  3 22:11:03 bastion sshd[114895]: Connection closed by 23.183.83.249 port 22083
+Dec  4 00:17:01 bastion CRON[115423]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  4 06:45:26 bastion sshd[115277]: error: kex_exchange_identification: Connection closed by remote host
+Dec  4 06:45:26 bastion sshd[115277]: Connection closed by 1.12.15.137 port 29366
+Dec  4 06:57:42 bastion sshd[115346]: error: kex_exchange_identification: Connection closed by remote host
+Dec  4 06:57:42 bastion sshd[115346]: Connection closed by 51.15.87.144 port 54420
+Dec  4 07:35:03 bastion sshd[115189]: Invalid user  from 31.57.185.83 port 5029
+Dec  4 07:35:04 bastion sshd[115189]: Connection closed by invalid user  31.57.185.83 port 5029 [preauth]
+Dec  4 08:04:57 bastion sshd[115384]: Accepted publickey for kim from 203.0.113.40 port 33376 ssh2: ED25519 SHA256:fNzVDKlh98cboukOtP0pXTa4cj6JZqm1Fc2CMdLSeB/
+Dec  4 08:04:57 bastion sshd[115384]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  4 08:04:57 bastion systemd-logind[712]: New session 237 of user kim.
+Dec  4 08:15:57 bastion sshd[115384]: Received disconnect from 203.0.113.40 port 33376:11: disconnected by user
+Dec  4 08:15:57 bastion sshd[115384]: Disconnected from user kim 203.0.113.40 port 33376
+Dec  4 08:15:57 bastion sshd[115384]: pam_unix(sshd:session): session closed for user kim
+Dec  4 08:53:16 bastion sshd[115355]: Did not receive identification string from 8.208.6.152 port 55886
+Dec  4 10:03:54 bastion sshd[115131]: Connection closed by authenticating user root 51.15.184.114 port 34467 [preauth]
+Dec  4 10:35:20 bastion sshd[115169]: Invalid user test from 1.94.41.128 port 33278
+Dec  4 10:35:21 bastion sshd[115169]: Connection closed by invalid user test 1.94.41.128 port 33278 [preauth]
+Dec  4 11:44:57 bastion sshd[115204]: error: kex_exchange_identification: Connection closed by remote host
+Dec  4 11:44:57 bastion sshd[115204]: Connection closed by 31.57.185.159 port 43087
+Dec  4 12:16:22 bastion sshd[115375]: error: kex_exchange_identification: Connection closed by remote host
+Dec  4 12:16:22 bastion sshd[115375]: Connection closed by 31.57.185.107 port 63276
+Dec  4 12:49:48 bastion sshd[115409]: Accepted publickey for kim from 203.0.113.40 port 17794 ssh2: ED25519 SHA256:V+2UNEtxi4M3/o+JVDKG/L0sPMYVypThl7jz1P/pdWi
+Dec  4 12:49:48 bastion sshd[115409]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  4 12:49:48 bastion systemd-logind[712]: New session 829 of user kim.
+Dec  4 12:57:53 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/docker compose pull
+Dec  4 14:16:48 bastion sshd[115409]: Received disconnect from 203.0.113.40 port 17794:11: disconnected by user
+Dec  4 14:16:48 bastion sshd[115409]: Disconnected from user kim 203.0.113.40 port 17794
+Dec  4 14:16:48 bastion sshd[115409]: pam_unix(sshd:session): session closed for user kim
+Dec  4 15:03:24 bastion sshd[115242]: error: kex_exchange_identification: Connection closed by remote host
+Dec  4 15:03:24 bastion sshd[115242]: Connection closed by 51.15.9.144 port 21536
+Dec  4 16:25:30 bastion sshd[115307]: Did not receive identification string from 37.230.48.193 port 31253
+Dec  4 16:38:42 bastion sshd[115416]: Accepted publickey for kim from 198.51.100.7 port 49222 ssh2: ED25519 SHA256:7K2Ke3yLkEQRkzRlruSoW6KuLUceexZLi8OG2x53Ss4
+Dec  4 16:38:42 bastion sshd[115416]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  4 16:38:42 bastion systemd-logind[712]: New session 744 of user kim.
+Dec  4 16:45:57 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/journalctl -f
+Dec  4 17:28:42 bastion sshd[115416]: Received disconnect from 198.51.100.7 port 49222:11: disconnected by user
+Dec  4 17:28:42 bastion sshd[115416]: Disconnected from user kim 198.51.100.7 port 49222
+Dec  4 17:28:42 bastion sshd[115416]: pam_unix(sshd:session): session closed for user kim
+Dec  4 19:31:07 bastion sshd[115260]: Did not receive identification string from 5.101.107.111 port 11663
+Dec  4 20:34:03 bastion sshd[115274]: banner exchange: Connection from 23.183.81.44 port 64208: invalid format
+Dec  5 00:17:00 bastion CRON[115773]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 01:57:47 bastion sshd[115588]: error: kex_exchange_identification: Connection closed by remote host
+Dec  5 01:57:47 bastion sshd[115588]: Connection closed by 8.128.38.217 port 31525
+Dec  5 07:05:19 bastion sshd[115559]: Unable to negotiate with 37.230.48.172 port 31814: no matching key exchange method found. Their offer: diffie-hellman-group14-sha1,diffie-hellman-group-exchange-sha1,diffie-hellman-group1-sha1 [preauth]
+Dec  5 08:29:13 bastion sshd[115463]: Connection closed by authenticating user root 51.15.184.103 port 38813 [preauth]
+Dec  5 08:42:15 bastion sshd[115712]: Accepted publickey for kim from 198.51.100.7 port 27755 ssh2: ED25519 SHA256:DLCVHNwXOICC3AGhI336DCBoUIf7x4mD2DRRGGQ0Qq+
+Dec  5 08:42:15 bastion sshd[115712]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  5 08:42:15 bastion systemd-logind[712]: New session 319 of user kim.
+Dec  5 08:45:10 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/htop
+Dec  5 10:01:15 bastion sshd[115712]: Received disconnect from 198.51.100.7 port 27755:11: disconnected by user
+Dec  5 10:01:15 bastion sshd[115712]: Disconnected from user kim 198.51.100.7 port 27755
+Dec  5 10:01:15 bastion sshd[115712]: pam_unix(sshd:session): session closed for user kim
+Dec  5 12:04:43 bastion sshd[115667]: error: kex_exchange_identification: Connection closed by remote host
+Dec  5 12:04:43 bastion sshd[115667]: Connection closed by 14.160.212.155 port 9347
+Dec  5 12:22:37 bastion sshd[115733]: Accepted publickey for kim from 203.0.113.40 port 55562 ssh2: ED25519 SHA256:0inQUIudb3yn+4UyxukocycV0gY5jCBAxfy76jJm8wS
+Dec  5 12:22:37 bastion sshd[115733]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  5 12:22:37 bastion systemd-logind[712]: New session 691 of user kim.
+Dec  5 12:34:29 bastion sshd[115474]: Invalid user guest from 2.26.132.215 port 35184
+Dec  5 12:34:31 bastion sshd[115474]: Connection closed by invalid user guest 2.26.132.215 port 35184 [preauth]
+Dec  5 13:18:37 bastion sshd[115733]: Received disconnect from 203.0.113.40 port 55562:11: disconnected by user
+Dec  5 13:18:37 bastion sshd[115733]: Disconnected from user kim 203.0.113.40 port 55562
+Dec  5 13:18:37 bastion sshd[115733]: pam_unix(sshd:session): session closed for user kim
+Dec  5 13:41:21 bastion sshd[115540]: error: kex_exchange_identification: Connection closed by remote host
+Dec  5 13:41:21 bastion sshd[115540]: Connection closed by 1.119.178.106 port 14377
+Dec  5 14:28:24 bastion sshd[115513]: error: kex_exchange_identification: Connection closed by remote host
+Dec  5 14:28:24 bastion sshd[115513]: Connection closed by 27.0.209.89 port 17287
+Dec  5 14:48:47 bastion sshd[115619]: error: kex_exchange_identification: Connection closed by remote host
+Dec  5 14:48:47 bastion sshd[115619]: Connection closed by 8.128.46.227 port 61420
+Dec  5 16:31:08 bastion sshd[115657]: Did not receive identification string from 45.148.10.238 port 45274
+Dec  5 20:00:06 bastion sshd[115663]: banner exchange: Connection from 38.54.3.40 port 48937: invalid format
+Dec  5 22:16:29 bastion sshd[115699]: Accepted publickey for kim from 203.0.113.40 port 32851 ssh2: ED25519 SHA256:3D5wdDqWuglrEp1S8LpKZDhTl6U7XpUiFg+ngtLZU2s
+Dec  5 22:16:29 bastion sshd[115699]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  5 22:16:29 bastion systemd-logind[712]: New session 112 of user kim.
+Dec  5 23:41:29 bastion sshd[115699]: Received disconnect from 203.0.113.40 port 32851:11: disconnected by user
+Dec  5 23:41:29 bastion sshd[115699]: Disconnected from user kim 203.0.113.40 port 32851
+Dec  5 23:41:29 bastion sshd[115699]: pam_unix(sshd:session): session closed for user kim
+Dec  6 00:17:00 bastion CRON[115991]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  6 06:57:39 bastion sshd[115888]: error: kex_exchange_identification: Connection closed by remote host
+Dec  6 06:57:39 bastion sshd[115888]: Connection closed by 31.57.185.194 port 16554
+Dec  6 07:37:25 bastion sshd[115807]: Connection closed by authenticating user root 51.15.184.97 port 48046 [preauth]
+Dec  6 09:37:37 bastion sshd[115834]: error: kex_exchange_identification: Connection closed by remote host
+Dec  6 09:37:37 bastion sshd[115834]: Connection closed by 51.15.48.107 port 20746
+Dec  6 11:32:41 bastion sshd[115886]: banner exchange: Connection from 1.96.113.236 port 4071: invalid format
+Dec  6 12:42:14 bastion sshd[115928]: Accepted publickey for kim from 203.0.113.40 port 28759 ssh2: ED25519 SHA256:RJYxPHSxdUZbmyJNhmLln5vmNMh9wR03NxDDS3wktC8
+Dec  6 12:42:14 bastion sshd[115928]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  6 12:42:14 bastion systemd-logind[712]: New session 501 of user kim.
+Dec  6 12:45:07 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/docker compose pull
+Dec  6 13:06:14 bastion sshd[115928]: Received disconnect from 203.0.113.40 port 28759:11: disconnected by user
+Dec  6 13:06:14 bastion sshd[115928]: Disconnected from user kim 203.0.113.40 port 28759
+Dec  6 13:06:14 bastion sshd[115928]: pam_unix(sshd:session): session closed for user kim
+Dec  6 13:23:39 bastion sshd[115946]: Accepted publickey for kim from 203.0.113.40 port 65387 ssh2: ED25519 SHA256:JYUSC0Bk/QDiGiBIRzv6O4kWvcZ8eAb28+zVqlhZdpP
+Dec  6 13:23:39 bastion sshd[115946]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  6 13:23:39 bastion systemd-logind[712]: New session 211 of user kim.
+Dec  6 13:30:45 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  6 14:45:39 bastion sshd[115946]: Received disconnect from 203.0.113.40 port 65387:11: disconnected by user
+Dec  6 14:45:39 bastion sshd[115946]: Disconnected from user kim 203.0.113.40 port 65387
+Dec  6 14:45:39 bastion sshd[115946]: pam_unix(sshd:session): session closed for user kim
+Dec  6 16:01:08 bastion sshd[115984]: Accepted publickey for kim from 203.0.113.40 port 38260 ssh2: ED25519 SHA256:7SfWCEjwMpYxIlcacFdOUXvYZVOO7Mui+zNIWmzyHMy
+Dec  6 16:01:08 bastion sshd[115984]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  6 16:01:08 bastion systemd-logind[712]: New session 305 of user kim.
+Dec  6 16:15:29 bastion sshd[115968]: Accepted publickey for kim from 198.51.100.7 port 37553 ssh2: ED25519 SHA256:cw2akqvger00vOsAi29sMv+f/qzqnJhWlhlpZqEIUTO
+Dec  6 16:15:29 bastion sshd[115968]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  6 16:15:29 bastion systemd-logind[712]: New session 305 of user kim.
+Dec  6 16:29:29 bastion sshd[115968]: Received disconnect from 198.51.100.7 port 37553:11: disconnected by user
+Dec  6 16:29:29 bastion sshd[115968]: Disconnected from user kim 198.51.100.7 port 37553
+Dec  6 16:29:29 bastion sshd[115968]: pam_unix(sshd:session): session closed for user kim
+Dec  6 16:53:08 bastion sshd[115984]: Received disconnect from 203.0.113.40 port 38260:11: disconnected by user
+Dec  6 16:53:08 bastion sshd[115984]: Disconnected from user kim 203.0.113.40 port 38260
+Dec  6 16:53:08 bastion sshd[115984]: pam_unix(sshd:session): session closed for user kim
+Dec  6 18:36:16 bastion sshd[115869]: error: kex_exchange_identification: Connection closed by remote host
+Dec  6 18:36:16 bastion sshd[115869]: Connection closed by 2.57.120.121 port 5872
+Dec  6 21:51:58 bastion sshd[115832]: error: kex_exchange_identification: Connection closed by remote host
+Dec  6 21:51:58 bastion sshd[115832]: Connection closed by 2.58.83.31 port 61634
+Dec  7 00:17:01 bastion CRON[116279]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  7 00:45:52 bastion sshd[116160]: error: kex_exchange_identification: Connection closed by remote host
+Dec  7 00:45:52 bastion sshd[116160]: Connection closed by 8.208.21.193 port 55105
+Dec  7 07:06:56 bastion sshd[116032]: banner exchange: Connection from 1.96.13.142 port 22376: invalid format
+Dec  7 08:30:26 bastion sshd[116278]: Accepted publickey for kim from 198.51.100.7 port 21135 ssh2: ED25519 SHA256:Xil6J3NxhimwfDj/6OUPsnF2LkwRsS3WWaMfJx8Lf8B
+Dec  7 08:30:26 bastion sshd[116278]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  7 08:30:26 bastion systemd-logind[712]: New session 103 of user kim.
+Dec  7 09:16:06 bastion sshd[116016]: Did not receive identification string from 14.160.22.73 port 49353
+Dec  7 09:42:26 bastion sshd[116278]: Received disconnect from 198.51.100.7 port 21135:11: disconnected by user
+Dec  7 09:42:26 bastion sshd[116278]: Disconnected from user kim 198.51.100.7 port 21135
+Dec  7 09:42:26 bastion sshd[116278]: pam_unix(sshd:session): session closed for user kim
+Dec  7 12:42:51 bastion sshd[116224]: Accepted publickey for kim from 198.51.100.7 port 1944 ssh2: ED25519 SHA256:LtrU/lVmdpEmYWKyiiQOkgrwvqn7NVti2h8iKwbqOXa
+Dec  7 12:42:51 bastion sshd[116224]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  7 12:42:51 bastion systemd-logind[712]: New session 872 of user kim.
+Dec  7 13:54:26 bastion sshd[116263]: Accepted publickey for kim from 198.51.100.7 port 35863 ssh2: ED25519 SHA256:pIPmTfHB8R6OrRx9v4A3WnUbwoVHtwTOX4J2d1jyWBg
+Dec  7 13:54:26 bastion sshd[116263]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  7 13:54:26 bastion systemd-logind[712]: New session 665 of user kim.
+Dec  7 13:55:50 bastion sshd[116109]: error: kex_exchange_identification: Connection closed by remote host
+Dec  7 13:55:50 bastion sshd[116109]: Connection closed by 1.119.178.13 port 44999
+Dec  7 13:59:27 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  7 14:12:51 bastion sshd[116224]: Received disconnect from 198.51.100.7 port 1944:11: disconnected by user
+Dec  7 14:12:51 bastion sshd[116224]: Disconnected from user kim 198.51.100.7 port 1944
+Dec  7 14:12:51 bastion sshd[116224]: pam_unix(sshd:session): session closed for user kim
+Dec  7 14:52:26 bastion sshd[116263]: Received disconnect from 198.51.100.7 port 35863:11: disconnected by user
+Dec  7 14:52:26 bastion sshd[116263]: Disconnected from user kim 198.51.100.7 port 35863
+Dec  7 14:52:26 bastion sshd[116263]: pam_unix(sshd:session): session closed for user kim
+Dec  7 14:58:26 bastion sshd[116184]: Accepted publickey for kim from 203.0.113.40 port 35494 ssh2: ED25519 SHA256:UM6TXst/YVJDbyIooB+E+WQbh/wTxHtuqkTccTsA3t3
+Dec  7 14:58:26 bastion sshd[116184]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  7 14:58:26 bastion systemd-logind[712]: New session 379 of user kim.
+Dec  7 15:49:52 bastion sshd[116076]: banner exchange: Connection from 2.57.121.11 port 13155: invalid format
+Dec  7 16:09:26 bastion sshd[116184]: Received disconnect from 203.0.113.40 port 35494:11: disconnected by user
+Dec  7 16:09:26 bastion sshd[116184]: Disconnected from user kim 203.0.113.40 port 35494
+Dec  7 16:09:26 bastion sshd[116184]: pam_unix(sshd:session): session closed for user kim
+Dec  7 16:22:56 bastion sshd[116015]: Did not receive identification string from 8.208.17.194 port 20049
+Dec  7 17:39:23 bastion sshd[116001]: Invalid user ubuntu from 2.26.132.196 port 2558
+Dec  7 17:39:24 bastion sshd[116001]: Connection closed by invalid user ubuntu 2.26.132.196 port 2558 [preauth]
+Dec  7 19:20:43 bastion sshd[116051]: banner exchange: Connection from 27.0.206.172 port 61819: invalid format
+Dec  7 20:52:05 bastion sshd[116121]: Unable to negotiate with 8.128.43.216 port 25604: no matching key exchange method found. Their offer: diffie-hellman-group14-sha1,diffie-hellman-group-exchange-sha1,diffie-hellman-group1-sha1 [preauth]
+Dec  8 00:17:01 bastion CRON[116552]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 00:43:16 bastion sshd[116303]: Connection closed by authenticating user root 51.15.184.97 port 35364 [preauth]
+Dec  8 01:43:00 bastion sshd[116448]: banner exchange: Connection from 1.96.249.206 port 33168: invalid format
+Dec  8 09:25:28 bastion sshd[116367]: error: kex_exchange_identification: Connection closed by remote host
+Dec  8 09:25:28 bastion sshd[116367]: Connection closed by 1.119.178.44 port 18004
+Dec  8 09:41:05 bastion sshd[116398]: Did not receive identification string from 45.148.10.12 port 10459
+Dec  8 13:13:14 bastion sshd[116465]: Accepted publickey for kim from 203.0.113.40 port 62661 ssh2: ED25519 SHA256:pfxfylo+88BnFBfTElgle4QfclaPn79NHs7Rsf0B3K4
+Dec  8 13:13:14 bastion sshd[116465]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  8 13:13:14 bastion systemd-logind[712]: New session 359 of user kim.
+Dec  8 13:20:14 bastion sshd[116465]: Received disconnect from 203.0.113.40 port 62661:11: disconnected by user
+Dec  8 13:20:14 bastion sshd[116465]: Disconnected from user kim 203.0.113.40 port 62661
+Dec  8 13:20:14 bastion sshd[116465]: pam_unix(sshd:session): session closed for user kim
+Dec  8 15:08:46 bastion sshd[116497]: Accepted publickey for kim from 203.0.113.40 port 40662 ssh2: ED25519 SHA256:k9dbDt22h6+zUewI7mJCRE+yRJnefJBtuC20LJUeAOS
+Dec  8 15:08:46 bastion sshd[116497]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  8 15:08:46 bastion systemd-logind[712]: New session 256 of user kim.
+Dec  8 15:09:46 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/journalctl -f
+Dec  8 15:50:46 bastion sshd[116497]: Received disconnect from 203.0.113.40 port 40662:11: disconnected by user
+Dec  8 15:50:46 bastion sshd[116497]: Disconnected from user kim 203.0.113.40 port 40662
+Dec  8 15:50:46 bastion sshd[116497]: pam_unix(sshd:session): session closed for user kim
+Dec  8 16:09:41 bastion sshd[116320]: Unable to negotiate with 2.26.132.1 port 48716: no matching key exchange method found. Their offer: diffie-hellman-group14-sha1,diffie-hellman-group-exchange-sha1,diffie-hellman-group1-sha1 [preauth]
+Dec  8 19:59:08 bastion sshd[116426]: error: kex_exchange_identification: Connection closed by remote host
+Dec  8 19:59:08 bastion sshd[116426]: Connection closed by 31.57.185.215 port 14696
+Dec  8 22:14:53 bastion sshd[116347]: error: kex_exchange_identification: Connection closed by remote host
+Dec  8 22:14:53 bastion sshd[116347]: Connection closed by 14.160.107.225 port 10554
+Dec  8 23:27:24 bastion sshd[116532]: Accepted publickey for kim from 203.0.113.40 port 21530 ssh2: ED25519 SHA256:kOK3jGZFVvs3Fo1t7d4RDspABEBHbD81l0N4HT3m137
+Dec  8 23:27:24 bastion sshd[116532]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  8 23:27:24 bastion systemd-logind[712]: New session 857 of user kim.
+Dec  8 23:34:52 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  8 23:56:24 bastion sshd[116532]: Received disconnect from 203.0.113.40 port 21530:11: disconnected by user
+Dec  8 23:56:24 bastion sshd[116532]: Disconnected from user kim 203.0.113.40 port 21530
+Dec  8 23:56:24 bastion sshd[116532]: pam_unix(sshd:session): session closed for user kim
+Dec  8 23:59:27 bastion sshd[116477]: Accepted publickey for kim from 198.51.100.7 port 62921 ssh2: ED25519 SHA256:7eNdlduXg9l66WAIrZws2FQrZkR26r7gOSUfFpMeqxx
+Dec  8 23:59:27 bastion sshd[116477]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  8 23:59:27 bastion systemd-logind[712]: New session 718 of user kim.
+Dec  9 00:06:54 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  9 00:17:01 bastion CRON[116886]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  9 00:30:27 bastion sshd[116477]: Received disconnect from 198.51.100.7 port 62921:11: disconnected by user
+Dec  9 00:30:27 bastion sshd[116477]: Disconnected from user kim 198.51.100.7 port 62921
+Dec  9 00:30:27 bastion sshd[116477]: pam_unix(sshd:session): session closed for user kim
+Dec  9 05:43:46 bastion sshd[116586]: Invalid user test from 2.26.132.196 port 19921
+Dec  9 05:43:46 bastion sshd[116586]: Connection closed by invalid user test 2.26.132.196 port 19921 [preauth]
+Dec  9 08:15:25 bastion sshd[116772]: banner exchange: Connection from 1.12.5.195 port 61107: invalid format
+Dec  9 09:38:22 bastion sshd[116812]: Accepted publickey for kim from 203.0.113.40 port 6064 ssh2: ED25519 SHA256:/YVLHs0RyMQ2KdVEe9N1eSffL9EZrZBQEHyk09HEpRN
+Dec  9 09:38:22 bastion sshd[116812]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  9 09:38:22 bastion systemd-logind[712]: New session 28 of user kim.
+Dec  9 10:09:39 bastion sshd[116665]: banner exchange: Connection from 45.153.34.107 port 55017: invalid format
+Dec  9 10:52:22 bastion sshd[116812]: Received disconnect from 203.0.113.40 port 6064:11: disconnected by user
+Dec  9 10:52:22 bastion sshd[116812]: Disconnected from user kim 203.0.113.40 port 6064
+Dec  9 10:52:22 bastion sshd[116812]: pam_unix(sshd:session): session closed for user kim
+Dec  9 10:58:21 bastion sshd[116838]: Accepted publickey for kim from 198.51.100.7 port 20817 ssh2: ED25519 SHA256:GXLu2KBGJ0y8LMY2y1KLeCd0ewXb/I+HKsgX+whc4D0
+Dec  9 10:58:22 bastion sshd[116838]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  9 10:58:22 bastion systemd-logind[712]: New session 600 of user kim.
+Dec  9 10:59:36 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  9 11:14:21 bastion sshd[116838]: Received disconnect from 198.51.100.7 port 20817:11: disconnected by user
+Dec  9 11:14:21 bastion sshd[116838]: Disconnected from user kim 198.51.100.7 port 20817
+Dec  9 11:14:21 bastion sshd[116838]: pam_unix(sshd:session): session closed for user kim
+Dec  9 12:48:03 bastion sshd[116705]: Did not receive identification string from 23.183.83.9 port 56859
+Dec  9 13:33:26 bastion sshd[116733]: error: kex_exchange_identification: Connection closed by remote host
+Dec  9 13:33:26 bastion sshd[116733]: Connection closed by 177.74.108.240 port 38351
+Dec  9 17:00:52 bastion sshd[116871]: Accepted publickey for kim from 198.51.100.7 port 46823 ssh2: ED25519 SHA256:9DFxYjD+SLi2EAqgArwoMEH8s3+nQh75idAYM2vfMSz
+Dec  9 17:00:52 bastion sshd[116871]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  9 17:00:52 bastion systemd-logind[712]: New session 874 of user kim.
+Dec  9 17:02:40 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec  9 18:26:52 bastion sshd[116871]: Received disconnect from 198.51.100.7 port 46823:11: disconnected by user
+Dec  9 18:26:52 bastion sshd[116871]: Disconnected from user kim 198.51.100.7 port 46823
+Dec  9 18:26:52 bastion sshd[116871]: pam_unix(sshd:session): session closed for user kim
+Dec  9 19:44:42 bastion sshd[116622]: Connection closed by authenticating user root 45.146.131.203 port 53931 [preauth]
+Dec  9 21:54:32 bastion sshd[116872]: Accepted publickey for kim from 203.0.113.40 port 3341 ssh2: ED25519 SHA256:vU6Ig1ijOlk3Ps/l6oc6Av29J3FTIiWzP00WmlSFfiR
+Dec  9 21:54:32 bastion sshd[116872]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec  9 21:54:32 bastion systemd-logind[712]: New session 804 of user kim.
+Dec  9 22:19:15 bastion sshd[116630]: Did not receive identification string from 23.183.81.204 port 11882
+Dec  9 22:57:32 bastion sshd[116872]: Received disconnect from 203.0.113.40 port 3341:11: disconnected by user
+Dec  9 22:57:32 bastion sshd[116872]: Disconnected from user kim 203.0.113.40 port 3341
+Dec  9 22:57:32 bastion sshd[116872]: pam_unix(sshd:session): session closed for user kim
+Dec  9 22:57:35 bastion sshd[116808]: Did not receive identification string from 38.54.3.188 port 36657
+Dec 10 00:17:02 bastion CRON[117153]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 10 01:11:32 bastion sshd[117050]: error: kex_exchange_identification: Connection closed by remote host
+Dec 10 01:11:32 bastion sshd[117050]: Connection closed by 1.94.100.26 port 11878
+Dec 10 08:06:47 bastion sshd[117103]: Accepted publickey for kim from 203.0.113.40 port 42691 ssh2: ED25519 SHA256:7OiXzqC7uGbdr6U6MnJWBn0TCUNL+zjIr2Madk6DAhy
+Dec 10 08:06:47 bastion sshd[117103]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec 10 08:06:47 bastion systemd-logind[712]: New session 430 of user kim.
+Dec 10 08:15:04 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/journalctl -f
+Dec 10 09:14:47 bastion sshd[117103]: Received disconnect from 203.0.113.40 port 42691:11: disconnected by user
+Dec 10 09:14:47 bastion sshd[117103]: Disconnected from user kim 203.0.113.40 port 42691
+Dec 10 09:14:47 bastion sshd[117103]: pam_unix(sshd:session): session closed for user kim
+Dec 10 10:02:07 bastion sshd[117077]: Accepted publickey for kim from 198.51.100.7 port 60418 ssh2: ED25519 SHA256:SCBV0xnR7WmBZa1PrsfF3F4EsJDCcQF4ENuXC0jYE58
+Dec 10 10:02:07 bastion sshd[117077]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec 10 10:02:07 bastion systemd-logind[712]: New session 252 of user kim.
+Dec 10 10:13:07 bastion sshd[117077]: Received disconnect from 198.51.100.7 port 60418:11: disconnected by user
+Dec 10 10:13:07 bastion sshd[117077]: Disconnected from user kim 198.51.100.7 port 60418
+Dec 10 10:13:07 bastion sshd[117077]: pam_unix(sshd:session): session closed for user kim
+Dec 10 11:29:08 bastion sshd[116905]: Invalid user minecraft from 1.94.41.119 port 58477
+Dec 10 11:29:09 bastion sshd[116905]: Connection closed by invalid user minecraft 1.94.41.119 port 58477 [preauth]
+Dec 10 11:45:53 bastion sshd[117007]: error: kex_exchange_identification: Connection closed by remote host
+Dec 10 11:45:53 bastion sshd[117007]: Connection closed by 38.54.0.54 port 57064
+Dec 10 14:17:07 bastion sshd[117118]: Accepted publickey for kim from 203.0.113.40 port 53876 ssh2: ED25519 SHA256:+sP4/S/CgBiif9UoEm6YbbCgiTwyMAcJSXm3kNcKrxe
+Dec 10 14:17:07 bastion sshd[117118]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec 10 14:17:07 bastion systemd-logind[712]: New session 621 of user kim.
+Dec 10 14:23:37 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/journalctl -f
+Dec 10 15:32:07 bastion sshd[117118]: Received disconnect from 203.0.113.40 port 53876:11: disconnected by user
+Dec 10 15:32:07 bastion sshd[117118]: Disconnected from user kim 203.0.113.40 port 53876
+Dec 10 15:32:07 bastion sshd[117118]: pam_unix(sshd:session): session closed for user kim
+Dec 10 15:38:08 bastion sshd[116945]: error: kex_exchange_identification: Connection closed by remote host
+Dec 10 15:38:08 bastion sshd[116945]: Connection closed by 8.208.15.180 port 5438
+Dec 10 17:37:00 bastion sshd[117010]: error: kex_exchange_identification: Connection closed by remote host
+Dec 10 17:37:00 bastion sshd[117010]: Connection closed by 2.26.132.86 port 20288
+Dec 10 18:18:08 bastion sshd[116976]: error: kex_exchange_identification: Connection closed by remote host
+Dec 10 18:18:08 bastion sshd[116976]: Connection closed by 1.119.179.253 port 5169
+Dec 10 19:09:27 bastion sshd[117062]: Accepted publickey for kim from 198.51.100.7 port 64759 ssh2: ED25519 SHA256:EmDITQ8Wr5kl1BSLVkCyRLNAqRvp4+20fmhVptVfcI1
+Dec 10 19:09:27 bastion sshd[117062]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec 10 19:09:27 bastion systemd-logind[712]: New session 893 of user kim.
+Dec 10 19:14:54 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec 10 20:19:27 bastion sshd[117062]: Received disconnect from 198.51.100.7 port 64759:11: disconnected by user
+Dec 10 20:19:27 bastion sshd[117062]: Disconnected from user kim 198.51.100.7 port 64759
+Dec 10 20:19:27 bastion sshd[117062]: pam_unix(sshd:session): session closed for user kim
+Dec 11 00:17:00 bastion CRON[117434]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 11 00:54:06 bastion sshd[117297]: Did not receive identification string from 45.153.34.151 port 30125
+Dec 11 01:18:20 bastion sshd[117234]: error: kex_exchange_identification: Connection closed by remote host
+Dec 11 01:18:20 bastion sshd[117234]: Connection closed by 27.0.211.160 port 5716
+Dec 11 08:32:28 bastion sshd[117265]: banner exchange: Connection from 5.101.102.82 port 15728: invalid format
+Dec 11 12:43:57 bastion sshd[117158]: Invalid user user from 1.94.41.107 port 18704
+Dec 11 12:43:59 bastion sshd[117158]: Connection closed by invalid user user 1.94.41.107 port 18704 [preauth]
+Dec 11 12:44:17 bastion sshd[117393]: Accepted publickey for kim from 198.51.100.7 port 22094 ssh2: ED25519 SHA256:IPBNWb7Ibhi34HDfKP/ZHWDXPukpHpzzbxx9rZSvcDc
+Dec 11 12:44:17 bastion sshd[117393]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec 11 12:44:17 bastion systemd-logind[712]: New session 349 of user kim.
+Dec 11 13:17:17 bastion sshd[117393]: Received disconnect from 198.51.100.7 port 22094:11: disconnected by user
+Dec 11 13:17:17 bastion sshd[117393]: Disconnected from user kim 198.51.100.7 port 22094
+Dec 11 13:17:17 bastion sshd[117393]: pam_unix(sshd:session): session closed for user kim
+Dec 11 13:37:16 bastion sshd[117394]: Accepted publickey for kim from 203.0.113.40 port 31005 ssh2: ED25519 SHA256:WeBy8kfIZDmrpLHqPRm9pCpQ3iL+LeUfgWNprKOXvsv
+Dec 11 13:37:16 bastion sshd[117394]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec 11 13:37:16 bastion systemd-logind[712]: New session 611 of user kim.
+Dec 11 13:38:44 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/journalctl -f
+Dec 11 13:41:53 bastion sshd[117177]: error: kex_exchange_identification: Connection closed by remote host
+Dec 11 13:41:53 bastion sshd[117177]: Connection closed by 1.94.149.127 port 38531
+Dec 11 14:55:16 bastion sshd[117394]: Received disconnect from 203.0.113.40 port 31005:11: disconnected by user
+Dec 11 14:55:16 bastion sshd[117394]: Disconnected from user kim 203.0.113.40 port 31005
+Dec 11 14:55:16 bastion sshd[117394]: pam_unix(sshd:session): session closed for user kim
+Dec 11 16:05:31 bastion sshd[117319]: error: kex_exchange_identification: Connection closed by remote host
+Dec 11 16:05:31 bastion sshd[117319]: Connection closed by 1.119.179.95 port 49462
+Dec 11 17:24:25 bastion sshd[117395]: Accepted publickey for kim from 203.0.113.40 port 38768 ssh2: ED25519 SHA256:3cRkiqfQlBx75aqxxDOUsiql/WQmDbQWjm/33Cir1Un
+Dec 11 17:24:25 bastion sshd[117395]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec 11 17:24:25 bastion systemd-logind[712]: New session 6 of user kim.
+Dec 11 18:44:25 bastion sshd[117395]: Received disconnect from 203.0.113.40 port 38768:11: disconnected by user
+Dec 11 18:44:25 bastion sshd[117395]: Disconnected from user kim 203.0.113.40 port 38768
+Dec 11 18:44:25 bastion sshd[117395]: pam_unix(sshd:session): session closed for user kim
+Dec 11 23:11:55 bastion sshd[117359]: Accepted publickey for kim from 198.51.100.7 port 7568 ssh2: ED25519 SHA256:C7+KCvhDSrhIUb8qQcGktV7yPhCQzbR9bfkM9DR+gCO
+Dec 11 23:11:55 bastion sshd[117359]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec 11 23:11:55 bastion systemd-logind[712]: New session 362 of user kim.
+Dec 11 23:17:54 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/htop
+Dec 11 23:26:26 bastion sshd[117159]: Did not receive identification string from 177.74.108.121 port 36504
+Dec 11 23:30:55 bastion sshd[117197]: error: kex_exchange_identification: Connection closed by remote host
+Dec 11 23:30:55 bastion sshd[117197]: Connection closed by 38.54.1.235 port 30038
+Dec 12 00:02:55 bastion sshd[117359]: Received disconnect from 198.51.100.7 port 7568:11: disconnected by user
+Dec 12 00:02:55 bastion sshd[117359]: Disconnected from user kim 198.51.100.7 port 7568
+Dec 12 00:02:55 bastion sshd[117359]: pam_unix(sshd:session): session closed for user kim
+Dec 12 00:17:00 bastion CRON[117778]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 12 00:37:57 bastion sshd[117705]: Unable to negotiate with 2.58.81.251 port 57600: no matching key exchange method found. Their offer: diffie-hellman-group14-sha1,diffie-hellman-group-exchange-sha1,diffie-hellman-group1-sha1 [preauth]
+Dec 12 00:45:09 bastion sshd[117529]: Invalid user dev from 1.94.41.107 port 26409
+Dec 12 00:45:09 bastion sshd[117529]: Connection closed by invalid user dev 1.94.41.107 port 26409 [preauth]
+Dec 12 01:34:12 bastion sshd[117572]: error: kex_exchange_identification: Connection closed by remote host
+Dec 12 01:34:12 bastion sshd[117572]: Connection closed by 8.208.8.220 port 55152
+Dec 12 01:50:54 bastion sshd[117466]: Connection closed by authenticating user root 51.15.184.97 port 1624 [preauth]
+Dec 12 03:09:20 bastion sshd[117740]: Did not receive identification string from 37.230.48.51 port 6887
+Dec 12 06:35:58 bastion sshd[117548]: Unable to negotiate with 45.146.131.193 port 16959: no matching key exchange method found. Their offer: diffie-hellman-group14-sha1,diffie-hellman-group-exchange-sha1,diffie-hellman-group1-sha1 [preauth]
+Dec 12 08:36:00 bastion sshd[117745]: Accepted publickey for kim from 203.0.113.40 port 20619 ssh2: ED25519 SHA256:6VxyfK44OKRKlpgle6pUgjqJ7jMIuqXk/pvhxM0lveb
+Dec 12 08:36:00 bastion sshd[117745]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec 12 08:36:00 bastion systemd-logind[712]: New session 369 of user kim.
+Dec 12 08:38:14 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/htop
+Dec 12 09:45:22 bastion sshd[117606]: error: kex_exchange_identification: Connection closed by remote host
+Dec 12 09:45:22 bastion sshd[117606]: Connection closed by 38.54.3.11 port 58602
+Dec 12 09:59:00 bastion sshd[117745]: Received disconnect from 203.0.113.40 port 20619:11: disconnected by user
+Dec 12 09:59:00 bastion sshd[117745]: Disconnected from user kim 203.0.113.40 port 20619
+Dec 12 09:59:00 bastion sshd[117745]: pam_unix(sshd:session): session closed for user kim
+Dec 12 10:10:46 bastion sshd[117671]: error: kex_exchange_identification: Connection closed by remote host
+Dec 12 10:10:46 bastion sshd[117671]: Connection closed by 2.26.132.38 port 1038
+Dec 12 11:06:52 bastion sshd[117746]: Accepted publickey for kim from 203.0.113.40 port 48375 ssh2: ED25519 SHA256:otpCj62e1INTy/jgL9WEWo4AsrhF4RvTVYGqcM3dVaF
+Dec 12 11:06:53 bastion sshd[117746]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec 12 11:06:53 bastion systemd-logind[712]: New session 355 of user kim.
+Dec 12 12:10:52 bastion sshd[117746]: Received disconnect from 203.0.113.40 port 48375:11: disconnected by user
+Dec 12 12:10:52 bastion sshd[117746]: Disconnected from user kim 203.0.113.40 port 48375
+Dec 12 12:10:52 bastion sshd[117746]: pam_unix(sshd:session): session closed for user kim
+Dec 12 13:23:30 bastion sshd[117661]: Did not receive identification string from 8.208.28.74 port 2885
+Dec 12 13:27:32 bastion sshd[117744]: Accepted publickey for kim from 203.0.113.40 port 28098 ssh2: ED25519 SHA256:cHAu52SLsuX1tmpOR73j1ssIGTgxtHjg8TEzcYtVsI5
+Dec 12 13:27:32 bastion sshd[117744]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec 12 13:27:32 bastion systemd-logind[712]: New session 504 of user kim.
+Dec 12 14:28:29 bastion sshd[117732]: Unable to negotiate with 23.183.83.114 port 47738: no matching key exchange method found. Their offer: diffie-hellman-group14-sha1,diffie-hellman-group-exchange-sha1,diffie-hellman-group1-sha1 [preauth]
+Dec 12 14:49:32 bastion sshd[117744]: Received disconnect from 203.0.113.40 port 28098:11: disconnected by user
+Dec 12 14:49:32 bastion sshd[117744]: Disconnected from user kim 203.0.113.40 port 28098
+Dec 12 14:49:32 bastion sshd[117744]: pam_unix(sshd:session): session closed for user kim
+Dec 12 15:20:06 bastion sshd[117624]: Did not receive identification string from 1.12.1.128 port 16022
+Dec 12 15:56:25 bastion sshd[117739]: Unable to negotiate with 38.54.1.119 port 2353: no matching key exchange method found. Their offer: diffie-hellman-group14-sha1,diffie-hellman-group-exchange-sha1,diffie-hellman-group1-sha1 [preauth]
+Dec 12 16:54:36 bastion sshd[117715]: error: kex_exchange_identification: Connection closed by remote host
+Dec 12 16:54:36 bastion sshd[117715]: Connection closed by 27.0.209.43 port 15892
+Dec 12 17:06:51 bastion sshd[117498]: Invalid user postgres from 2.26.132.196 port 4208
+Dec 12 17:06:52 bastion sshd[117498]: Connection closed by invalid user postgres 2.26.132.196 port 4208 [preauth]
+Dec 12 21:17:43 bastion sshd[117558]: Did not receive identification string from 177.74.110.46 port 55156
+Dec 12 23:22:06 bastion sshd[117636]: error: kex_exchange_identification: Connection closed by remote host
+Dec 12 23:22:06 bastion sshd[117636]: Connection closed by 2.58.81.109 port 39338
+Dec 13 00:17:00 bastion CRON[117989]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 13 03:42:39 bastion sshd[117923]: Did not receive identification string from 45.146.131.126 port 29024
+Dec 13 04:15:25 bastion sshd[117891]: Unable to negotiate with 37.230.48.168 port 50150: no matching key exchange method found. Their offer: diffie-hellman-group14-sha1,diffie-hellman-group-exchange-sha1,diffie-hellman-group1-sha1 [preauth]
+Dec 13 06:35:29 bastion sshd[117844]: banner exchange: Connection from 8.128.38.69 port 50849: invalid format
+Dec 13 08:54:47 bastion sshd[117814]: Unable to negotiate with 177.74.109.28 port 59985: no matching key exchange method found. Their offer: diffie-hellman-group14-sha1,diffie-hellman-group-exchange-sha1,diffie-hellman-group1-sha1 [preauth]
+Dec 13 09:12:52 bastion sshd[117932]: banner exchange: Connection from 5.175.137.210 port 8805: invalid format
+Dec 13 12:11:56 bastion sshd[117800]: Did not receive identification string from 37.230.48.66 port 15695
+Dec 13 16:21:29 bastion sshd[117977]: Accepted publickey for kim from 203.0.113.40 port 49836 ssh2: ED25519 SHA256:jbPPX03OmYD10cQ2mitgmkMazwH/432r8eg/LewdLO6
+Dec 13 16:21:30 bastion sshd[117977]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec 13 16:21:30 bastion systemd-logind[712]: New session 495 of user kim.
+Dec 13 16:22:54 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/htop
+Dec 13 16:46:29 bastion sshd[117977]: Received disconnect from 203.0.113.40 port 49836:11: disconnected by user
+Dec 13 16:46:29 bastion sshd[117977]: Disconnected from user kim 203.0.113.40 port 49836
+Dec 13 16:46:29 bastion sshd[117977]: pam_unix(sshd:session): session closed for user kim
+Dec 13 20:41:27 bastion sshd[117959]: Accepted publickey for kim from 198.51.100.7 port 42038 ssh2: ED25519 SHA256:kbt+Wrofmyuo4awhwEamcN7MojdczSbKWks11vovYn1
+Dec 13 20:41:27 bastion sshd[117959]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec 13 20:41:28 bastion systemd-logind[712]: New session 435 of user kim.
+Dec 13 21:58:27 bastion sshd[117959]: Received disconnect from 198.51.100.7 port 42038:11: disconnected by user
+Dec 13 21:58:27 bastion sshd[117959]: Disconnected from user kim 198.51.100.7 port 42038
+Dec 13 21:58:27 bastion sshd[117959]: pam_unix(sshd:session): session closed for user kim
+Dec 13 23:01:28 bastion sshd[117872]: error: kex_exchange_identification: Connection closed by remote host
+Dec 13 23:01:28 bastion sshd[117872]: Connection closed by 2.58.80.206 port 14523
+Dec 14 00:17:00 bastion CRON[118296]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 02:33:05 bastion sshd[118221]: Did not receive identification string from 5.175.137.96 port 26849
+Dec 14 03:12:38 bastion sshd[118119]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 03:12:38 bastion sshd[118119]: Connection closed by 1.12.9.218 port 43079
+Dec 14 08:09:41 bastion sshd[118095]: Unable to negotiate with 45.146.131.58 port 9997: no matching key exchange method found. Their offer: diffie-hellman-group14-sha1,diffie-hellman-group-exchange-sha1,diffie-hellman-group1-sha1 [preauth]
+Dec 14 08:49:23 bastion sshd[118109]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 08:49:23 bastion sshd[118109]: Connection closed by 8.208.9.213 port 9682
+Dec 14 08:57:30 bastion sshd[118266]: Accepted publickey for kim from 203.0.113.40 port 58059 ssh2: ED25519 SHA256:ojJ6tgxyNd0OJvz//OCPsIqe6RvUAPcqeaRnfpznlNY
+Dec 14 08:57:30 bastion sshd[118266]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec 14 08:57:30 bastion systemd-logind[712]: New session 778 of user kim.
+Dec 14 09:01:28 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/htop
+Dec 14 10:09:30 bastion sshd[118266]: Received disconnect from 203.0.113.40 port 58059:11: disconnected by user
+Dec 14 10:09:30 bastion sshd[118266]: Disconnected from user kim 203.0.113.40 port 58059
+Dec 14 10:09:30 bastion sshd[118266]: pam_unix(sshd:session): session closed for user kim
+Dec 14 11:06:43 bastion sshd[118196]: Did not receive identification string from 8.128.47.49 port 6013
+Dec 14 13:00:11 bastion sshd[118006]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 13:00:11 bastion sshd[118006]: Connection closed by 1.119.178.247 port 2785
+Dec 14 13:15:29 bastion sshd[118032]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 13:15:29 bastion sshd[118032]: Connection closed by 45.146.131.89 port 21176
+Dec 14 13:22:19 bastion sshd[118157]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 13:22:19 bastion sshd[118157]: Connection closed by 31.57.185.23 port 52651
+Dec 14 14:01:11 bastion sshd[117995]: Invalid user admin from 2.26.132.215 port 35327
+Dec 14 14:01:12 bastion sshd[117995]: Connection closed by invalid user admin 2.26.132.215 port 35327 [preauth]
+Dec 14 18:39:12 bastion sshd[118062]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 18:39:12 bastion sshd[118062]: Connection closed by 2.26.132.74 port 30465
+Dec 14 21:51:09 bastion sshd[118241]: Accepted publickey for kim from 203.0.113.40 port 63799 ssh2: ED25519 SHA256:haCXOC1sAEGnzb3l+T39kEMcSuiVWTT/y7vL1Mlih2h
+Dec 14 21:51:09 bastion sshd[118241]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec 14 21:51:09 bastion systemd-logind[712]: New session 344 of user kim.
+Dec 14 21:59:15 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec 14 22:32:09 bastion sshd[118241]: Received disconnect from 203.0.113.40 port 63799:11: disconnected by user
+Dec 14 22:32:09 bastion sshd[118241]: Disconnected from user kim 203.0.113.40 port 63799
+Dec 14 22:32:09 bastion sshd[118241]: pam_unix(sshd:session): session closed for user kim
+Dec 14 22:51:26 bastion sshd[118212]: banner exchange: Connection from 8.128.32.116 port 47908: invalid format
+Dec 14 23:25:17 bastion sshd[118159]: Did not receive identification string from 1.12.4.210 port 30920
+Dec 15 00:15:02 bastion sshd[118617]: error: kex_exchange_identification: Connection closed by remote host
+Dec 15 00:15:02 bastion sshd[118617]: Connection closed by 2.57.121.194 port 51214
+Dec 15 00:17:00 bastion CRON[118692]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 15 03:15:20 bastion sshd[118528]: Did not receive identification string from 45.153.34.130 port 33513
+Dec 15 03:31:05 bastion sshd[118551]: Did not receive identification string from 45.148.10.127 port 41231
+Dec 15 03:47:10 bastion sshd[118403]: Did not receive identification string from 2.26.132.223 port 13261
+Dec 15 04:44:35 bastion sshd[118361]: Did not receive identification string from 1.119.178.162 port 57714
+Dec 15 06:33:23 bastion sshd[118323]: Connection closed by authenticating user root 51.15.184.97 port 20651 [preauth]
+Dec 15 08:12:21 bastion sshd[118386]: Did not receive identification string from 5.101.97.10 port 53879
+Dec 15 09:13:02 bastion sshd[118429]: Did not receive identification string from 5.175.137.239 port 14001
+Dec 15 09:13:32 bastion sshd[118374]: Did not receive identification string from 45.146.131.95 port 60704
+Dec 15 09:25:56 bastion sshd[118621]: Accepted publickey for kim from 203.0.113.40 port 26500 ssh2: ED25519 SHA256:uid/4rlsechZuiflLmgBy0kC8rqHR/0vcwYrjjEQQZf
+Dec 15 09:25:57 bastion sshd[118621]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec 15 09:25:57 bastion systemd-logind[712]: New session 640 of user kim.
+Dec 15 09:34:01 bastion sshd[118451]: Did not receive identification string from 2.58.82.245 port 41225
+Dec 15 09:37:49 bastion sshd[118489]: Did not receive identification string from 31.57.185.169 port 31441
+Dec 15 10:19:56 bastion sshd[118621]: Received disconnect from 203.0.113.40 port 26500:11: disconnected by user
+Dec 15 10:19:56 bastion sshd[118621]: Disconnected from user kim 203.0.113.40 port 26500
+Dec 15 10:19:56 bastion sshd[118621]: pam_unix(sshd:session): session closed for user kim
+Dec 15 12:26:57 bastion sshd[118690]: Accepted publickey for kim from 198.51.100.7 port 50202 ssh2: ED25519 SHA256:d7AuiVHW8FNKteRO/vET78stAAzKSN385D5vEFQf57U
+Dec 15 12:26:57 bastion sshd[118690]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec 15 12:26:57 bastion systemd-logind[712]: New session 527 of user kim.
+Dec 15 13:09:57 bastion sshd[118690]: Received disconnect from 198.51.100.7 port 50202:11: disconnected by user
+Dec 15 13:09:57 bastion sshd[118690]: Disconnected from user kim 198.51.100.7 port 50202
+Dec 15 13:09:57 bastion sshd[118690]: pam_unix(sshd:session): session closed for user kim
+Dec 15 13:27:35 bastion sshd[118650]: Accepted publickey for kim from 203.0.113.40 port 35249 ssh2: ED25519 SHA256:xwfe6a4gCIYd6xuk2iWhj7xh3HSXVaR3mt5v2sBmQiC
+Dec 15 13:27:35 bastion sshd[118650]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec 15 13:27:35 bastion systemd-logind[712]: New session 48 of user kim.
+Dec 15 14:06:35 bastion sshd[118650]: Received disconnect from 203.0.113.40 port 35249:11: disconnected by user
+Dec 15 14:06:35 bastion sshd[118650]: Disconnected from user kim 203.0.113.40 port 35249
+Dec 15 14:06:35 bastion sshd[118650]: pam_unix(sshd:session): session closed for user kim
+Dec 15 15:39:11 bastion sshd[118605]: error: kex_exchange_identification: Connection closed by remote host
+Dec 15 15:39:11 bastion sshd[118605]: Connection closed by 45.146.131.72 port 26267
+Dec 15 19:56:05 bastion sshd[118594]: error: kex_exchange_identification: Connection closed by remote host
+Dec 15 19:56:05 bastion sshd[118594]: Connection closed by 5.101.98.150 port 35502
+Dec 15 20:39:50 bastion sshd[118539]: Unable to negotiate with 2.58.83.86 port 33591: no matching key exchange method found. Their offer: diffie-hellman-group14-sha1,diffie-hellman-group-exchange-sha1,diffie-hellman-group1-sha1 [preauth]
+Dec 15 21:26:19 bastion sshd[118561]: Did not receive identification string from 5.175.137.40 port 7572
+Dec 15 22:03:14 bastion sshd[118607]: Unable to negotiate with 2.57.121.103 port 42822: no matching key exchange method found. Their offer: diffie-hellman-group14-sha1,diffie-hellman-group-exchange-sha1,diffie-hellman-group1-sha1 [preauth]
+Dec 15 23:03:13 bastion sshd[118586]: Did not receive identification string from 45.148.10.38 port 9011
+Dec 15 23:21:58 bastion sshd[118646]: Accepted publickey for kim from 198.51.100.7 port 12023 ssh2: ED25519 SHA256:jRQe1LfdD+Ztf2laWxwKfD1cyWJyjRuiYVEogiQFdGt
+Dec 15 23:21:58 bastion sshd[118646]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec 15 23:21:58 bastion systemd-logind[712]: New session 178 of user kim.
+Dec 15 23:31:49 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec 16 00:17:01 bastion CRON[118974]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 16 00:32:58 bastion sshd[118646]: Received disconnect from 198.51.100.7 port 12023:11: disconnected by user
+Dec 16 00:32:58 bastion sshd[118646]: Disconnected from user kim 198.51.100.7 port 12023
+Dec 16 00:32:58 bastion sshd[118646]: pam_unix(sshd:session): session closed for user kim
+Dec 16 01:24:37 bastion sshd[118779]: error: kex_exchange_identification: Connection closed by remote host
+Dec 16 01:24:37 bastion sshd[118779]: Connection closed by 5.101.106.218 port 3748
+Dec 16 03:49:44 bastion sshd[118873]: banner exchange: Connection from 45.153.34.31 port 30571: invalid format
+Dec 16 03:57:07 bastion sshd[118825]: error: kex_exchange_identification: Connection closed by remote host
+Dec 16 03:57:07 bastion sshd[118825]: Connection closed by 8.208.12.61 port 19736
+Dec 16 04:30:11 bastion sshd[118895]: Did not receive identification string from 31.57.185.246 port 36518
+Dec 16 04:45:48 bastion sshd[118714]: Connection closed by authenticating user root 51.15.184.114 port 44127 [preauth]
+Dec 16 08:57:58 bastion sshd[118964]: Accepted publickey for kim from 198.51.100.7 port 17263 ssh2: ED25519 SHA256:XnOhEcKZvQP3r/SNq1kUJCk9cByLyJYXTESUVRGBSR6
+Dec 16 08:57:58 bastion sshd[118964]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec 16 08:57:58 bastion systemd-logind[712]: New session 160 of user kim.
+Dec 16 09:06:21 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec 16 09:29:58 bastion sshd[118964]: Received disconnect from 198.51.100.7 port 17263:11: disconnected by user
+Dec 16 09:29:58 bastion sshd[118964]: Disconnected from user kim 198.51.100.7 port 17263
+Dec 16 09:29:58 bastion sshd[118964]: pam_unix(sshd:session): session closed for user kim
+Dec 16 10:04:37 bastion sshd[118795]: Unable to negotiate with 2.57.120.75 port 52859: no matching key exchange method found. Their offer: diffie-hellman-group14-sha1,diffie-hellman-group-exchange-sha1,diffie-hellman-group1-sha1 [preauth]
+Dec 16 13:22:52 bastion sshd[118968]: Accepted publickey for kim from 203.0.113.40 port 55232 ssh2: ED25519 SHA256:7Ap7Ba6CKYadh6g9/wXNgzQzWfoSSZCc9ypibxfrQhh
+Dec 16 13:22:52 bastion sshd[118968]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec 16 13:22:52 bastion systemd-logind[712]: New session 787 of user kim.
+Dec 16 13:27:58 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 16 14:23:13 bastion sshd[118858]: error: kex_exchange_identification: Connection closed by remote host
+Dec 16 14:23:13 bastion sshd[118858]: Connection closed by 8.208.28.192 port 38136
+Dec 16 14:39:52 bastion sshd[118968]: Received disconnect from 203.0.113.40 port 55232:11: disconnected by user
+Dec 16 14:39:52 bastion sshd[118968]: Disconnected from user kim 203.0.113.40 port 55232
+Dec 16 14:39:52 bastion sshd[118968]: pam_unix(sshd:session): session closed for user kim
+Dec 16 17:27:13 bastion sshd[118944]: Accepted publickey for kim from 198.51.100.7 port 38690 ssh2: ED25519 SHA256:z9GgZCpyi+WuRpD3gpz3edxkSwoZ2CN1Uf1EXW9DyE/
+Dec 16 17:27:13 bastion sshd[118944]: pam_unix(sshd:session): session opened for user kim(uid=1000) by (uid=0)
+Dec 16 17:27:13 bastion systemd-logind[712]: New session 716 of user kim.
+Dec 16 17:28:46 bastion sudo: kim : TTY=pts/0 ; PWD=/home/kim ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec 16 18:01:15 bastion sshd[118749]: error: kex_exchange_identification: Connection closed by remote host
+Dec 16 18:01:15 bastion sshd[118749]: Connection closed by 177.74.109.222 port 42938
+Dec 16 18:01:36 bastion sshd[118740]: Invalid user oracle from 1.94.41.107 port 16503
+Dec 16 18:01:37 bastion sshd[118740]: Connection closed by invalid user oracle 1.94.41.107 port 16503 [preauth]
+Dec 16 18:01:39 bastion sshd[118917]: Unable to negotiate with 1.96.211.46 port 39293: no matching key exchange method found. Their offer: diffie-hellman-group14-sha1,diffie-hellman-group-exchange-sha1,diffie-hellman-group1-sha1 [preauth]
+Dec 16 18:24:13 bastion sshd[118944]: Received disconnect from 198.51.100.7 port 38690:11: disconnected by user
+Dec 16 18:24:13 bastion sshd[118944]: Disconnected from user kim 198.51.100.7 port 38690
+Dec 16 18:24:13 bastion sshd[118944]: pam_unix(sshd:session): session closed for user kim
