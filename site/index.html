@@ -17,8 +17,6 @@
 <script type="module" src="site/site.js"></script>
 </head>
 <body>
-<div class="glow" aria-hidden="true"></div>
-
 <header class="nav">
   <a class="brand" href="#top"><span class="mark">&gt;_</span><span>SSH Wrapped</span></a>
   <nav>
@@ -35,26 +33,22 @@
 <main id="top">
   <section class="hero">
     <div class="hero-copy">
-      <p class="kicker">A year in unwanted company</p>
       <h1>Your server's year of failed logins, <span class="accent">wrapped.</span></h1>
-      <p class="lead">Turn your SSH logs into a shareable year in review. It runs in your browser, so your logs are never uploaded.</p>
+      <p class="lead">Every bot that tried to get into your server, turned into a set of slides you can share. It works from your SSH logs and runs entirely in your browser.</p>
       <div class="cta">
         <a class="btn primary" href="#make">Make yours</a>
-        <a class="btn ghost" href="#examples">See the results</a>
+        <a class="btn ghost" href="#examples">See examples</a>
       </div>
     </div>
     <div class="hero-phone">
       <div class="phone"><iframe src="examples/siege.html" title="Example: busy public VPS" loading="eager"></iframe></div>
-      <div class="float f1"><b>42,313</b><span>failed logins</span></div>
-      <div class="float f2"><b>root</b><span>most wanted</span></div>
     </div>
   </section>
 
   <section class="make" id="make">
     <div class="section-head">
-      <p class="kicker">Make yours</p>
-      <h2>Drop your logs, get your wrapped</h2>
-      <p class="sub">Your browser does all the work. Nothing is uploaded.</p>
+      <h2>Make yours</h2>
+      <p class="sub">Nothing gets uploaded. Your browser reads the logs and builds the report on its own.</p>
     </div>
 
     <div class="make-grid">
@@ -67,29 +61,29 @@
             <button role="tab" aria-selected="false" data-tab="journald">journald only</button>
           </div>
           <div class="tab-panel" data-panel="debian">
-            <p>Run this on your server:</p>
+            <p>On the server, run:</p>
             <pre class="code"><code>sudo tar czf ~/ssh-logs.tgz /var/log/auth.log* /var/log/fail2ban.log*</code><button class="copy" type="button">Copy</button></pre>
           </div>
           <div class="tab-panel" data-panel="rhel" hidden>
-            <p>Run this on your server:</p>
+            <p>On the server, run:</p>
             <pre class="code"><code>sudo tar czf ~/ssh-logs.tgz /var/log/secure* /var/log/fail2ban.log*</code><button class="copy" type="button">Copy</button></pre>
           </div>
           <div class="tab-panel" data-panel="journald" hidden>
-            <p>Run this on your server:</p>
+            <p>On the server, run:</p>
             <pre class="code"><code>sudo journalctl -t sshd -t sshd-session -t sshd-auth -o short-iso | gzip &gt; ~/ssh-logs.gz</code><button class="copy" type="button">Copy</button></pre>
           </div>
-          <p class="fine">Then copy the file to this device, e.g. with <code>scp</code>. No fail2ban? That's fine.</p>
+          <p class="fine">Then copy the file to this computer or phone, with <code>scp</code> or whatever you normally use. If you don't run fail2ban, tar will complain that the file is missing. You can ignore that.</p>
         </div>
 
         <div class="step">
-          <h3><span class="num">2</span>Drop the file here</h3>
+          <h3><span class="num">2</span>Drop it here</h3>
           <label class="drop" id="drop">
             <input type="file" id="fileInput" multiple>
             <span class="drop-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="34" height="34"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 16V4m0 0l-4.5 4.5M12 4l4.5 4.5M4 15v3a2 2 0 002 2h12a2 2 0 002-2v-3"/></svg>
             </span>
-            <span class="drop-title">Drop a .tgz, .zip or log files</span>
-            <span class="drop-sub">or <u>choose files</u><span class="folder-pick"> · <a href="#" id="pickFolder">pick a folder</a></span></span>
+            <span class="drop-title">Drop the file here</span>
+            <span class="drop-sub">.tgz, .zip, .gz or plain logs. Or <u>choose a file</u><span class="folder-pick"> · <a href="#" id="pickFolder">pick a folder</a></span></span>
           </label>
           <input type="file" id="folderInput" webkitdirectory hidden>
 
@@ -115,7 +109,7 @@
             </div>
           </details>
 
-          <p class="samples">No logs? Try a sample:
+          <p class="samples">No logs handy? Try a sample:
             <button type="button" class="chip" data-sample="homelab">homelab</button>
             <button type="button" class="chip" data-sample="siege">siege</button>
             <button type="button" class="chip" data-sample="friendly">friendly</button>
@@ -127,7 +121,7 @@
         <div class="phone result-phone">
           <div class="placeholder" id="placeholder">
             <span class="mark big">&gt;_</span>
-            <p class="ph-title">Your wrapped shows up here</p>
+            <p class="ph-title">Your report will show up here</p>
             <p class="ph-sub">Usually takes a few seconds.</p>
           </div>
           <div class="working" id="working" hidden>
@@ -150,9 +144,8 @@
 
   <section class="examples" id="examples">
     <div class="section-head">
-      <p class="kicker">Examples</p>
       <h2>See the results</h2>
-      <p class="sub">Reports from seven made-up servers. Tap through them here.</p>
+      <p class="sub">Seven made-up servers, from a quiet home NAS to a VPS that never gets a break. Click one to see its report.</p>
     </div>
     <div class="ex-grid">
       <div class="ex-list" id="exList" role="tablist" aria-label="Examples"></div>
@@ -168,34 +161,33 @@
 
   <section class="local" id="local">
     <div class="section-head">
-      <p class="kicker">Run locally</p>
-      <h2>Or run it on your server</h2>
-      <p class="sub">Same report, made where the logs are. Needs Node 18+ or Docker.</p>
+      <h2>Prefer the command line?</h2>
+      <p class="sub">If you'd rather not copy logs around, run it on the server itself. You get the same report, saved as a single HTML file you can open anywhere.</p>
     </div>
     <div class="cards">
       <article class="card">
-        <h3>npx</h3>
-        <p>Finds your logs and writes an HTML file.</p>
+        <h3>With Node</h3>
+        <p>Reads <code>auth.log</code> or <code>secure</code> (or journald if neither is there) and saves the report in the current folder. Needs Node 18 or newer.</p>
         <pre class="code"><code>sudo npx github:IonBazan/ssh-wrapped</code><button class="copy" type="button">Copy</button></pre>
       </article>
       <article class="card">
-        <h3>Docker</h3>
-        <p>No Node needed. Logs are mounted read-only.</p>
+        <h3>With Docker</h3>
+        <p>For servers without Node. The logs are mounted read-only and the report lands in the folder you run it from.</p>
         <pre class="code"><code>docker run --rm -v /var/log:/var/log:ro -v "$PWD":/out -w /out -e PUID=$(id -u) -e PGID=$(id -g) node:22-alpine npx -y https://codeload.github.com/IonBazan/ssh-wrapped/tar.gz/main</code><button class="copy" type="button">Copy</button></pre>
       </article>
       <article class="card">
-        <h3>This page, offline</h3>
-        <p>Runs this page on your machine at <code>localhost:8022</code>.</p>
+        <h3>This page, on your machine</h3>
+        <p>Don't want to use a website for this at all? This starts the same page locally on port 8022.</p>
         <pre class="code"><code>npx github:IonBazan/ssh-wrapped --serve</code><button class="copy" type="button">Copy</button></pre>
       </article>
     </div>
-    <p class="more">More options in the <a href="https://github.com/IonBazan/ssh-wrapped#readme">README</a>.</p>
+    <p class="more">Picking a time frame, other log locations and the rest of the options are in the <a href="https://github.com/IonBazan/ssh-wrapped#readme">README</a>.</p>
   </section>
 
   <section class="faq">
     <details>
       <summary>Are my logs uploaded?</summary>
-      <p>No. They are read inside this browser tab. The page only loads its own files from this site, and its security policy blocks requests to anywhere else. The report you get is a single file that makes no requests either.</p>
+      <p>No. The files are read inside this browser tab and never leave it. The page only loads its own files from this site, and its security policy blocks requests to anywhere else. The finished report doesn't make any requests either.</p>
     </details>
     <details>
       <summary>Which logs work?</summary>
@@ -203,7 +195,7 @@
     </details>
     <details>
       <summary>Will people see my usernames or IPs?</summary>
-      <p>Your own usernames and hostname are hidden by default. The report also has a button to mask IP addresses before you save images.</p>
+      <p>Usernames you actually log in with, and your hostname, are hidden by default. The report also has a button that masks IP addresses before you save the slides as images.</p>
     </details>
   </section>
 </main>

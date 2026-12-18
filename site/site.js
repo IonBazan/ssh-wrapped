@@ -37,15 +37,7 @@ $$('.copy').forEach((btn) => {
 
 // ---------- examples ----------
 
-const TINTS = {
-  empty: 'rgba(120,130,150,.18)',
-  perfect: 'rgba(34,212,98,.22)',
-  friendly: 'rgba(80,170,255,.2)',
-  lan: 'rgba(255,170,60,.2)',
-  homelab: 'rgba(160,90,255,.22)',
-  fortress: 'rgba(60,200,200,.2)',
-  siege: 'rgba(255,70,70,.24)',
-};
+const label = (name) => (name === 'lan' ? 'LAN' : name[0].toUpperCase() + name.slice(1));
 const ORDER = ['homelab', 'siege', 'fortress', 'friendly', 'lan', 'perfect', 'empty'];
 
 async function setupExamples() {
@@ -58,7 +50,7 @@ async function setupExamples() {
   }
   items.sort((a, b) => ORDER.indexOf(a.name) - ORDER.indexOf(b.name));
   list.innerHTML = items
-    .map((it) => `<button class="ex-item" role="tab" data-name="${it.name}" style="--tint:${TINTS[it.name] || ''}"><b>${it.name}</b><span>${it.title}</span></button>`)
+    .map((it) => `<button class="ex-item" role="tab" data-name="${it.name}"><b>${label(it.name)}</b><span>${it.title}</span></button>`)
     .join('');
   list.addEventListener('click', (e) => {
     const btn = e.target.closest('.ex-item');
