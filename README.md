@@ -27,6 +27,22 @@ npx github:IonBazan/ssh-wrapped
 
 If `sudo npx` says the command is not found (common with nvm), use `sudo "$(which npx)" github:IonBazan/ssh-wrapped`.
 
+## Running it with Docker
+
+Don't want Node on the server? This runs it in a throwaway container and drops the page in the current directory:
+
+```sh
+docker run --rm -v /var/log:/var/log:ro -v "$PWD":/out -w /out -e PUID=$(id -u) -e PGID=$(id -g) node:22-alpine npx -y https://codeload.github.com/IonBazan/ssh-wrapped/tar.gz/main
+```
+
+Logs are mounted read-only, and `PUID`/`PGID` make sure the page belongs to you instead of root. Any option works at the end of the line, for example `--year 2025`.
+
+If your logs only live in journald, pipe them in instead (note the `-i`):
+
+```sh
+journalctl -t sshd -t sshd-session -o short-iso | docker run --rm -i -v "$PWD":/out -w /out -e PUID=$(id -u) -e PGID=$(id -g) node:22-alpine npx -y https://codeload.github.com/IonBazan/ssh-wrapped/tar.gz/main --stdin
+```
+
 ## Try it without your own logs
 
 There are a few made-up scenarios built in:

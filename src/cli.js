@@ -342,9 +342,9 @@ export async function main(argv) {
 }
 
 function fixOwnership(files) {
-  // When run through sudo, hand the output back to the real user.
-  const uid = Number(process.env.SUDO_UID);
-  const gid = Number(process.env.SUDO_GID);
+  // When run through sudo, or in Docker with PUID/PGID set, hand the output back to the real user.
+  const uid = Number(process.env.PUID || process.env.SUDO_UID);
+  const gid = Number(process.env.PGID || process.env.SUDO_GID);
   if (!process.getuid || process.getuid() !== 0 || !uid) return;
   for (const f of files) {
     try {
