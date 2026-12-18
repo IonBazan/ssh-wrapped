@@ -2,11 +2,13 @@
 
 Spotify Wrapped, but for the bots hammering your SSH port.
 
-![SSH Wrapped preview](docs/preview.png)
+![SSH Wrapped](site/og.png)
 
 It reads your sshd logs, works out who tried to get in, when, with which usernames and from where, and turns all of that into a story-style page you can tap through. The jokes depend on your actual numbers, so a quiet Raspberry Pi gets different punchlines than a VPS that gets hit a few thousand times a day. Hit "Remix" if you don't like the ones you got.
 
 Inspired by [this post on r/selfhosted](https://www.reddit.com/r/selfhosted/comments/1ymj25w/did_you_check_your_ssh_wrapped_yet_s/) by [u/Far_Gate_3629](https://www.reddit.com/user/Far_Gate_3629/).
+
+![A few of the slides](docs/preview.png)
 
 ## Make yours in the browser
 
@@ -149,8 +151,8 @@ The page has a small toolbar:
 
 - **Remix** picks different jokes for the same numbers
 - **IPs** hides the last two parts of every attacker address
-- **Slide** saves the current slide as a 1080x1920 PNG
-- **All** saves every slide, as a zip on desktop or straight to the share sheet on phones
+- **Save** saves the current slide as a 1080x1920 PNG
+- **Save all** saves every slide, as a zip on desktop or straight to the share sheet on phones
 
 Viewers that don't run JavaScript, like the preview in the iPhone Files app, show a still version instead: all the slides stacked as cards you can scroll through and screenshot. Open the file in a real browser for the animations and the buttons above.
 
