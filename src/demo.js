@@ -2,6 +2,8 @@
 // The source networks are real ranges of hosting providers that show up a lot in
 // real-world SSH brute forcing, but every address and event in here is made up.
 
+import { endOfYear } from './pipeline.js';
+
 const DAY = 86400000;
 
 const NETWORKS = {
@@ -502,4 +504,18 @@ function rotationBoundaries(kind, startTs, endTs) {
     }
   }
   return out;
+}
+
+/** Readers for the analysis pipeline, straight from a generated persona. */
+export function demoReaders(name) {
+  const gen = generatePersona(name);
+  const refTs = endOfYear(gen.logYear || 2026);
+  const readers = gen.files.map((f) => ({
+    label: `demo:${name}/${f.name}`,
+    kind: f.kind,
+    run: async (an) => {
+      for (const line of f.lines) f.kind === 'ssh' ? an.addLine(line, { refTs }) : an.addFail2banLine(line);
+    },
+  }));
+  return { gen, readers };
 }

@@ -1,39 +1,29 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
+import { assembleHtml } from './assemble.js';
 
 const here = (p) => fileURLToPath(new URL(p, import.meta.url));
+let cached = null;
 
-/** Builds the single, self-contained HTML page. No external requests, no tracking. */
-export function renderHtml(stats, meta) {
-  const template = fs.readFileSync(here('./web/template.html'), 'utf8');
-  const css = fs.readFileSync(here('./web/app.css'), 'utf8');
-  const js = fs.readFileSync(here('./web/app.js'), 'utf8');
-  const slidesJs = fs.readFileSync(here('./web/slides.js'), 'utf8');
-  const font = fs.readFileSync(here('../assets/montserrat-latin.woff2')).toString('base64');
-
-  // Pre-render the slides with the exact code the browser uses, so the page also works
-  // in viewers that don't run JavaScript (like the iOS Files preview).
+function load() {
+  if (cached) return cached;
+  const parts = {
+    template: fs.readFileSync(here('./web/template.html'), 'utf8'),
+    css: fs.readFileSync(here('./web/app.css'), 'utf8'),
+    js: fs.readFileSync(here('./web/app.js'), 'utf8'),
+    slidesJs: fs.readFileSync(here('./web/slides.js'), 'utf8'),
+    font: fs.readFileSync(here('../assets/montserrat-latin.woff2')).toString('base64'),
+  };
+  // The slides are rendered once here, so the page shows something even where JavaScript doesn't run.
   const sandbox = {};
   vm.createContext(sandbox);
-  vm.runInContext(slidesJs, sandbox);
-  const payload = { meta, stats };
-  const slides = sandbox.SSHWrappedSlides.renderSlides(JSON.parse(JSON.stringify(payload))).html;
+  vm.runInContext(parts.slidesJs, sandbox);
+  cached = { parts, renderSlides: sandbox.SSHWrappedSlides.renderSlides };
+  return cached;
+}
 
-  const data = JSON.stringify(payload)
-    .replace(/</g, '\\u003c')
-    .replace(/\u2028/g, '\\u2028')
-    .replace(/\u2029/g, '\\u2029');
-  const title = `SSH Wrapped ${meta.label}`.replace(/[<>&]/g, '');
-
-  // One pass over the template, so nothing inside the inserted content gets replaced again.
-  const parts = {
-    TITLE: title,
-    CSS: css.replace('__FONT__', () => font),
-    SLIDES: slides,
-    DATA: data,
-    SLIDESJS: slidesJs,
-    JS: js,
-  };
-  return template.replace(/__(TITLE|CSS|SLIDES|DATA|SLIDESJS|JS)__/g, (m, key) => parts[key]);
+export function renderHtml(stats, meta) {
+  const { parts, renderSlides } = load();
+  return assembleHtml(parts, { meta, stats }, renderSlides);
 }

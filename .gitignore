@@ -3,3 +3,4 @@ node_modules/
 /ssh-wrapped-*.json
 *.log
 !examples/logs/**
+/_site/

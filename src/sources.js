@@ -5,25 +5,7 @@ import path from 'node:path';
 import zlib from 'node:zlib';
 import readline from 'node:readline';
 import { spawn, spawnSync } from 'node:child_process';
-
-const SSH_LOG_RE = /^(auth\.log|secure)(?:\.(\d+)|-(\d{8}))?(\.gz)?$/;
-const F2B_LOG_RE = /^(fail2ban\.log)(?:\.(\d+)|-(\d{8}))?(\.gz)?$/;
-
-/** Sort rotated logs oldest first: name.12.gz, ..., name.1, name-20260101, name */
-function rotationOrder(re) {
-  return (a, b) => {
-    const ka = key(path.basename(a));
-    const kb = key(path.basename(b));
-    return ka.base.localeCompare(kb.base) || ka.order - kb.order;
-  };
-  function key(name) {
-    const m = re.exec(name);
-    if (!m) return { base: name, order: 0 };
-    if (m[2]) return { base: m[1], order: -Number(m[2]) };
-    if (m[3]) return { base: m[1], order: Number(m[3]) - 1e9 };
-    return { base: m[1], order: 1 };
-  }
-}
+import { F2B_LOG_RE, SSH_LOG_RE, rotationOrder } from './logfiles.js';
 
 function listDir(dir, re) {
   try {

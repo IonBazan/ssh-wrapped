@@ -8,9 +8,31 @@ It reads your sshd logs, works out who tried to get in, when, with which usernam
 
 Inspired by [this post on r/selfhosted](https://www.reddit.com/r/selfhosted/comments/1ymj25w/did_you_check_your_ssh_wrapped_yet_s/).
 
-## Quick start
+## Make yours in the browser
 
-You need Node.js 18 or newer. On the server:
+The easiest way: **[ionbazan.github.io/ssh-wrapped](https://ionbazan.github.io/ssh-wrapped/)**
+
+1. Pack up the logs on your server:
+
+   ```sh
+   # Debian, Ubuntu
+   sudo tar czf ~/ssh-logs.tgz /var/log/auth.log* /var/log/fail2ban.log*
+   # RHEL, Fedora, Alma, Rocky
+   sudo tar czf ~/ssh-logs.tgz /var/log/secure* /var/log/fail2ban.log*
+   # journald only
+   sudo journalctl -t sshd -t sshd-session -t sshd-auth -o short-iso | gzip > ~/ssh-logs.gz
+   ```
+
+   No fail2ban? tar will complain about the missing file, which is fine.
+
+2. Copy the file to your computer or phone (`scp you@server:ssh-logs.tgz .`).
+3. Drop it on the page. `.tgz`, `.zip`, `.gz`, plain log files and whole folders all work.
+
+The page reads the files in your browser and builds the report right there. Nothing is uploaded: the only things it loads are its own scripts, the font and the IP database, all from the same site, and its Content Security Policy blocks requests to anywhere else. You can also tap through the example reports there.
+
+## Run it locally
+
+Rather not move logs around, or want to script it? The same report can be made on the server itself. You need Node.js 18 or newer:
 
 ```sh
 sudo npx github:IonBazan/ssh-wrapped
@@ -27,7 +49,7 @@ npx github:IonBazan/ssh-wrapped
 
 If `sudo npx` says the command is not found (common with nvm), use `sudo "$(which npx)" github:IonBazan/ssh-wrapped`.
 
-## Running it with Docker
+### With Docker
 
 Don't want Node on the server? This runs it in a throwaway container and drops the page in the current directory:
 
@@ -42,6 +64,22 @@ If your logs only live in journald, pipe them in instead (note the `-i`):
 ```sh
 journalctl -t sshd -t sshd-session -o short-iso | docker run --rm -i -v "$PWD":/out -w /out -e PUID=$(id -u) -e PGID=$(id -g) node:22-alpine npx -y https://codeload.github.com/IonBazan/ssh-wrapped/tar.gz/main --stdin
 ```
+
+### The browser version, on your own machine
+
+`--serve` runs the same page as the website, IP database included, without needing anything from the internet afterwards:
+
+```sh
+npx github:IonBazan/ssh-wrapped --serve        # http://localhost:8022
+```
+
+Add `--host 0.0.0.0` to open it from other devices on your network (handy for phones), and `--port` to pick another port. In Docker:
+
+```sh
+docker run --rm -p 8022:8022 node:22-alpine npx -y https://codeload.github.com/IonBazan/ssh-wrapped/tar.gz/main --serve --host 0.0.0.0
+```
+
+Logs dropped into the page are still only read by the browser, not sent to the server.
 
 ## Try it without your own logs
 
@@ -95,7 +133,7 @@ Most distros only keep a few weeks of auth logs, so "the year" is often a lot sh
 
 ## Countries and ISPs
 
-Lookups are done offline with the free [DB-IP Lite](https://db-ip.com/db/lite.php) databases, which come in as npm dependencies (`@ip-location-db/dbip-country-mmdb` and `@ip-location-db/dbip-asn-mmdb`). Nothing is looked up online. Updating the dependencies gets you fresher data.
+Lookups are done offline with the free [DB-IP Lite](https://db-ip.com/db/lite.php) databases, which are bundled in [`geo/`](geo) (gzipped, about 10 MB). Nothing is looked up online. A GitHub Action refreshes them every month from the [ip-location-db](https://github.com/sapics/ip-location-db) releases and checks them against the published checksums. `npm run update-geo` does the same by hand.
 
 You can use any MaxMind-format database instead, GeoLite2 included:
 
@@ -120,7 +158,7 @@ The images are drawn by your browser from the page itself. There is no server, n
 
 ## Privacy
 
-- Everything runs on your machine. The HTML file is fully self-contained (even the font) and makes no network requests.
+- Everything runs on your machine, or in your browser tab for the web version. The HTML file is fully self-contained (even the font) and makes no network requests.
 - Only aggregated numbers end up in the page, not your log lines.
 - Your own usernames and the server hostname are replaced with "your username" and "your hostname" if attackers tried them. Use `--no-redact` to show them.
 - Addresses you successfully logged in from are never shown. The one exception is the "plot twist" slide: an outside address that failed at least 10 times and then got in. That one you probably want to know about.
@@ -140,6 +178,7 @@ Run `ssh-wrapped --help` for the full list. A few more worth knowing:
 - `-o, --out <file>` where to write the page
 - `--json` also write the raw numbers as JSON
 - `--open` open the page in your browser when done
+- `--serve`, `--host`, `--port` run the browser version locally
 - `-q` less output
 
 ## Development
@@ -147,12 +186,18 @@ Run `ssh-wrapped --help` for the full list. A few more worth knowing:
 ```sh
 git clone https://github.com/IonBazan/ssh-wrapped.git
 cd ssh-wrapped
-npm install
 npm test
 node bin/ssh-wrapped.js --demo homelab --open
+node bin/ssh-wrapped.js --serve
 ```
 
-`npm run examples` regenerates the dummy logs and example pages. The browser side lives in `src/web` and is plain HTML, CSS and JavaScript with no build step.
+There are no dependencies and no build step, just plain JavaScript, HTML and CSS:
+
+- `src/` is shared by the CLI and the browser: parsing, analysis, the `.mmdb` reader and the archive reader. Only `cli.js`, `sources.js`, `geo.js`, `render.js`, `site.js` and `serve.js` use Node.
+- `src/web/` is the report page itself.
+- `site/` is the landing page. `npm run build-site` writes it to `_site/`, which is what GitHub Pages serves.
+
+`npm run examples` regenerates the dummy logs and example pages in `examples/`.
 
 ## Credits
 

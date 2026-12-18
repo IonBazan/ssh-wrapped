@@ -213,6 +213,14 @@ export class Analyzer {
    * geo: optional { lookup(ip) -> { cc, asn, org } }
    * opts.redact: hide your own usernames / hostnames in the output.
    */
+  /** True when any outside address is IPv6, so the browser knows to fetch the IPv6 databases. */
+  hasPublicIpv6() {
+    for (const map of [this.ips, this.successIps]) {
+      for (const ip of map.keys()) if (ip.includes(':') && !/^::ffff:\d/i.test(ip) && !isLocalIp(ip)) return true;
+    }
+    return false;
+  }
+
   finish(geo, opts = {}) {
     for (const s of this.sessions.values()) this.finalize(s);
     this.sessions.clear();

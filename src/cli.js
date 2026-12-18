@@ -2,10 +2,11 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
 import { createRequire } from 'node:module';
-import { Analyzer } from './analyzer.js';
+import { analyze, buildMeta, emptyHint, endOfYear, resolveRange, wallNow } from './pipeline.js';
 import { loadGeo } from './geo.js';
 import { renderHtml } from './render.js';
-import { generatePersona, PERSONA_NAMES } from './demo.js';
+import { serve } from './serve.js';
+import { demoReaders, PERSONA_NAMES } from './demo.js';
 import {
   canRead, expandFail2ban, expandPath, findDefaultFail2banLogs, findDefaultSshLogs,
   hasJournalctl, readFileLines, readJournal, readStreamLines,
@@ -13,7 +14,6 @@ import {
 
 const require = createRequire(import.meta.url);
 const pkg = require('../package.json');
-const DAY = 86400000;
 
 const HELP = `
 ssh-wrapped ${pkg.version}
@@ -41,6 +41,11 @@ Geo lookups (offline, bundled DB-IP Lite databases)
       --geo-asn <f>       Use a different ASN .mmdb
       --no-geo            Skip countries and ISPs entirely
 
+Browser version
+      --serve             Run the landing page and in-browser generator locally
+      --port <n>          Port for --serve (default 8022)
+      --host <addr>       Address for --serve (default 127.0.0.1, 0.0.0.0 for your LAN)
+
 Output
   -o, --out <file>        Output path (default: ./ssh-wrapped-<period>.html)
       --json              Also write the raw stats next to the page as .json
@@ -56,6 +61,7 @@ Examples
   npx ssh-wrapped -f ./logs/auth.log* --year 2026
   journalctl -u ssh --since 2026-01-01 | npx ssh-wrapped --stdin
   npx ssh-wrapped --demo siege --open
+  npx ssh-wrapped --serve
 `;
 
 function parseArgs(argv) {
@@ -97,6 +103,9 @@ function parseArgs(argv) {
         else if (argv[i + 1] && !argv[i + 1].startsWith('-')) o.demo = argv[++i];
         else o.demo = 'homelab';
         break;
+      case '--serve': o.serve = true; break;
+      case '--port': o.port = Number(val()); o.portFixed = true; break;
+      case '--host': o.host = val(); break;
       case '-q': case '--quiet': o.quiet = true; break;
       case '-h': case '--help': o.help = true; break;
       case '-v': case '--version': o.version = true; break;
@@ -106,45 +115,72 @@ function parseArgs(argv) {
     }
   }
   if (o.year !== undefined && !(o.year > 1970 && o.year < 3000)) throw new Error('--year expects something like 2026');
+  if (o.port !== undefined && !(Number.isInteger(o.port) && o.port > 0 && o.port < 65536)) throw new Error('--port expects a number like 8022');
   if (o.logYear !== undefined && !(o.logYear > 1970 && o.logYear < 3000)) throw new Error('--log-year expects something like 2026');
   return o;
 }
 
-function parseDate(s, endOfDay) {
-  const m = /^(\d{4})-(\d{2})-(\d{2})(?:[T ](\d{2}):(\d{2})(?::(\d{2}))?)?$/.exec(s.trim());
-  if (!m) throw new Error(`Could not understand the date "${s}". Use YYYY-MM-DD or YYYY-MM-DDTHH:MM.`);
-  const ts = Date.UTC(+m[1], +m[2] - 1, +m[3], +(m[4] || 0), +(m[5] || 0), +(m[6] || 0));
-  return endOfDay && !m[4] ? ts + DAY : ts;
-}
-
-/** "Now" as wall clock milliseconds, matching how log timestamps are stored. */
-function wallNow() {
-  const d = new Date();
-  return Date.UTC(d.getFullYear(), d.getMonth(), d.getDate(), d.getHours(), d.getMinutes(), d.getSeconds());
-}
-
-function resolveRange(o) {
-  if (o.all) return { since: -Infinity, until: Infinity, kind: 'all' };
-  if (o.year) return { since: Date.UTC(o.year, 0, 1), until: Date.UTC(o.year + 1, 0, 1), kind: 'year', year: o.year };
-  if (o.last) {
-    const m = /^(\d+)\s*([dwmy])$/i.exec(o.last);
-    if (!m) throw new Error('--last expects something like 30d, 12w, 6m or 1y');
-    const mult = { d: 1, w: 7, m: 30.44, y: 365.25 }[m[2].toLowerCase()];
-    const until = wallNow() + 60000;
-    return { since: until - Math.round(+m[1] * mult * DAY), until, kind: 'last' };
+class CliError extends Error {
+  constructor(message, code = 1) {
+    super(message);
+    this.code = code;
   }
-  if (o.since || o.until) {
-    return { since: o.since ? parseDate(o.since) : -Infinity, until: o.until ? parseDate(o.until, true) : Infinity, kind: 'custom' };
-  }
-  return null; // decided after reading the logs
 }
 
-function periodLabel(range, span) {
-  if (range.kind === 'year') return String(range.year);
-  if (!span) return String(new Date().getFullYear());
-  const y1 = span.from.slice(0, 4);
-  const y2 = span.to.slice(0, 4);
-  return y1 === y2 ? y1 : `${y1}/${y2.slice(2)}`;
+/** Works out what to read: a demo, stdin, files, journald, fail2ban. Returns { readers, demoInfo }. */
+async function collectReaders(o, log) {
+  if (o.demo) {
+    try {
+      const { gen, readers } = demoReaders(o.demo);
+      return { readers, demoInfo: { name: o.demo, title: gen.title } };
+    } catch (e) {
+      throw new CliError(e.message, 2);
+    }
+  }
+
+  const readers = []; // { label, kind, run(analyzer) }
+  const refFor = (fallback) => (o.logYear ? endOfYear(o.logYear) : fallback);
+  if (o.stdin) {
+    const lines = [];
+    await readStreamLines(process.stdin, (l) => lines.push(l));
+    const refTs = refFor(wallNow());
+    readers.push({ label: 'stdin', kind: 'ssh', run: async (an) => lines.forEach((l) => an.addLine(l, { refTs })) });
+  }
+
+  let files = o.files.flatMap((f) => expandPath(f));
+  if (!o.stdin && !o.journal && !files.length) {
+    files = findDefaultSshLogs();
+    if (!files.length) {
+      if (!hasJournalctl()) throw new CliError('Could not find any SSH logs. Point me at them with --file, or use --journal / --stdin.');
+      log(dim('No auth.log or secure file found, reading from journald.'));
+      o.journal = true;
+    }
+  }
+
+  const missing = files.filter((f) => !fs.existsSync(f));
+  if (missing.length) throw new CliError(`File not found: ${missing.join(', ')}`);
+  const unreadable = files.filter((f) => !canRead(f));
+  if (unreadable.length) {
+    throw new CliError(`Permission denied reading ${unreadable.join(', ')}.\nAuth logs are usually root-only. Try: sudo npx ssh-wrapped`);
+  }
+
+  for (const file of files) {
+    const refTs = refFor(fs.statSync(file).mtimeMs);
+    readers.push({ label: file, kind: 'ssh', run: (an) => readFileLines(file, (l) => an.addLine(l, { refTs })) });
+  }
+  if (o.journal) {
+    readers.push({ label: 'journald', kind: 'ssh', run: (an) => readJournal((l) => an.addLine(l, { refTs: wallNow() }), { since: an.since, until: an.until }) });
+  }
+
+  if (o.f2bEnabled) {
+    const f2b = o.fail2ban.length ? o.fail2ban.flatMap((f) => expandFail2ban(f)) : findDefaultFail2banLogs().filter(canRead);
+    for (const file of f2b.filter((f) => fs.existsSync(f))) {
+      readers.push({ label: file, kind: 'fail2ban', run: (an) => readFileLines(file, (l) => an.addFail2banLine(l)) });
+    }
+  }
+
+  if (!readers.length) throw new CliError('Nothing to read.');
+  return { readers, demoInfo: null };
 }
 
 const tty = process.stderr.isTTY;
@@ -165,6 +201,7 @@ export async function main(argv) {
   if (o.help) { process.stdout.write(HELP); return 0; }
   if (o.version) { console.log(pkg.version); return 0; }
   const log = (...a) => { if (!o.quiet) console.error(...a); };
+  if (o.serve) return runServer(o, log);
 
   let range;
   try {
@@ -174,120 +211,24 @@ export async function main(argv) {
     return 2;
   }
 
-  // ----- figure out what to read -----
-  let readers = []; // { label, kind, run(analyzer) }
-  let demoInfo = null;
-
-  if (o.demo) {
-    let gen;
-    try {
-      gen = generatePersona(o.demo);
-    } catch (e) {
-      console.error(e.message);
-      return 2;
-    }
-    demoInfo = { name: o.demo, title: gen.title };
-    const refTs = Date.UTC(gen.logYear || 2026, 11, 31, 23, 59);
-    for (const f of gen.files) {
-      readers.push({
-        label: `demo:${o.demo}/${f.name}`,
-        kind: f.kind,
-        run: async (an) => {
-          for (const line of f.lines) f.kind === 'ssh' ? an.addLine(line, { refTs }) : an.addFail2banLine(line);
-        },
-      });
-    }
-  } else {
-    const stdinBuffer = [];
-    if (o.stdin) {
-      await readStreamLines(process.stdin, (l) => stdinBuffer.push(l));
-      const refTs = o.logYear ? Date.UTC(o.logYear, 11, 31, 23, 59) : wallNow();
-      readers.push({ label: 'stdin', kind: 'ssh', run: async (an) => stdinBuffer.forEach((l) => an.addLine(l, { refTs })) });
-    }
-
-    let files = [];
-    for (const f of o.files) files.push(...expandPath(f));
-    if (!o.stdin && !o.journal && !files.length) {
-      files = findDefaultSshLogs();
-      if (!files.length) {
-        if (hasJournalctl()) {
-          log(dim('No auth.log or secure file found, reading from journald.'));
-          o.journal = true;
-        } else {
-          console.error('Could not find any SSH logs. Point me at them with --file, or use --journal / --stdin.');
-          return 1;
-        }
-      }
-    }
-
-    const missing = files.filter((f) => !fs.existsSync(f));
-    if (missing.length) {
-      console.error(`File not found: ${missing.join(', ')}`);
-      return 1;
-    }
-    const unreadable = files.filter((f) => !canRead(f));
-    if (unreadable.length) {
-      console.error(`Permission denied reading ${unreadable.join(', ')}.`);
-      console.error('Auth logs are usually root-only. Try: sudo npx ssh-wrapped');
-      return 1;
-    }
-
-    for (const file of files) {
-      const refTs = o.logYear ? Date.UTC(o.logYear, 11, 31, 23, 59) : fs.statSync(file).mtimeMs;
-      readers.push({ label: file, kind: 'ssh', run: (an) => readFileLines(file, (l) => an.addLine(l, { refTs })) });
-    }
-    if (o.journal) {
-      readers.push({ label: 'journald', kind: 'ssh', journal: true, run: (an) => readJournal((l) => an.addLine(l, { refTs: wallNow() }), { since: an.since, until: an.until }) });
-    }
-
-    if (o.f2bEnabled) {
-      let f2b = [];
-      for (const f of o.fail2ban) f2b.push(...expandFail2ban(f));
-      if (!o.fail2ban.length) f2b = findDefaultFail2banLogs().filter(canRead);
-      for (const file of f2b.filter((f) => fs.existsSync(f))) {
-        readers.push({ label: file, kind: 'fail2ban', run: (an) => readFileLines(file, (l) => an.addFail2banLine(l)) });
-      }
-    }
-  }
-
-  if (!readers.length) {
-    console.error('Nothing to read.');
-    return 1;
+  let readers;
+  let demoInfo;
+  try {
+    ({ readers, demoInfo } = await collectReaders(o, log));
+  } catch (e) {
+    if (!(e instanceof CliError)) throw e;
+    console.error(e.message);
+    return e.code;
   }
 
   // ----- read & analyze -----
-  const run = async (r, announce) => {
-    const an = new Analyzer({ since: r.since, until: r.until });
-    for (const reader of readers) {
-      if (announce) log(dim(`  reading ${reader.label}`));
-      try {
-        await reader.run(an);
-      } catch (e) {
-        console.error(yellow(`  could not read ${reader.label}: ${e.message}`));
-      }
-    }
-    return an;
-  };
-
-  if (!o.quiet) log(bold('SSH Wrapped') + dim(` ${pkg.version}${demoInfo ? ` · demo "${demoInfo.name}": ${demoInfo.title}` : ''}`));
+  log(bold('SSH Wrapped') + dim(` ${pkg.version}${demoInfo ? ` · demo "${demoInfo.name}": ${demoInfo.title}` : ''}`));
 
   let analyzer;
-  if (range) {
-    analyzer = await run(range, true);
-  } else {
-    // Default: the calendar year of the latest entry. In early January, look back at last year instead.
-    const probe = await run({ since: -Infinity, until: Infinity }, true);
-    let yr;
-    if (Number.isFinite(probe.latestTs)) {
-      const latest = new Date(probe.latestTs);
-      yr = latest.getUTCFullYear();
-      if (latest.getUTCMonth() === 0 && latest.getUTCDate() < 8 && probe.yearCounts.get(yr - 1)) yr -= 1;
-    } else {
-      yr = new Date().getFullYear();
-    }
-    range = { since: Date.UTC(yr, 0, 1), until: Date.UTC(yr + 1, 0, 1), kind: 'year', year: yr };
-    analyzer = await run(range, false);
-  }
+  ({ analyzer, range } = await analyze(readers, range, {
+    onRead: (label, first) => { if (first) log(dim(`  reading ${label}`)); },
+    onError: (label, e) => console.error(yellow(`  could not read ${label}: ${e.message}`)),
+  }));
 
   let geo = null;
   if (o.geo) {
@@ -299,23 +240,12 @@ export async function main(argv) {
   }
 
   const stats = analyzer.finish(geo, { redact: o.redact });
-  const label = periodLabel(range, stats.span);
-  const meta = {
-    label,
-    year: range.kind === 'year' ? range.year : stats.span ? +stats.span.to.slice(0, 4) : new Date().getFullYear(),
-    range: range.kind,
-    attribution: geo && stats.totals.uniqueIps ? geo.attribution : null,
-    generatedAt: new Date().toISOString(),
-    demo: demoInfo ? demoInfo.name : null,
-    tool: `ssh-wrapped ${pkg.version}`,
-  };
+  const meta = buildMeta({ range, stats, geo, demo: demoInfo ? demoInfo.name : null, tool: `ssh-wrapped ${pkg.version}` });
+  const label = meta.label;
 
-  if (!stats.span && analyzer.sshdLines > 0) {
-    const years = [...analyzer.yearCounts.keys()].sort();
-    log(yellow(`  No SSH activity in this time frame. Your logs cover ${years.join(', ')}. Try --year ${years[years.length - 1]} or --all.`));
-  } else if (!analyzer.sshdLines) {
-    log(yellow('  No sshd entries found in these logs. The page will be a very short one.'));
-  }
+  const hint = emptyHint(analyzer, stats);
+  if (hint?.kind === 'range') log(yellow(`  ${hint.text} Try --year ${hint.years[hint.years.length - 1]} or --all.`));
+  else if (hint) log(yellow(`  ${hint.text} The page will be a very short one.`));
 
   const out = path.resolve(o.out || `ssh-wrapped-${label.replace('/', '-')}${demoInfo ? '-demo-' + demoInfo.name : ''}.html`);
   fs.mkdirSync(path.dirname(out), { recursive: true });
@@ -339,6 +269,29 @@ export async function main(argv) {
 
   if (o.open) openInBrowser(out);
   return 0;
+}
+
+async function runServer(o, log) {
+  const host = o.host || '127.0.0.1';
+  let srv;
+  try {
+    srv = await serve({ host, port: o.port || 8022, portFixed: !!o.portFixed, log: (m) => console.error(yellow(m)) });
+  } catch (e) {
+    console.error(e.message);
+    return 1;
+  }
+  log(bold('SSH Wrapped') + dim(` ${pkg.version} · browser version`));
+  log('');
+  for (const u of srv.urls) log(`  ${green('➜')} ${u}`);
+  log('');
+  if (host === '0.0.0.0' || host === '::') log(dim('  Reachable from your network. Logs you drop in are still only read by the browser that opened the page.'));
+  log(dim('  Drop your logs into the page. Nothing is uploaded, not even to this server. Ctrl+C to stop.'));
+  if (o.open) openInBrowser(srv.urls[0]);
+  return new Promise((resolve) => {
+    const stop = () => srv.close().then(() => resolve(0));
+    process.once('SIGINT', stop);
+    process.once('SIGTERM', stop);
+  });
 }
 
 function fixOwnership(files) {
