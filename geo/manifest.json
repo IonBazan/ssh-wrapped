@@ -1,0 +1,22 @@
+{
+  "dbip-country-ipv4": {
+    "built": "2026-12-11",
+    "sha256": "dbc3ff0bd58ae2eade6a6562e017105de262376348be129fb9820f42b0d0ff1d",
+    "size": 3619074
+  },
+  "dbip-country-ipv6": {
+    "built": "2026-12-11",
+    "sha256": "455bc12195f7adac931e8833ec6d0a621387dd8e5acf6980d9d9261a7310447f",
+    "size": 4749812
+  },
+  "dbip-asn-ipv4": {
+    "built": "2026-12-11",
+    "sha256": "5b40cf72b23d7c0e8688d9af3033e13df281d7ff8a21f24c3fef7e14b5ab1033",
+    "size": 6770288
+  },
+  "dbip-asn-ipv6": {
+    "built": "2026-12-11",
+    "sha256": "ede3e1a0e8cda899485bd9f818df1596ac5f364cc3750ffc9c5c4a894058a735",
+    "size": 3904327
+  }
+}

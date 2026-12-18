@@ -9,12 +9,16 @@
   "files": [
     "bin",
     "src",
+    "site",
+    "geo",
     "assets"
   ],
   "scripts": {
     "test": "node --test test/*.test.js",
     "demo": "node bin/ssh-wrapped.js --demo homelab --open",
-    "examples": "node scripts/build-examples.js"
+    "examples": "node scripts/build-examples.js",
+    "update-geo": "node scripts/update-geo.js",
+    "build-site": "node scripts/build-site.js"
   },
   "engines": {
     "node": ">=18"
@@ -34,10 +38,5 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/IonBazan/ssh-wrapped.git"
-  },
-  "dependencies": {
-    "@ip-location-db/dbip-asn-mmdb": "^2.3.2026060407",
-    "@ip-location-db/dbip-country-mmdb": "^2.3.2026060120",
-    "mmdb-lib": "^3.0.5"
   }
 }
