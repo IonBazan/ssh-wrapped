@@ -2,13 +2,11 @@
 
 Spotify Wrapped, but for the bots hammering your SSH port.
 
-![SSH Wrapped](site/og.png)
+![SSH Wrapped preview](docs/preview.png)
 
 It reads your sshd logs, works out who tried to get in, when, with which usernames and from where, and turns all of that into a story-style page you can tap through. The jokes depend on your actual numbers, so a quiet Raspberry Pi gets different punchlines than a VPS that gets hit a few thousand times a day. Hit "Remix" if you don't like the ones you got.
 
 Inspired by [this post on r/selfhosted](https://www.reddit.com/r/selfhosted/comments/1ymj25w/did_you_check_your_ssh_wrapped_yet_s/) by [u/Far_Gate_3629](https://www.reddit.com/user/Far_Gate_3629/).
-
-![A few of the slides](docs/preview.png)
 
 ## Make yours in the browser
 
