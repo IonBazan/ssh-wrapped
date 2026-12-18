@@ -30,6 +30,7 @@ const TYPES = {
   gz: 'application/gzip',
   tgz: 'application/gzip',
   svg: 'image/svg+xml',
+  png: 'image/png',
   txt: 'text/plain; charset=utf-8',
 };
 
