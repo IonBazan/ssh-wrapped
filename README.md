@@ -114,6 +114,8 @@ The page has a small toolbar:
 - **Slide** saves the current slide as a 1080x1920 PNG
 - **All** saves every slide, as a zip on desktop or straight to the share sheet on phones
 
+Viewers that don't run JavaScript, like the preview in the iPhone Files app, show a still version instead: all the slides stacked as cards you can scroll through and screenshot. Open the file in a real browser for the animations and the buttons above.
+
 The images are drawn by your browser from the page itself. There is no server, no upload and no tracking. Arrow keys, swipes and taps all work for moving between slides.
 
 ## Privacy

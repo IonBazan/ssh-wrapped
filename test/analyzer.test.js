@@ -92,11 +92,21 @@ test('geo lookups use the bundled databases', () => {
   assert.ok(s.topAsns[0].org);
 });
 
+test('usernames cannot inject template placeholders', () => {
+  const s = analyze('homelab');
+  s.topUsers[1].user = '__JS__ __DATA__ <script>alert(1)</script>';
+  const html = renderHtml(s, { label: '2026', year: 2026 });
+  assert.ok(html.includes('__JS__ __DATA__ &lt;script&gt;'));
+  assert.equal(html.split('<script>alert(1)').length, 1);
+});
+
 test('every demo builds', () => {
   for (const name of PERSONA_NAMES) {
     const s = analyze(name);
     const html = renderHtml(s, { label: '2026', year: 2026 });
     assert.ok(html.startsWith('<!DOCTYPE html>'), name);
-    assert.ok(!html.includes('__DATA__') && !html.includes('__FONT__'), name);
+    assert.ok(!html.includes('__DATA__') && !html.includes('__FONT__') && !html.includes('__SLIDES__'), name);
+    // Slides are pre-rendered so viewers without JavaScript (iOS Files preview) still show them.
+    assert.ok(/<div class="slides" id="slides">\s*<section class="slide/.test(html), name);
   }
 });

@@ -417,3 +417,34 @@ body::before {
   .slide, .slide.active { transition: opacity .3s ease; transform: none !important; }
   .slide.active .a, .slide.active .pop, .slide.active .gx, .slide.active .gy, .slide.active .bg::before, .slide.active .bg::after, .slide.active .stars i { animation: none !important; opacity: 1; }
 }
+
+/* ---------- still version, for viewers without JavaScript (iOS Files / Quick Look, mail previews) ---------- */
+.nojs-note { display: none; }
+.no-js body { overflow: auto; height: auto; }
+.no-js .stage { position: static; display: block; padding: 16px 12px 40px; }
+.no-js .nojs-note {
+  display: block;
+  max-width: 440px;
+  margin: 0 auto 16px;
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: rgba(255,255,255,.08);
+  color: rgba(255,255,255,.85);
+  font-size: 14px;
+  line-height: 1.45;
+}
+.no-js .card { width: auto; aspect-ratio: auto; border-radius: 0; box-shadow: none; background: none; overflow: visible; container-type: normal; }
+.no-js .slides { position: static; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.no-js .slide {
+  position: relative;
+  inset: auto;
+  width: min(100%, 440px);
+  aspect-ratio: 9 / 16;
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition: none;
+  border-radius: 18px;
+}
+.no-js .slide .a, .no-js .slide .pop { opacity: 1; }
+.no-js .progress, .no-js .nav-zone, .no-js .hint, .no-js .toolbar, .no-js .toast { display: none; }
